@@ -1,33 +1,482 @@
 {
-    "generatedAt": "2026-11-28T22:14:56.784781009Z",
+    "generatedAt": "2026-11-29T12:35:42.994358330Z",
     "period": "24h",
     "genre": {
         "slug": "learning",
         "name": "学習・情報",
-        "confidence": 0.2
+        "confidence": 0.3
     },
     "status": "official",
-    "totalVideos": 51,
-    "totalChannels": 45,
+    "totalVideos": 56,
+    "totalChannels": 46,
     "ranking": [
         {
             "rank": 1,
+            "videoId": "4CyPT42l-i4",
+            "title": "脂っこい物で胃がもたれるしくみ【アニメ】",
+            "channelId": "UCwE9sP576yLl-Nwp6zNYNWg",
+            "channelName": "ぞうきチーム【体のしくみアニメ】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/4CyPT42l-i4/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:00:39Z",
+            "viewCount": 2564,
+            "viewIncrease": 2564,
+            "likeCount": 24,
+            "likeIncrease": 24,
+            "commentCount": 3,
+            "commentIncrease": 3,
+            "subscriberCount": 2060,
+            "durationSeconds": 62,
+            "rawScore": 106.6,
+            "normalizedScore": 100.0,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 71.1,
+                "engagement": 28.3,
+                "subscriberRatio": 102.4,
+                "freshness": 52.8
+            }
+        },
+        {
+            "rank": 2,
+            "videoId": "uY4neWX5C34",
+            "title": "階級からみるルディの凄さ３選  #アニメ #無職転生 #ルーデウス #ロキシー #shorts",
+            "channelId": "UCzf-6WXj3UlrjZ59HTObokA",
+            "channelName": "無職転生の御神体ch〜雑学解説するから本気出す〜",
+            "thumbnailUrl": "https://i.ytimg.com/vi/uY4neWX5C34/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:11:51Z",
+            "viewCount": 4470,
+            "viewIncrease": 4470,
+            "likeCount": 74,
+            "likeIncrease": 74,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 714,
+            "durationSeconds": 53,
+            "isShort": true,
+            "rawScore": 102.6,
+            "normalizedScore": 98.2,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.15
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 79.5,
+                "engagement": 26.3,
+                "subscriberRatio": 116.3,
+                "freshness": 54.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "S0jtiod6zpk",
+            "title": "内閣府が起用したナオキマンに厚労相が物申す！！政府内で仲間割れ勃発する事態に #ニュース #解説 #時事ネタ #政治",
+            "channelId": "UC1XJ01wgexiFH4fmXDmK_pw",
+            "channelName": "うさ耳情報局",
+            "thumbnailUrl": "https://i.ytimg.com/vi/S0jtiod6zpk/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:45:55Z",
+            "viewCount": 4796,
+            "viewIncrease": 4796,
+            "likeCount": 232,
+            "likeIncrease": 232,
+            "commentCount": 24,
+            "commentIncrease": 24,
+            "subscriberCount": 120000,
+            "durationSeconds": 50,
+            "isShort": true,
+            "rawScore": 97.8,
+            "normalizedScore": 96.4,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 80.6,
+                "engagement": 47.5,
+                "subscriberRatio": 65.1,
+                "freshness": 59.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "56-Ij3LHExY",
+            "title": "最高にイカれた戦闘狂キャラ言ってこ！#アニメ #漫画 #考察",
+            "channelId": "UCyJQFHbSFWX9WAu4sQa7kOQ",
+            "channelName": "らいふはっかー アニメ研究室",
+            "thumbnailUrl": "https://i.ytimg.com/vi/56-Ij3LHExY/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:45:37Z",
+            "viewCount": 3469,
+            "viewIncrease": 3469,
+            "likeCount": 77,
+            "likeIncrease": 77,
+            "commentCount": 16,
+            "commentIncrease": 16,
+            "subscriberCount": 59800,
+            "durationSeconds": 59,
+            "isShort": true,
+            "rawScore": 93.9,
+            "normalizedScore": 94.5,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 75.7,
+                "engagement": 41.2,
+                "subscriberRatio": 69.1,
+                "freshness": 59.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 5,
+            "videoId": "dYcGzVqK8H8",
+            "title": "11月から勉強して関大に特待合格【wakatte.TV 切り抜き】",
+            "channelId": "UCOko0lJl-OAdxWb_G_s4XMw",
+            "channelName": "wakatte TV ベストセレクション【wakatte TV 切り抜き】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/dYcGzVqK8H8/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T10:00:20Z",
+            "viewCount": 6002,
+            "viewIncrease": 6002,
+            "commentCount": 4,
+            "commentIncrease": 4,
+            "subscriberCount": 23700,
+            "durationSeconds": 77,
+            "rawScore": 82.5,
+            "normalizedScore": 92.7,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 84.0,
+                "engagement": 7.6,
+                "subscriberRatio": 85.1,
+                "freshness": 46.7
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "q_JMc8KktCU",
+            "title": "2026/11/29　クリミア大橋、完全破壊へ!! ゼレンスキー大統領が軍に指示!! クリミア大橋を分断へ!! クリミアから露軍が全面撤退へ!? ウクライナ南部戦線も総崩れ!?",
+            "channelId": "UC77ZfLyTydI70dfjDZONsIA",
+            "channelName": "ネット大衆紙「ブルーカラー」",
+            "thumbnailUrl": "https://i.ytimg.com/vi/q_JMc8KktCU/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T04:13:43Z",
+            "viewCount": 181290,
+            "viewIncrease": 181290,
+            "likeCount": 4718,
+            "likeIncrease": 4718,
+            "commentCount": 119,
+            "commentIncrease": 119,
+            "subscriberCount": 304000,
+            "durationSeconds": 845,
+            "rawScore": 81.9,
+            "normalizedScore": 90.9,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 135.7,
+                "engagement": 33.4,
+                "subscriberRatio": 94.4,
+                "freshness": 31.1
+            }
+        },
+        {
+            "rank": 7,
+            "videoId": "kLigHt-5Oug",
+            "title": "【無職転生】ルディに近づきたいシルフィの作戦 #アニメ #無職転生",
+            "channelId": "UCapK5onyCvOxoBZhBKN8PMA",
+            "channelName": "ミリムのアニメ雑学解説",
+            "thumbnailUrl": "https://i.ytimg.com/vi/kLigHt-5Oug/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:00:28Z",
+            "viewCount": 1866,
+            "viewIncrease": 1866,
+            "likeCount": 52,
+            "likeIncrease": 52,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 29600,
+            "durationSeconds": 57,
+            "isShort": true,
+            "rawScore": 76.1,
+            "normalizedScore": 89.1,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.9
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.15
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 66.4,
+                "engagement": 33.1,
+                "subscriberRatio": 70.0,
+                "freshness": 52.8,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 8,
+            "videoId": "0B5lJ4Ff9Gc",
+            "title": "高校時代から大物の中田翔＆残念な高校生だった西山秀ニ🥹そして糸井嘉男は…",
+            "channelId": "UCfcMoyG-qNji15FQmstHbvA",
+            "channelName": "気になる🍎切り抜き",
+            "thumbnailUrl": "https://i.ytimg.com/vi/0B5lJ4Ff9Gc/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T21:03:06Z",
+            "viewCount": 1073173,
+            "viewIncrease": 1073173,
+            "likeCount": 6333,
+            "likeIncrease": 6333,
+            "commentCount": 163,
+            "commentIncrease": 163,
+            "subscriberCount": 45900,
+            "durationSeconds": 87,
+            "rawScore": 75.2,
+            "normalizedScore": 87.3,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 162.8,
+                "engagement": 18.0,
+                "subscriberRatio": 134.2,
+                "freshness": 23.9
+            }
+        },
+        {
+            "rank": 9,
+            "videoId": "NUUuUVQ1mso",
+            "title": "【勉強・浪人Vlog】浪人勉強記録　186日目　　#ゆっくり 　#東方 　#受験　#勉強　#浪人　#文転　#宅浪　#京都大学　#日記",
+            "channelId": "UCt8Bhsln-pVkQqMI8qn0b2g",
+            "channelName": "りでぃてぃあ@京大首席志望の文転宅浪生",
+            "thumbnailUrl": "https://i.ytimg.com/vi/NUUuUVQ1mso/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T10:30:02Z",
+            "viewCount": 816,
+            "viewIncrease": 816,
+            "likeCount": 22,
+            "likeIncrease": 22,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 3390,
+            "durationSeconds": 26,
+            "isShort": true,
+            "rawScore": 73.6,
+            "normalizedScore": 85.5,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 54.0,
+                "engagement": 36.3,
+                "subscriberRatio": 84.5,
+                "freshness": 49.5,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 10,
+            "videoId": "LbZEvMSqMYQ",
+            "title": "AMAZING SEED REMOVER GADGET! 🌱😱🤯",
+            "channelId": "UCBwpPRMqR5daNX4GTkIaPNA",
+            "channelName": "Morsalin YT",
+            "thumbnailUrl": "https://i.ytimg.com/vi/LbZEvMSqMYQ/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:40:19Z",
+            "viewCount": 7704,
+            "viewIncrease": 7704,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 430000,
+            "durationSeconds": 16,
+            "isShort": true,
+            "rawScore": 71.8,
+            "normalizedScore": 83.6,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 87.8,
+                "engagement": 0.0,
+                "subscriberRatio": 56.4,
+                "freshness": 58.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 11,
+            "videoId": "Pbmm-sPhGRQ",
+            "title": "【教えてタツロー校長】勉強はなぜしなければいけないのか？ ｜オルタナティブスクール校長が解説！",
+            "channelId": "UCk7aMT5TLXYU0XXW0dUq5Zg",
+            "channelName": "脱・学校のタツロー校長",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Pbmm-sPhGRQ/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T10:15:19Z",
+            "viewCount": 684,
+            "viewIncrease": 684,
+            "likeCount": 8,
+            "likeIncrease": 8,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 14800,
+            "durationSeconds": 72,
+            "rawScore": 71.6,
+            "normalizedScore": 81.8,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 51.4,
+                "engagement": 30.9,
+                "subscriberRatio": 66.6,
+                "freshness": 48.0
+            }
+        },
+        {
+            "rank": 12,
+            "videoId": "ba0r5Jx9Wjw",
+            "title": "【ニュース解説】ゆうちょの勘定系は、1978年の13局から始まった。2574億円で作り替え #yucho #history",
+            "channelId": "UCL8I2VW4t3hdVe_1by7tUPw",
+            "channelName": "cc4",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ba0r5Jx9Wjw/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:00:05Z",
+            "viewCount": 193,
+            "viewIncrease": 193,
+            "likeCount": 2,
+            "likeIncrease": 2,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 42,
+            "durationSeconds": 111,
+            "rawScore": 71.1,
+            "normalizedScore": 80.0,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 33.5,
+                "engagement": 19.0,
+                "subscriberRatio": 82.1,
+                "freshness": 52.8
+            }
+        },
+        {
+            "rank": 13,
+            "previousRank": 1,
+            "rankChange": -12,
             "videoId": "CCswyXGo4B0",
             "title": "【DAY1】配信者ハイパーゲーム大会FINAL",
             "channelId": "UCtV6XPQFY9LW8qI5kPr80Zg",
             "channelName": "mellow-fan【公式】",
             "thumbnailUrl": "https://i.ytimg.com/vi/CCswyXGo4B0/maxresdefault.jpg",
             "publishedAt": "2026-11-28T12:49:05Z",
-            "viewCount": 5488703,
-            "viewIncrease": 5488703,
-            "likeCount": 38203,
-            "likeIncrease": 38203,
-            "commentCount": 4041,
-            "commentIncrease": 4041,
-            "subscriberCount": 71800,
+            "viewCount": 5899712,
+            "viewIncrease": 411009,
+            "likeCount": 40753,
+            "likeIncrease": 2550,
+            "commentCount": 4548,
+            "commentIncrease": 507,
+            "subscriberCount": 76700,
             "durationSeconds": 26526,
-            "rawScore": 106.2,
-            "normalizedScore": 100.0,
+            "rawScore": 59.1,
+            "normalizedScore": 78.2,
             "genres": [
                 {
                     "slug": "gaming",
@@ -71,35 +520,40 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 187.6,
-                "engagement": 24.3,
-                "subscriberRatio": 147.1,
-                "freshness": 29.6
+                "velocity": 156.0,
+                "engagement": 25.7,
+                "subscriberRatio": 118.2,
+                "freshness": 19.7
             }
         },
         {
-            "rank": 2,
-            "videoId": "vzomKJZyKp4",
-            "title": "作画コストが異常すぎて制作工程まで作り直し！？ #アニメ解説 #アニメ",
-            "channelId": "UCtAmJI3dy6lKKUC8qpx501g",
-            "channelName": "jiejie",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vzomKJZyKp4/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T13:30:07Z",
-            "viewCount": 14117,
-            "viewIncrease": 14117,
-            "likeCount": 276,
-            "likeIncrease": 276,
-            "commentCount": 7,
-            "commentIncrease": 7,
-            "subscriberCount": 3820,
-            "durationSeconds": 67,
-            "rawScore": 73.6,
-            "normalizedScore": 98.0,
+            "rank": 14,
+            "videoId": "GNZ4bjp1Igw",
+            "title": "【ReHacQ生配信】聞きたいニュース！視聴者の質問に答えるニュース番組【ReHacQ高橋弘樹vs今野忍】",
+            "channelId": "UCG_oqDSlIYEspNpd2H4zWhw",
+            "channelName": "ReHacQ−リハック−【公式】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/GNZ4bjp1Igw/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T16:48:19Z",
+            "viewCount": 331921,
+            "viewIncrease": 331921,
+            "likeCount": 2237,
+            "likeIncrease": 2237,
+            "commentCount": 194,
+            "commentIncrease": 194,
+            "subscriberCount": 2020000,
+            "durationSeconds": 7241,
+            "rawScore": 53.2,
+            "normalizedScore": 76.4,
             "genres": [
                 {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
                 },
                 {
                     "slug": "learning",
@@ -108,30 +562,212 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 97.0,
-                "engagement": 30.1,
-                "subscriberRatio": 114.2,
-                "freshness": 30.5
+                "velocity": 144.9,
+                "engagement": 23.1,
+                "subscriberRatio": 80.4,
+                "freshness": 21.4
             }
         },
         {
-            "rank": 3,
+            "rank": 15,
+            "videoId": "1yOixAfUbDc",
+            "title": "【松田学のニュース解説】イラン小康状態は見せかけ？神経戦で広がる打撃　自制要請が効かぬロシア恐るべし！",
+            "channelId": "UCAN0E9cZN7n22Ka1-TuVb-Q",
+            "channelName": "松田政策研究所チャンネル",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1yOixAfUbDc/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T12:00:29Z",
+            "viewCount": 124,
+            "viewIncrease": 124,
+            "likeCount": 25,
+            "likeIncrease": 25,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 294000,
+            "durationSeconds": 3325,
+            "rawScore": 51.7,
+            "normalizedScore": 74.5,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 27.7,
+                "engagement": 37.5,
+                "subscriberRatio": 17.9,
+                "freshness": 62.2
+            }
+        },
+        {
+            "rank": 16,
+            "videoId": "7L6wYsEU9sg",
+            "title": "ドゥームズデイの隠しキャラをコマ送りで見つけた...｜「アベンジャーズ／ドゥームズデイ」解説考察",
+            "channelId": "UC25f1FyMuKnMapFO5w98N_g",
+            "channelName": "Japan Sci-Fi 【SF解説・創作】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/7L6wYsEU9sg/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T22:00:33Z",
+            "viewCount": 37791,
+            "viewIncrease": 37791,
+            "likeCount": 242,
+            "likeIncrease": 242,
+            "commentCount": 21,
+            "commentIncrease": 21,
+            "subscriberCount": 411000,
+            "durationSeconds": 1056,
+            "rawScore": 51.2,
+            "normalizedScore": 72.7,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.45
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 111.9,
+                "engagement": 22.6,
+                "subscriberRatio": 74.1,
+                "freshness": 24.6
+            }
+        },
+        {
+            "rank": 17,
+            "videoId": "89ulOWueqpA",
+            "title": "鈴木音生選手が静岡市の母校を訪問　スポーツクライミングでアジア競技大会金メダルを獲得",
+            "channelId": "UCvF5vIejmf-H_XSluaBldfg",
+            "channelName": "静岡朝日テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/89ulOWueqpA/hqdefault.jpg",
+            "publishedAt": "2026-11-29T09:01:11Z",
+            "viewCount": 1322,
+            "viewIncrease": 1322,
+            "likeCount": 2,
+            "likeIncrease": 2,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 204000,
+            "durationSeconds": 61,
+            "rawScore": 48.3,
+            "normalizedScore": 70.9,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.45
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 61.2,
+                "engagement": 7.2,
+                "subscriberRatio": 45.5,
+                "freshness": 42.4
+            }
+        },
+        {
+            "rank": 18,
+            "videoId": "sSB5z2buFMc",
+            "title": "不登校の子の勉強。時間を目標にしない。クイズと小さなご褒美でいい",
+            "channelId": "UC6uS5RJglU-_ZZ6VzVPWUkw",
+            "channelName": "たなか部長の不登校トリセツ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sSB5z2buFMc/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T12:00:35Z",
+            "viewCount": 94,
+            "viewIncrease": 94,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 8280,
+            "durationSeconds": 87,
+            "rawScore": 47.1,
+            "normalizedScore": 69.1,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.5
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 24.2,
+                "engagement": 0.0,
+                "subscriberRatio": 51.5,
+                "freshness": 62.2
+            }
+        },
+        {
+            "rank": 19,
+            "videoId": "SPL1asDsmUw",
+            "title": "プーチン四面楚歌！？ ルカシェンコがまさかの正論！ 北朝鮮は援助停止、中国もイランを見捨てる？ 独裁国家連合に始まった信用収縮！！｜上念司チャンネル ニュースの虎側",
+            "channelId": "UC6ylTkexHwwJo_22V35lx0A",
+            "channelName": "上念司チャンネル ニュースの虎側",
+            "thumbnailUrl": "https://i.ytimg.com/vi/SPL1asDsmUw/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T08:00:25Z",
+            "viewCount": 224434,
+            "viewIncrease": 224434,
+            "likeCount": 4594,
+            "likeIncrease": 4594,
+            "commentCount": 220,
+            "commentIncrease": 220,
+            "subscriberCount": 682000,
+            "durationSeconds": 1033,
+            "rawScore": 47.0,
+            "normalizedScore": 67.3,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.75
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 139.0,
+                "engagement": 33.2,
+                "subscriberRatio": 87.9,
+                "freshness": 18.1
+            }
+        },
+        {
+            "rank": 20,
+            "previousRank": 29,
+            "rankChange": 9,
             "videoId": "tajj1Gdj1o4",
             "title": "全追憶ボス撃破するなら『暗月の大剣』で誓いを果たせ！！｜今更解説するエルデンリング",
             "channelId": "UCxzG1FzrxCibJ2qPGhB9Nkw",
             "channelName": "ふぅチャンネル",
             "thumbnailUrl": "https://i.ytimg.com/vi/tajj1Gdj1o4/maxresdefault.jpg",
             "publishedAt": "2026-11-28T11:00:37Z",
-            "viewCount": 161473,
-            "viewIncrease": 161473,
-            "likeCount": 2577,
-            "likeIncrease": 2577,
-            "commentCount": 317,
-            "commentIncrease": 317,
+            "viewCount": 266928,
+            "viewIncrease": 105455,
+            "likeCount": 3439,
+            "likeIncrease": 862,
+            "commentCount": 385,
+            "commentIncrease": 68,
             "subscriberCount": 399000,
             "durationSeconds": 6940,
-            "rawScore": 71.1,
-            "normalizedScore": 96.0,
+            "rawScore": 46.8,
+            "normalizedScore": 65.5,
             "genres": [
                 {
                     "slug": "learning",
@@ -150,107 +786,65 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 134.0,
-                "engagement": 34.5,
-                "subscriberRatio": 90.2,
-                "freshness": 27.5
+                "velocity": 135.3,
+                "engagement": 24.8,
+                "subscriberRatio": 85.6,
+                "freshness": 19.0
             }
         },
         {
-            "rank": 4,
-            "videoId": "k5aVcTna23U",
-            "title": "サウジ製油所に“空から攻撃”…誰が撃った？ #Shorts",
-            "channelId": "UCjxJc79pyvymx1g-WLEVg6g",
-            "channelName": "防衛ズカン.図解で読む防衛ニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/k5aVcTna23U/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T20:11:12Z",
-            "viewCount": 852,
-            "viewIncrease": 852,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 48,
-            "durationSeconds": 59,
+            "rank": 21,
+            "videoId": "C2qdLgv5qJo",
+            "title": "面白いプレゼント反応まとめTOP5",
+            "channelId": "UC2T7nTPhutaVaad-Up3C5lg",
+            "channelName": "ランキングリス",
+            "thumbnailUrl": "https://i.ytimg.com/vi/C2qdLgv5qJo/maxresdefault.jpg",
+            "publishedAt": "2026-11-26T21:00:30Z",
+            "viewCount": 3110623,
+            "viewIncrease": 3110623,
+            "likeCount": 49811,
+            "likeIncrease": 49811,
+            "commentCount": 178,
+            "commentIncrease": 178,
+            "subscriberCount": 23400,
+            "durationSeconds": 44,
             "isShort": true,
-            "rawScore": 69.6,
-            "normalizedScore": 94.0,
+            "rawScore": 37.3,
+            "normalizedScore": 63.6,
             "genres": [
                 {
                     "slug": "learning",
                     "name": "学習・情報",
-                    "confidence": 0.35
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 54.7,
-                "engagement": 11.8,
-                "subscriberRatio": 98.3,
-                "freshness": 49.7,
+                "velocity": 178.9,
+                "engagement": 23.5,
+                "subscriberRatio": 153.1,
+                "freshness": 12.3,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 5,
-            "videoId": "veVQa_NUuxM",
-            "title": "台湾統一地方選 国民党が台北・新北死守／12月の電気代は全社値下がり／第3子に1000万円給付案 #今日のニュース #今さら聞けない",
-            "channelId": "UCn8AKgy6r9Q2n6uhk18sCcQ",
-            "channelName": "今さら聞けない大人の基礎知識",
-            "thumbnailUrl": "https://i.ytimg.com/vi/veVQa_NUuxM/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T22:00:04Z",
-            "viewCount": 48,
-            "viewIncrease": 48,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 33,
-            "durationSeconds": 66,
-            "rawScore": 56.0,
-            "normalizedScore": 92.0,
+            "rank": 22,
+            "videoId": "4eWaUvNi0kk",
+            "title": "白昼の上野　約20人が乱闘　車から男が次々と【スーパーJチャンネル】(2026年11月27日)",
+            "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
+            "channelName": "ANNnewsCH",
+            "thumbnailUrl": "https://i.ytimg.com/vi/4eWaUvNi0kk/sddefault.jpg",
+            "publishedAt": "2026-11-27T12:12:15Z",
+            "viewCount": 950196,
+            "viewIncrease": 950196,
+            "likeCount": 2033,
+            "likeIncrease": 2033,
+            "commentCount": 1038,
+            "commentIncrease": 1038,
+            "subscriberCount": 5110000,
+            "durationSeconds": 150,
+            "rawScore": 36.8,
+            "normalizedScore": 61.8,
             "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 16.7,
-                "engagement": 0.0,
-                "subscriberRatio": 67.1,
-                "freshness": 66.9
-            }
-        },
-        {
-            "rank": 6,
-            "videoId": "Z9184vSE-zo",
-            "title": "【漫画】「任せるわ」と言ったのに、旅行当日は文句ばかり。旅行で友達を嫌いになる瞬間 第7位",
-            "channelId": "UCsbiQJPk6IYbci-xg218G6w",
-            "channelName": "心に響くトリビア",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Z9184vSE-zo/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T13:47:42Z",
-            "viewCount": 826,
-            "viewIncrease": 826,
-            "likeCount": 9,
-            "likeIncrease": 9,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 144,
-            "durationSeconds": 136,
-            "rawScore": 53.1,
-            "normalizedScore": 90.0,
-            "genres": [
-                {
-                    "slug": "travel",
-                    "name": "旅行",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.5
-                },
                 {
                     "slug": "learning",
                     "name": "学習・情報",
@@ -258,163 +852,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 54.2,
-                "engagement": 19.4,
-                "subscriberRatio": 97.9,
-                "freshness": 30.9
+                "velocity": 160.9,
+                "engagement": 18.7,
+                "subscriberRatio": 81.7,
+                "freshness": 14.1
             }
         },
         {
-            "rank": 7,
-            "previousRank": 77,
-            "rankChange": 70,
-            "videoId": "DjyEYqGyIsc",
-            "title": "スタンミ・らいじんから互いの衝撃エピソード聞き大爆笑するバトラ【マリメコーチング-らいじん編】【2026/11/27】",
-            "channelId": "UC67WMeSJs-HwKb-pCN6Z63Q",
-            "channelName": "バトラ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/DjyEYqGyIsc/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T03:00:12Z",
-            "viewCount": 132367,
-            "viewIncrease": 40375,
-            "likeCount": 893,
-            "likeIncrease": 245,
-            "commentCount": 190,
-            "commentIncrease": 32,
-            "subscriberCount": 95000,
-            "durationSeconds": 1636,
-            "rawScore": 52.3,
-            "normalizedScore": 88.0,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 126.4,
-                "engagement": 23.6,
-                "subscriberRatio": 90.7,
-                "freshness": 21.7
-            }
-        },
-        {
-            "rank": 8,
-            "previousRank": 65,
-            "rankChange": 57,
-            "videoId": "Kq4GA3q5gRM",
-            "title": "【ゼンゼロ】限定S級「サンブリンガー」は強いのか？解説します。性能/音動機/ドライバ/PT編成…全てが分かる！【ゼンレスゾーンゼロ】",
-            "channelId": "UCjJmYy279ehSYSwR1A3fXtA",
-            "channelName": "マグロヘッド",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Kq4GA3q5gRM/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T04:00:06Z",
-            "viewCount": 229662,
-            "viewIncrease": 67005,
-            "likeCount": 3532,
-            "likeIncrease": 454,
-            "commentCount": 251,
-            "commentIncrease": 23,
-            "subscriberCount": 779000,
-            "durationSeconds": 1575,
-            "rawScore": 50.9,
-            "normalizedScore": 86.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 134.1,
-                "engagement": 21.2,
-                "subscriberRatio": 73.4,
-                "freshness": 22.2
-            }
-        },
-        {
-            "rank": 9,
-            "videoId": "DDS6eB9kuhM",
-            "title": "信号のない道で、インド人旅行者を渡らせた交通誘導員🇯🇵",
-            "channelId": "UCiLGA6OM_lLmMDZMTImgnxQ",
-            "channelName": "ニッポン感動注意報",
-            "thumbnailUrl": "https://i.ytimg.com/vi/DDS6eB9kuhM/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T15:00:34Z",
-            "viewCount": 1153,
-            "viewIncrease": 1153,
-            "likeCount": 9,
-            "likeIncrease": 9,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 4660,
-            "durationSeconds": 56,
-            "isShort": true,
-            "rawScore": 47.5,
-            "normalizedScore": 84.0,
-            "genres": [
-                {
-                    "slug": "travel",
-                    "name": "旅行",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 59.2,
-                "engagement": 25.7,
-                "subscriberRatio": 84.8,
-                "freshness": 32.9,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 10,
+            "rank": 23,
             "videoId": "lEyaDCJ2qhw",
             "title": "竹田氏が朝日新聞にキレる #ニュースあさ8時 #文化人放送局 #虎ノ門ニュース #百田尚樹 #日本保守党 #保守 #北村晴男 #政治 @百田尚樹チャンネル @弁護士北村晴男ちゃんねる #時事",
             "channelId": "UCXXR9reuIWT7WJhvVc5jpDA",
             "channelName": "ウサギの独り言チャンネル",
             "thumbnailUrl": "https://i.ytimg.com/vi/lEyaDCJ2qhw/maxresdefault.jpg",
             "publishedAt": "2026-11-28T04:15:04Z",
-            "viewCount": 62490,
-            "viewIncrease": 62490,
-            "likeCount": 1486,
-            "likeIncrease": 1486,
-            "commentCount": 55,
-            "commentIncrease": 55,
+            "viewCount": 122919,
+            "viewIncrease": 60429,
+            "likeCount": 2597,
+            "likeIncrease": 1111,
+            "commentCount": 94,
+            "commentIncrease": 39,
             "subscriberCount": 108000,
             "durationSeconds": 60,
             "isShort": true,
-            "rawScore": 47.1,
-            "normalizedScore": 82.0,
+            "rawScore": 36.4,
+            "normalizedScore": 60.0,
             "genres": [
                 {
                     "slug": "learning",
@@ -428,164 +890,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 119.6,
-                "engagement": 33.9,
-                "subscriberRatio": 94.1,
-                "freshness": 22.4,
+                "velocity": 126.9,
+                "engagement": 30.7,
+                "subscriberRatio": 93.7,
+                "freshness": 17.1,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 11,
-            "videoId": "3hCBitT2XMc",
-            "title": "「美容医療」市場が急拡大　自由診療魅力に“転身””直美”増加で…“命守る”地域の医師不足が深刻化",
-            "channelId": "UCoQBJMzcwmXrRSHBFAlTsIw",
-            "channelName": "FNNプライムオンライン",
-            "thumbnailUrl": "https://i.ytimg.com/vi/3hCBitT2XMc/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T12:30:00Z",
-            "viewCount": 18209,
-            "viewIncrease": 18209,
-            "likeCount": 47,
-            "likeIncrease": 47,
-            "subscriberCount": 2350000,
-            "durationSeconds": 927,
-            "rawScore": 46.2,
-            "normalizedScore": 80.0,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 100.8,
-                "engagement": 10.0,
-                "subscriberRatio": 47.4,
-                "freshness": 29.2
-            }
-        },
-        {
-            "rank": 12,
-            "videoId": "BtMssiPYL1c",
-            "title": "【新刊の紹介です！】日本文化史の受験勉強、どこから手をつけていいの？→この本を読んでみてください！",
-            "channelId": "UCzSU4Vjk2VBJFHPvB5SJxHA",
-            "channelName": "Historia Mundi　ムンディ先生",
-            "thumbnailUrl": "https://i.ytimg.com/vi/BtMssiPYL1c/sddefault.jpg",
-            "publishedAt": "2026-11-28T11:36:40Z",
-            "viewCount": 2133,
-            "viewIncrease": 2133,
-            "likeCount": 29,
-            "likeIncrease": 29,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 160000,
-            "durationSeconds": 292,
-            "rawScore": 43.2,
-            "normalizedScore": 78.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 68.4,
-                "engagement": 31.8,
-                "subscriberRatio": 53.2,
-                "freshness": 28.1
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "S--cZjnI25k",
-            "title": "明日話したくなる生き物の雑学3 #short #資格 #勉強 #脳 #記憶 #雑学 #解説 #合格 #生き物",
-            "channelId": "UCrdqGbQgY3jcjAHJ3IyYSFQ",
-            "channelName": "勉強の雑学",
-            "thumbnailUrl": "https://i.ytimg.com/vi/S--cZjnI25k/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T12:00:27Z",
-            "viewCount": 964,
-            "viewIncrease": 964,
-            "likeCount": 3,
-            "likeIncrease": 3,
+            "rank": 24,
+            "videoId": "zYep4FH0NPU",
+            "title": "高校数学の命綱！「増減表の重要性」 #勉強 #切り抜き #数学",
+            "channelId": "UCxLohCmWDYwpH5XZXDMf_9Q",
+            "channelName": "スタディサプリ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/zYep4FH0NPU/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T11:00:36Z",
+            "viewCount": 76,
+            "viewIncrease": 76,
+            "likeCount": 4,
+            "likeIncrease": 4,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 131,
-            "durationSeconds": 53,
+            "subscriberCount": 171000,
+            "durationSeconds": 45,
             "isShort": true,
-            "rawScore": 40.6,
-            "normalizedScore": 76.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 56.5,
-                "engagement": 11.1,
-                "subscriberRatio": 99.6,
-                "freshness": 28.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "gAwjD1-fpWU",
-            "title": "【経済ニュース】ニュースが株価に与える影響の解説は、プロフィールからご覧いただけます。📰#経済解説 #時事ニュース #日本経済 #株式市場 #お金の勉強",
-            "channelId": "UCR0_ec-sRFOJglW3LRt7NHQ",
-            "channelName": "企業分析の視点",
-            "thumbnailUrl": "https://i.ytimg.com/vi/gAwjD1-fpWU/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T20:26:51Z",
-            "viewCount": 36,
-            "viewIncrease": 36,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 0,
-            "durationSeconds": 100,
-            "rawScore": 39.9,
-            "normalizedScore": 74.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 13.9,
-                "engagement": 0.0,
-                "subscriberRatio": 63.9,
-                "freshness": 51.3
-            }
-        },
-        {
-            "rank": 15,
-            "videoId": "Y7JOPS8uzC4",
-            "title": "【解説】ロトムってなんでず～～～～っと強いの？？？",
-            "channelId": "UCGDAdoVs7er9UOIF9KzP99Q",
-            "channelName": "くろこのビクトリーロード",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Y7JOPS8uzC4/maxresdefault.jpg",
-            "publishedAt": "2026-11-27T12:16:53Z",
-            "viewCount": 318269,
-            "viewIncrease": 45700,
-            "likeCount": 2099,
-            "likeIncrease": 168,
-            "commentCount": 254,
-            "commentIncrease": 12,
-            "subscriberCount": 117000,
-            "durationSeconds": 1221,
-            "rawScore": 39.1,
-            "normalizedScore": 72.0,
+            "rawScore": 32.0,
+            "normalizedScore": 58.2,
             "genres": [
                 {
                     "slug": "learning",
@@ -594,31 +924,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 128.3,
-                "engagement": 16.4,
-                "subscriberRatio": 89.8,
-                "freshness": 16.7
+                "velocity": 21.7,
+                "engagement": 31.1,
+                "subscriberRatio": 18.4,
+                "freshness": 52.8,
+                "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 16,
+            "rank": 25,
             "videoId": "Nsr-5MYQx1g",
             "title": "昭和日本の失われた職業特殊技能3選",
             "channelId": "UC4tVPl8hCZXK7D-L5YPsxnQ",
             "channelName": "世界ビックリ雑学",
             "thumbnailUrl": "https://i.ytimg.com/vi/Nsr-5MYQx1g/maxresdefault.jpg",
             "publishedAt": "2026-11-27T02:00:21Z",
-            "viewCount": 3410755,
-            "viewIncrease": 228389,
-            "likeCount": 54860,
-            "likeIncrease": 2642,
-            "commentCount": 955,
-            "commentIncrease": 54,
+            "viewCount": 3733630,
+            "viewIncrease": 322875,
+            "likeCount": 59593,
+            "likeIncrease": 4733,
+            "commentCount": 1066,
+            "commentIncrease": 111,
             "subscriberCount": 183000,
             "durationSeconds": 25,
             "isShort": true,
-            "rawScore": 34.9,
-            "normalizedScore": 70.0,
+            "rawScore": 31.1,
+            "normalizedScore": 56.4,
             "genres": [
                 {
                     "slug": "cooking",
@@ -637,31 +968,65 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 152.8,
-                "engagement": 23.9,
-                "subscriberRatio": 102.4,
-                "freshness": 14.7,
+                "velocity": 152.3,
+                "engagement": 26.7,
+                "subscriberRatio": 106.2,
+                "freshness": 12.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 17,
+            "rank": 26,
+            "videoId": "Gl-RYKI1-gg",
+            "title": "彼氏が一生忘れられない「最高のYES」",
+            "channelId": "UCZlt8GJEa_-ADAADHP-lshA",
+            "channelName": "三つ葉のクローバー",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Gl-RYKI1-gg/maxresdefault.jpg",
+            "publishedAt": "2026-11-26T02:53:39Z",
+            "viewCount": 3940187,
+            "viewIncrease": 745375,
+            "likeCount": 52426,
+            "likeIncrease": 10612,
+            "commentCount": 522,
+            "commentIncrease": 103,
+            "subscriberCount": 24900,
+            "durationSeconds": 22,
+            "isShort": true,
+            "rawScore": 30.3,
+            "normalizedScore": 54.5,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 165.1,
+                "engagement": 24.0,
+                "subscriberRatio": 136.9,
+                "freshness": 10.9,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 27,
             "videoId": "Wme2UD8Q1Eo",
             "title": "【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信 【Day3】〜手配度６目指すぞ〜",
             "channelId": "UCX1xppLvuj03ubLio8jslyA",
             "channelName": "HikakinGames",
             "thumbnailUrl": "https://i.ytimg.com/vi/Wme2UD8Q1Eo/maxresdefault.jpg",
             "publishedAt": "2026-11-27T17:19:09Z",
-            "viewCount": 1592922,
-            "viewIncrease": 53576,
-            "likeCount": 14583,
-            "likeIncrease": 182,
-            "commentCount": 115,
-            "commentIncrease": 9,
-            "subscriberCount": 6710000,
+            "viewCount": 1641742,
+            "viewIncrease": 48820,
+            "likeCount": 14845,
+            "likeIncrease": 262,
+            "commentCount": 126,
+            "commentIncrease": 11,
+            "subscriberCount": 6720000,
             "durationSeconds": 23625,
-            "rawScore": 34.7,
-            "normalizedScore": 68.0,
+            "rawScore": 28.0,
+            "normalizedScore": 52.7,
             "genres": [
                 {
                     "slug": "gaming",
@@ -685,30 +1050,30 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.7,
-                "engagement": 14.8,
-                "subscriberRatio": 47.7,
-                "freshness": 18.0
+                "velocity": 123.6,
+                "engagement": 18.4,
+                "subscriberRatio": 46.7,
+                "freshness": 14.9
             }
         },
         {
-            "rank": 18,
+            "rank": 28,
             "videoId": "jtwW6KH4w-Q",
             "title": "「ストリートファイターリーグ JAPAN 2026」Division F 第8節　☆☆18時40分より初心者必見！SFリーグ: ウォームアップ☆☆",
             "channelId": "UCu2Fxqf37DAZ0ZhIsd1FZwA",
             "channelName": "Capcom Fighters JP",
             "thumbnailUrl": "https://i.ytimg.com/vi/jtwW6KH4w-Q/maxresdefault.jpg",
             "publishedAt": "2026-11-27T14:10:34Z",
-            "viewCount": 1001874,
-            "viewIncrease": 9824,
-            "likeCount": 6511,
-            "likeIncrease": 65,
-            "commentCount": 186,
-            "commentIncrease": 3,
-            "subscriberCount": 292000,
+            "viewCount": 1013192,
+            "viewIncrease": 11318,
+            "likeCount": 6543,
+            "likeIncrease": 32,
+            "commentCount": 191,
+            "commentIncrease": 5,
+            "subscriberCount": 293000,
             "durationSeconds": 15123,
-            "rawScore": 32.4,
-            "normalizedScore": 66.0,
+            "rawScore": 26.3,
+            "normalizedScore": 50.9,
             "genres": [
                 {
                     "slug": "gaming",
@@ -742,103 +1107,98 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 104.9,
-                "engagement": 20.7,
-                "subscriberRatio": 63.2,
-                "freshness": 17.1
+                "velocity": 101.4,
+                "engagement": 16.6,
+                "subscriberRatio": 64.7,
+                "freshness": 14.4
             }
         },
         {
-            "rank": 19,
-            "videoId": "Gl-RYKI1-gg",
-            "title": "彼氏が一生忘れられない「最高のYES」",
-            "channelId": "UCZlt8GJEa_-ADAADHP-lshA",
-            "channelName": "三つ葉のクローバー",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Gl-RYKI1-gg/maxresdefault.jpg",
-            "publishedAt": "2026-11-26T02:53:39Z",
-            "viewCount": 3194812,
-            "viewIncrease": 305472,
-            "likeCount": 41814,
-            "likeIncrease": 2907,
-            "commentCount": 419,
-            "commentIncrease": 23,
-            "subscriberCount": 24100,
-            "durationSeconds": 22,
+            "rank": 29,
+            "videoId": "cKrNOnBG6pM",
+            "title": "高市政権が12月に8万円追加減税！？これにネット民大歓喜 #ニュース #解説 #政治",
+            "channelId": "UC1XJ01wgexiFH4fmXDmK_pw",
+            "channelName": "うさ耳情報局",
+            "thumbnailUrl": "https://i.ytimg.com/vi/cKrNOnBG6pM/maxresdefault.jpg",
+            "publishedAt": "2026-11-25T12:06:08Z",
+            "viewCount": 333641,
+            "viewIncrease": 333641,
+            "likeCount": 5390,
+            "likeIncrease": 5390,
+            "commentCount": 593,
+            "commentIncrease": 593,
+            "subscriberCount": 120000,
+            "durationSeconds": 59,
             "isShort": true,
-            "rawScore": 31.1,
-            "normalizedScore": 64.0,
+            "rawScore": 24.9,
+            "normalizedScore": 49.1,
             "genres": [
                 {
                     "slug": "learning",
                     "name": "学習・情報",
-                    "confidence": 0.3
+                    "confidence": 0.9
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 157.2,
-                "engagement": 20.1,
-                "subscriberRatio": 127.6,
-                "freshness": 12.0,
+                "velocity": 145.0,
+                "engagement": 34.2,
+                "subscriberRatio": 111.1,
+                "freshness": 10.1,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 20,
-            "videoId": "mbREEdb9BuE",
-            "title": "【迷いを断つ、集中スイッチ】#ポモドーロタイマー #bgm #集中 #勉強 #勉強用bgm #音楽 #short #shorts #ショート #受験 #入試 #テスト #タイマー #冬",
-            "channelId": "UCLaZ4YHz_wkwT6AXvTW9ygQ",
-            "channelName": "4seasons Timer",
-            "thumbnailUrl": "https://i.ytimg.com/vi/mbREEdb9BuE/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T12:30:02Z",
-            "viewCount": 105,
-            "viewIncrease": 105,
-            "likeCount": 1,
-            "likeIncrease": 1,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 171,
-            "durationSeconds": 16,
+            "rank": 30,
+            "videoId": "Dpw2UPlb3oI",
+            "title": "避けられない男の本能 #shorts #おもしろ",
+            "channelId": "UCLGFW5DS4gPd8e3OJ3tryBA",
+            "channelName": "海外で笑おう",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Dpw2UPlb3oI/maxresdefault.jpg",
+            "publishedAt": "2026-11-25T10:45:11Z",
+            "viewCount": 3832920,
+            "viewIncrease": 433719,
+            "likeCount": 49299,
+            "likeIncrease": 4110,
+            "commentCount": 1000,
+            "commentIncrease": 77,
+            "subscriberCount": 152000,
+            "durationSeconds": 26,
             "isShort": true,
-            "rawScore": 29.7,
-            "normalizedScore": 62.0,
+            "rawScore": 24.7,
+            "normalizedScore": 47.3,
             "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.3
-                },
                 {
                     "slug": "learning",
                     "name": "学習・情報",
-                    "confidence": 0.3
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 25.6,
-                "engagement": 18.4,
-                "subscriberRatio": 75.5,
-                "freshness": 29.2,
+                "velocity": 156.8,
+                "engagement": 21.7,
+                "subscriberRatio": 111.4,
+                "freshness": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 21,
+            "rank": 31,
             "videoId": "5rMbeLZU33Q",
             "title": "R8 11/27 百田尚樹・有本香のニュース生放送　あさ8時！ 第962回",
             "channelId": "UC07a-1FKy4sJ4ZZTpp2RN5g",
             "channelName": "ニュースあさ8時!",
             "thumbnailUrl": "https://i.ytimg.com/vi/5rMbeLZU33Q/maxresdefault.jpg",
             "publishedAt": "2026-11-27T01:13:08Z",
-            "viewCount": 192583,
-            "viewIncrease": 5429,
-            "likeCount": 10050,
-            "likeIncrease": 81,
-            "commentCount": 319,
-            "commentIncrease": 4,
+            "viewCount": 200123,
+            "viewIncrease": 7540,
+            "likeCount": 10237,
+            "likeIncrease": 187,
+            "commentCount": 330,
+            "commentIncrease": 11,
             "subscriberCount": 337000,
             "durationSeconds": 4211,
-            "rawScore": 26.4,
-            "normalizedScore": 60.0,
+            "rawScore": 24.3,
+            "normalizedScore": 45.5,
             "genres": [
                 {
                     "slug": "learning",
@@ -852,97 +1212,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 95.9,
-                "engagement": 29.7,
-                "subscriberRatio": 55.2,
-                "freshness": 14.6
+                "velocity": 95.3,
+                "engagement": 36.4,
+                "subscriberRatio": 58.8,
+                "freshness": 12.8
             }
         },
         {
-            "rank": 22,
-            "videoId": "y1vUutHzuUg",
-            "title": "稲川会と山口組系組織の幹部らが乱闘 5人を逮捕",
-            "channelId": "UCkKVQ_GNjd8FbAuT6xDcWgg",
-            "channelName": "テレ東BIZ ダイジェスト",
-            "thumbnailUrl": "https://i.ytimg.com/vi/y1vUutHzuUg/maxresdefault.jpg",
-            "publishedAt": "2026-11-27T09:29:34Z",
-            "viewCount": 373874,
-            "viewIncrease": 49761,
-            "likeCount": 574,
-            "likeIncrease": 42,
-            "commentCount": 159,
-            "commentIncrease": 3,
-            "subscriberCount": 2680000,
-            "durationSeconds": 32,
-            "isShort": true,
-            "rawScore": 26.3,
-            "normalizedScore": 58.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 129.6,
-                "engagement": 6.2,
-                "subscriberRatio": 56.8,
-                "freshness": 16.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 22,
-            "videoId": "EmcSeYrO7Eo",
-            "title": "Jensen Huang’s Nvidia Ouster and Return: What Actually Happened | WSJ",
-            "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
-            "channelName": "The Wall Street Journal",
-            "thumbnailUrl": "https://i.ytimg.com/vi/EmcSeYrO7Eo/maxresdefault.jpg",
-            "publishedAt": "2026-11-25T22:41:04Z",
-            "viewCount": 243101,
-            "viewIncrease": 243101,
-            "likeCount": 1277,
-            "likeIncrease": 1277,
-            "commentCount": 140,
-            "commentIncrease": 140,
-            "subscriberCount": 6740000,
-            "durationSeconds": 434,
-            "rawScore": 26.3,
-            "normalizedScore": 58.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 140.2,
-                "engagement": 21.4,
-                "subscriberRatio": 64.0,
-                "freshness": 11.7
-            }
-        },
-        {
-            "rank": 24,
+            "rank": 32,
             "videoId": "WFFLRS45UM8",
             "title": "叱るポイント #志村けんコント #お笑い #面白い",
             "channelId": "UCzoXQir4eXzCwqTIfq6dCTA",
             "channelName": "旨いニュース",
             "thumbnailUrl": "https://i.ytimg.com/vi/WFFLRS45UM8/maxresdefault.jpg",
             "publishedAt": "2026-11-25T06:05:19Z",
-            "viewCount": 4197598,
-            "viewIncrease": 290773,
-            "likeCount": 45801,
-            "likeIncrease": 1762,
-            "commentCount": 314,
-            "commentIncrease": 13,
-            "subscriberCount": 54800,
+            "viewCount": 4504868,
+            "viewIncrease": 307270,
+            "likeCount": 49099,
+            "likeIncrease": 3298,
+            "commentCount": 342,
+            "commentIncrease": 28,
+            "subscriberCount": 56000,
             "durationSeconds": 32,
             "isShort": true,
-            "rawScore": 26.0,
-            "normalizedScore": 54.0,
+            "rawScore": 24.2,
+            "normalizedScore": 43.6,
             "genres": [
                 {
                     "slug": "learning",
@@ -951,31 +1245,114 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 156.4,
-                "engagement": 16.3,
-                "subscriberRatio": 118.1,
-                "freshness": 10.5,
+                "velocity": 151.6,
+                "engagement": 21.2,
+                "subscriberRatio": 118.5,
+                "freshness": 9.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 24,
+            "rank": 33,
+            "videoId": "MxxJPfSlATA",
+            "title": "50₹ vs 4000₹ stapler!😳 #gadget #experiment #productreview #staionery #shorts",
+            "channelId": "UCHEICvdeOiRfzpWZL3U1zMA",
+            "channelName": "Gaurav Maurya",
+            "thumbnailUrl": "https://i.ytimg.com/vi/MxxJPfSlATA/maxresdefault.jpg",
+            "publishedAt": "2026-11-17T14:13:50Z",
+            "viewCount": 10367148,
+            "viewIncrease": 105685,
+            "sevenDayViewIncrease": 2000372,
+            "likeCount": 212625,
+            "likeIncrease": 2396,
+            "commentCount": 10831,
+            "commentIncrease": 102,
+            "subscriberCount": 5630000,
+            "durationSeconds": 180,
+            "rawScore": 23.3,
+            "normalizedScore": 41.8,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 135.4,
+                "engagement": 33.9,
+                "subscriberRatio": 56.9,
+                "freshness": 5.9,
+                "sevenDayVelocity": 10.0
+            }
+        },
+        {
+            "rank": 34,
+            "videoId": "WCgCKRWtnMA",
+            "title": "家系総本山吉村会長の正直レビュー",
+            "channelId": "UC4tVPl8hCZXK7D-L5YPsxnQ",
+            "channelName": "世界ビックリ雑学",
+            "thumbnailUrl": "https://i.ytimg.com/vi/WCgCKRWtnMA/maxresdefault.jpg",
+            "publishedAt": "2026-11-25T03:38:38Z",
+            "viewCount": 7458709,
+            "viewIncrease": 377371,
+            "likeCount": 77398,
+            "likeIncrease": 3525,
+            "commentCount": 844,
+            "commentIncrease": 34,
+            "subscriberCount": 183000,
+            "durationSeconds": 28,
+            "isShort": true,
+            "rawScore": 23.2,
+            "normalizedScore": 40.0,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 154.7,
+                "engagement": 20.2,
+                "subscriberRatio": 107.9,
+                "freshness": 9.7,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 35,
             "videoId": "HPxHJ6e6JQY",
             "title": "【虎ノ門ニュース】丸山穂高×柳ヶ瀬裕文 2026/11/27(金)",
             "channelId": "UCuSPai4fj2nvwcCeyfq2sIA",
             "channelName": "真相深入り! 虎ノ門ニュース",
             "thumbnailUrl": "https://i.ytimg.com/vi/HPxHJ6e6JQY/maxresdefault.jpg",
             "publishedAt": "2026-11-27T00:40:53Z",
-            "viewCount": 295212,
-            "viewIncrease": 12531,
-            "likeCount": 4085,
-            "likeIncrease": 93,
+            "viewCount": 307784,
+            "viewIncrease": 12572,
+            "likeCount": 4236,
+            "likeIncrease": 151,
             "commentCount": 156,
-            "commentIncrease": 5,
+            "commentIncrease": 0,
             "subscriberCount": 1440000,
             "durationSeconds": 6051,
-            "rawScore": 26.0,
-            "normalizedScore": 54.0,
+            "rawScore": 21.8,
+            "normalizedScore": 38.2,
             "genres": [
                 {
                     "slug": "learning",
@@ -989,32 +1366,38 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 108.6,
-                "engagement": 22.4,
+                "velocity": 103.0,
+                "engagement": 20.1,
                 "subscriberRatio": 48.6,
-                "freshness": 14.5
+                "freshness": 12.7
             }
         },
         {
-            "rank": 26,
-            "videoId": "Dpw2UPlb3oI",
-            "title": "避けられない男の本能 #shorts #おもしろ",
-            "channelId": "UCLGFW5DS4gPd8e3OJ3tryBA",
-            "channelName": "海外で笑おう",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Dpw2UPlb3oI/maxresdefault.jpg",
-            "publishedAt": "2026-11-25T10:45:11Z",
-            "viewCount": 3399201,
-            "viewIncrease": 231753,
-            "likeCount": 45189,
-            "likeIncrease": 1929,
-            "commentCount": 923,
-            "commentIncrease": 37,
-            "subscriberCount": 151000,
-            "durationSeconds": 26,
+            "rank": 36,
+            "videoId": "f_ojEJAUHQw",
+            "title": "現役を引退したはずのロナウジーニョ #サッカー",
+            "channelId": "UCWmeAKK-vPabLW8Xtt6gDMQ",
+            "channelName": "アシフットボール-葦フットボール",
+            "thumbnailUrl": "https://i.ytimg.com/vi/f_ojEJAUHQw/maxresdefault.jpg",
+            "publishedAt": "2026-11-21T09:00:02Z",
+            "viewCount": 3797252,
+            "viewIncrease": 34812,
+            "sevenDayViewIncrease": 2574343,
+            "likeCount": 19192,
+            "likeIncrease": 166,
+            "commentCount": 211,
+            "commentIncrease": 0,
+            "subscriberCount": 121000,
+            "durationSeconds": 27,
             "isShort": true,
-            "rawScore": 25.6,
-            "normalizedScore": 50.0,
+            "rawScore": 21.7,
+            "normalizedScore": 36.4,
             "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.9
+                },
                 {
                     "slug": "learning",
                     "name": "学習・情報",
@@ -1022,80 +1405,132 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 153.0,
-                "engagement": 20.5,
-                "subscriberRatio": 104.7,
-                "freshness": 10.8,
+                "velocity": 118.5,
+                "engagement": 13.7,
+                "subscriberRatio": 86.5,
+                "freshness": 7.1,
+                "sevenDayVelocity": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 26,
-            "videoId": "WCgCKRWtnMA",
-            "title": "家系総本山吉村会長の正直レビュー",
-            "channelId": "UC4tVPl8hCZXK7D-L5YPsxnQ",
-            "channelName": "世界ビックリ雑学",
-            "thumbnailUrl": "https://i.ytimg.com/vi/WCgCKRWtnMA/maxresdefault.jpg",
-            "publishedAt": "2026-11-25T03:38:38Z",
-            "viewCount": 7081338,
-            "viewIncrease": 418412,
-            "likeCount": 73873,
-            "likeIncrease": 3325,
-            "commentCount": 810,
-            "commentIncrease": 37,
-            "subscriberCount": 183000,
-            "durationSeconds": 28,
+            "rank": 37,
+            "videoId": "y1vUutHzuUg",
+            "title": "稲川会と山口組系組織の幹部らが乱闘 5人を逮捕",
+            "channelId": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+            "channelName": "テレ東BIZ ダイジェスト",
+            "thumbnailUrl": "https://i.ytimg.com/vi/y1vUutHzuUg/maxresdefault.jpg",
+            "publishedAt": "2026-11-27T09:29:34Z",
+            "viewCount": 411707,
+            "viewIncrease": 37833,
+            "likeCount": 627,
+            "likeIncrease": 53,
+            "commentCount": 164,
+            "commentIncrease": 5,
+            "subscriberCount": 2680000,
+            "durationSeconds": 32,
             "isShort": true,
-            "rawScore": 25.6,
-            "normalizedScore": 50.0,
+            "rawScore": 21.4,
+            "normalizedScore": 34.5,
             "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                },
                 {
                     "slug": "learning",
                     "name": "学習・情報",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.2
+                    "confidence": 0.5
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 162.0,
-                "engagement": 19.0,
-                "subscriberRatio": 109.0,
-                "freshness": 10.4,
+                "velocity": 119.8,
+                "engagement": 9.5,
+                "subscriberRatio": 53.8,
+                "freshness": 13.7,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 28,
+            "rank": 37,
+            "videoId": "qcFaL1wfrP4",
+            "title": "中国さん、高市タラップ事件が炎上しすぎて\"クソみたいな釈明\"をし更に大炎上ｗｗｗ",
+            "channelId": "UC67XaHuGbx2RzMhyhtXcfZA",
+            "channelName": "じゃぱん応援隊",
+            "thumbnailUrl": "https://i.ytimg.com/vi/qcFaL1wfrP4/maxresdefault.jpg",
+            "publishedAt": "2026-11-21T13:26:41Z",
+            "viewCount": 1126978,
+            "viewIncrease": 2381,
+            "sevenDayViewIncrease": 556891,
+            "likeCount": 12732,
+            "likeIncrease": 7,
+            "commentCount": 2313,
+            "commentIncrease": 2,
+            "subscriberCount": 79200,
+            "durationSeconds": 799,
+            "rawScore": 21.4,
+            "normalizedScore": 34.5,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 77.8,
+                "engagement": 19.3,
+                "subscriberRatio": 62.0,
+                "freshness": 7.2,
+                "sevenDayVelocity": 10.0
+            }
+        },
+        {
+            "rank": 39,
+            "videoId": "Tfpa3wMUogQ",
+            "title": "【EV補助金】1100億円を使い切り…継続すべき？日本はEVにシフトすべき？自動車産業の未来を議論｜アベプラ",
+            "channelId": "UCB1dgsqLiEp57oDAyNV_vww",
+            "channelName": "ABEMA Prime #アベプラ【公式】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Tfpa3wMUogQ/maxresdefault.jpg",
+            "publishedAt": "2026-11-26T10:00:12Z",
+            "viewCount": 385115,
+            "viewIncrease": 19770,
+            "likeCount": 870,
+            "likeIncrease": 45,
+            "commentCount": 1600,
+            "commentIncrease": 71,
+            "subscriberCount": 2140000,
+            "durationSeconds": 2615,
+            "rawScore": 21.0,
+            "normalizedScore": 30.9,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 109.9,
+                "engagement": 24.6,
+                "subscriberRatio": 49.3,
+                "freshness": 11.4
+            }
+        },
+        {
+            "rank": 39,
             "videoId": "iFJDgp2rMkQ",
             "title": "【速報】iPadもiPhoneもAir安過ぎる!SE3も安い!Amazonブラックフライデーセール特集!iPhoneやiPadから生活用品も!",
             "channelId": "UCV4KlwQA-H7XnT3or0m53Hg",
             "channelName": "みずおじさん / 誰でも分かるスマホ講座",
             "thumbnailUrl": "https://i.ytimg.com/vi/iFJDgp2rMkQ/maxresdefault.jpg",
             "publishedAt": "2026-11-26T19:10:35Z",
-            "viewCount": 253259,
-            "viewIncrease": 15450,
-            "likeCount": 924,
-            "likeIncrease": 33,
-            "commentCount": 45,
+            "viewCount": 264428,
+            "viewIncrease": 11169,
+            "likeCount": 962,
+            "likeIncrease": 38,
+            "commentCount": 48,
             "commentIncrease": 3,
             "subscriberCount": 712000,
             "durationSeconds": 2358,
-            "rawScore": 25.1,
-            "normalizedScore": 46.0,
+            "rawScore": 21.0,
+            "normalizedScore": 30.9,
             "genres": [
                 {
                     "slug": "cooking",
@@ -1119,131 +1554,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 111.8,
-                "engagement": 12.5,
-                "subscriberRatio": 58.5,
-                "freshness": 13.7
+                "velocity": 101.2,
+                "engagement": 16.0,
+                "subscriberRatio": 55.0,
+                "freshness": 12.2
             }
         },
         {
-            "rank": 29,
-            "videoId": "4NdCraATV0Q",
-            "title": "【簡単ニュース要約】AIとの会話が流出?パスワードや個人情報は入れないで",
-            "channelId": "UCwXdQ6RNGSOW6cV9Lp5KboA",
-            "channelName": "簡単ニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/4NdCraATV0Q/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T22:00:14Z",
-            "viewCount": 4,
-            "viewIncrease": 4,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 11,
-            "durationSeconds": 38,
-            "isShort": true,
-            "rawScore": 24.3,
-            "normalizedScore": 44.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.95
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 2.3,
-                "engagement": 0.0,
-                "subscriberRatio": 40.3,
-                "freshness": 66.9,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 30,
-            "videoId": "MxxJPfSlATA",
-            "title": "50₹ vs 4000₹ stapler!😳 #gadget #experiment #productreview #staionery #shorts",
-            "channelId": "UCHEICvdeOiRfzpWZL3U1zMA",
-            "channelName": "Gaurav Maurya",
-            "thumbnailUrl": "https://i.ytimg.com/vi/MxxJPfSlATA/maxresdefault.jpg",
-            "publishedAt": "2026-11-17T14:13:50Z",
-            "viewCount": 10261463,
-            "viewIncrease": 67922,
-            "sevenDayViewIncrease": 2338429,
-            "likeCount": 210229,
-            "likeIncrease": 1217,
-            "commentCount": 10729,
-            "commentIncrease": 51,
-            "subscriberCount": 5620000,
-            "durationSeconds": 180,
-            "rawScore": 23.1,
-            "normalizedScore": 42.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 134.3,
-                "engagement": 31.1,
-                "subscriberRatio": 52.1,
-                "freshness": 6.0,
-                "sevenDayVelocity": 10.0
-            }
-        },
-        {
-            "rank": 31,
-            "videoId": "H--WtBk3cak",
-            "title": "軍艦を無人水上艇で リビア・北欧沖でもウクライナ攻勢拡大 和平協議“安全の保証”は【報道ステーション】(2026年11月23日)",
-            "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-            "channelName": "ANNnewsCH",
-            "thumbnailUrl": "https://i.ytimg.com/vi/H--WtBk3cak/sddefault.jpg",
-            "publishedAt": "2026-11-23T16:21:57Z",
-            "viewCount": 962212,
-            "viewIncrease": 962212,
-            "likeCount": 1858,
-            "likeIncrease": 1858,
-            "commentCount": 718,
-            "commentIncrease": 718,
-            "subscriberCount": 5100000,
-            "durationSeconds": 550,
-            "rawScore": 22.9,
-            "normalizedScore": 40.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 161.1,
-                "engagement": 16.5,
-                "subscriberRatio": 81.9,
-                "freshness": 8.8
-            }
-        },
-        {
-            "rank": 32,
+            "rank": 41,
             "videoId": "_-FUAjAjWB0",
             "title": "【ケイコ・フジモリ大統領来日】高市首相や天皇陛下と会談  「太平洋を隔てた友人」と首相  陛下とはスペイン語であいさつも",
             "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
             "channelName": "日テレNEWS",
             "thumbnailUrl": "https://i.ytimg.com/vi/_-FUAjAjWB0/maxresdefault.jpg",
             "publishedAt": "2026-11-20T08:12:31Z",
-            "viewCount": 1388244,
-            "viewIncrease": 18920,
-            "sevenDayViewIncrease": 467523,
-            "likeCount": 7937,
-            "likeIncrease": 92,
-            "commentCount": 622,
-            "commentIncrease": 4,
+            "viewCount": 1399837,
+            "viewIncrease": 11593,
+            "sevenDayViewIncrease": 413883,
+            "likeCount": 8009,
+            "likeIncrease": 72,
+            "commentCount": 621,
+            "commentIncrease": 0,
             "subscriberCount": 3400000,
             "durationSeconds": 1154,
-            "rawScore": 22.2,
-            "normalizedScore": 38.0,
+            "rawScore": 20.5,
+            "normalizedScore": 27.3,
             "genres": [
                 {
                     "slug": "learning",
@@ -1257,31 +1592,132 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 114.9,
-                "engagement": 17.6,
-                "subscriberRatio": 43.8,
-                "freshness": 6.9,
+                "velocity": 101.8,
+                "engagement": 15.4,
+                "subscriberRatio": 38.6,
+                "freshness": 6.7,
                 "sevenDayVelocity": 10.0
             }
         },
         {
-            "rank": 32,
-            "videoId": "Tfpa3wMUogQ",
-            "title": "【EV補助金】1100億円を使い切り…継続すべき？日本はEVにシフトすべき？自動車産業の未来を議論｜アベプラ",
-            "channelId": "UCB1dgsqLiEp57oDAyNV_vww",
-            "channelName": "ABEMA Prime #アベプラ【公式】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Tfpa3wMUogQ/maxresdefault.jpg",
-            "publishedAt": "2026-11-26T10:00:12Z",
-            "viewCount": 365345,
-            "viewIncrease": 12162,
-            "likeCount": 825,
-            "likeIncrease": 25,
-            "commentCount": 1529,
-            "commentIncrease": 36,
-            "subscriberCount": 2140000,
-            "durationSeconds": 2615,
-            "rawScore": 22.2,
-            "normalizedScore": 38.0,
+            "rank": 41,
+            "videoId": "p9J-UTKYW5A",
+            "title": "【やさしいニュース解説】NVIDIAに中国スパイ疑惑　フアン氏の復帰に米政府が動いた理由",
+            "channelId": "UCwfdFBh8tD6xi4kMdZeFQvA",
+            "channelName": "いつかやる社長歴史総合",
+            "thumbnailUrl": "https://i.ytimg.com/vi/p9J-UTKYW5A/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T09:14:12Z",
+            "viewCount": 12,
+            "viewIncrease": 12,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 2760,
+            "durationSeconds": 772,
+            "rawScore": 20.5,
+            "normalizedScore": 27.3,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 6.2,
+                "engagement": 0.0,
+                "subscriberRatio": 41.2,
+                "freshness": 43.2
+            }
+        },
+        {
+            "rank": 43,
+            "videoId": "BPaAFbxklBc",
+            "title": "【解説まとめ】米中露首脳会談の“深層”　得をしたのはどの国か？覇権争い続ける3か国、それぞれの思惑と日本への影響",
+            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
+            "channelName": "読売テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/BPaAFbxklBc/maxresdefault.jpg",
+            "publishedAt": "2026-11-23T11:00:13Z",
+            "viewCount": 171501,
+            "viewIncrease": 171501,
+            "likeCount": 897,
+            "likeIncrease": 897,
+            "commentCount": 75,
+            "commentIncrease": 75,
+            "subscriberCount": 1020000,
+            "durationSeconds": 3638,
+            "rawScore": 19.4,
+            "normalizedScore": 23.6,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.95
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 134.9,
+                "engagement": 20.3,
+                "subscriberRatio": 80.6,
+                "freshness": 8.2
+            }
+        },
+        {
+            "rank": 44,
+            "videoId": "L5GZ7BQ4-j8",
+            "title": "ニュース解説：GPS が届かない場所で位置を知る：Trimble の表彰から #Shorts",
+            "channelId": "UCCaFrXdcodC1QaWeODAnpig",
+            "channelName": "やさしい産業技術と法令",
+            "thumbnailUrl": "https://i.ytimg.com/vi/L5GZ7BQ4-j8/maxresdefault.jpg",
+            "publishedAt": "2026-11-29T10:20:28Z",
+            "viewCount": 3,
+            "viewIncrease": 3,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 1,
+            "durationSeconds": 146,
+            "rawScore": 19.0,
+            "normalizedScore": 21.8,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.8
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 1.8,
+                "engagement": 0.0,
+                "subscriberRatio": 37.3,
+                "freshness": 48.5
+            }
+        },
+        {
+            "rank": 44,
+            "videoId": "EmcSeYrO7Eo",
+            "title": "Jensen Huang’s Nvidia Ouster and Return: What Actually Happened | WSJ",
+            "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+            "channelName": "The Wall Street Journal",
+            "thumbnailUrl": "https://i.ytimg.com/vi/EmcSeYrO7Eo/maxresdefault.jpg",
+            "publishedAt": "2026-11-25T22:41:04Z",
+            "viewCount": 280089,
+            "viewIncrease": 36988,
+            "likeCount": 1394,
+            "likeIncrease": 117,
+            "commentCount": 147,
+            "commentIncrease": 7,
+            "subscriberCount": 6740000,
+            "durationSeconds": 434,
+            "rawScore": 19.0,
+            "normalizedScore": 21.8,
             "genres": [
                 {
                     "slug": "learning",
@@ -1290,30 +1726,170 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 108.2,
-                "engagement": 23.1,
-                "subscriberRatio": 44.1,
-                "freshness": 12.7
+                "velocity": 119.4,
+                "engagement": 14.6,
+                "subscriberRatio": 43.7,
+                "freshness": 10.7
             }
         },
         {
-            "rank": 34,
+            "rank": 46,
+            "videoId": "sA3s5eCa1eQ",
+            "title": "【高橋洋一が斬る】米中露首脳会談「平和宣言は戦争勝手宣言」ウラ設定は台湾・イラン・ウクライナ「こんな解説とびっきりだけ」中国一番の非礼は？／片岡剛士が成長戦略重点を解説「歳入110兆超え財源心配ない」",
+            "channelId": "UCvF5vIejmf-H_XSluaBldfg",
+            "channelName": "静岡朝日テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sA3s5eCa1eQ/maxresdefault.jpg",
+            "publishedAt": "2026-11-20T12:17:50Z",
+            "viewCount": 1001973,
+            "viewIncrease": 796,
+            "sevenDayViewIncrease": 223612,
+            "likeCount": 8263,
+            "likeIncrease": 6,
+            "commentCount": 871,
+            "commentIncrease": 1,
+            "subscriberCount": 204000,
+            "durationSeconds": 3302,
+            "rawScore": 18.7,
+            "normalizedScore": 18.2,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.95
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 61.3,
+                "engagement": 27.1,
+                "subscriberRatio": 40.1,
+                "freshness": 6.8,
+                "sevenDayVelocity": 10.0
+            }
+        },
+        {
+            "rank": 47,
+            "videoId": "D87rf9qr_cA",
+            "title": "【タカオカ解説】APEC後の帰り道で何が？南米が寄り道した皇室外交とトランプ大統領の直行帰国劇【かんさい情報ネットten.】",
+            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
+            "channelName": "読売テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/D87rf9qr_cA/maxresdefault.jpg",
+            "publishedAt": "2026-11-23T11:30:07Z",
+            "viewCount": 1255713,
+            "viewIncrease": 53004,
+            "likeCount": 7603,
+            "likeIncrease": 263,
+            "commentCount": 330,
+            "commentIncrease": 13,
+            "subscriberCount": 1020000,
+            "durationSeconds": 1049,
+            "rawScore": 17.4,
+            "normalizedScore": 16.4,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.95
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 124.9,
+                "engagement": 18.1,
+                "subscriberRatio": 67.9,
+                "freshness": 8.2
+            }
+        },
+        {
+            "rank": 48,
+            "videoId": "qrABbyCKy2I",
+            "title": "【タカオカ解説】エヌビディアCEO電撃復帰！トランプ大統領の介入と政権後継者の権力争い【かんさい情報ネットten.】",
+            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
+            "channelName": "読売テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/qrABbyCKy2I/maxresdefault.jpg",
+            "publishedAt": "2026-11-24T11:30:10Z",
+            "viewCount": 490142,
+            "viewIncrease": 25108,
+            "likeCount": 2083,
+            "likeIncrease": 67,
+            "commentCount": 131,
+            "commentIncrease": 5,
+            "subscriberCount": 1020000,
+            "durationSeconds": 824,
+            "rawScore": 16.9,
+            "normalizedScore": 14.5,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.95
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 113.5,
+                "engagement": 13.8,
+                "subscriberRatio": 59.8,
+                "freshness": 9.0
+            }
+        },
+        {
+            "rank": 49,
+            "videoId": "KFm_8x2fk4I",
+            "title": "unique geometry box part -2 #gadget #productreview #unboxing #stationery #shorts",
+            "channelId": "UCHEICvdeOiRfzpWZL3U1zMA",
+            "channelName": "Gaurav Maurya",
+            "thumbnailUrl": "https://i.ytimg.com/vi/KFm_8x2fk4I/maxresdefault.jpg",
+            "publishedAt": "2026-11-20T13:37:12Z",
+            "viewCount": 5046445,
+            "viewIncrease": 161545,
+            "likeCount": 175771,
+            "likeIncrease": 6023,
+            "commentCount": 13778,
+            "commentIncrease": 472,
+            "subscriberCount": 5630000,
+            "durationSeconds": 178,
+            "rawScore": 16.7,
+            "normalizedScore": 12.7,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 141.8,
+                "engagement": 42.8,
+                "subscriberRatio": 61.5,
+                "freshness": 6.8
+            }
+        },
+        {
+            "rank": 50,
             "videoId": "NSZfMzRyq-c",
             "title": "高市タラップ事件の新証言！中国現地の機体誘導員が衝撃の暴露",
             "channelId": "UCAPpxMVxcbix9NEckFS5hLg",
             "channelName": "コースケTV【時事ニュース】",
             "thumbnailUrl": "https://i.ytimg.com/vi/NSZfMzRyq-c/maxresdefault.jpg",
             "publishedAt": "2026-11-25T08:19:46Z",
-            "viewCount": 531977,
-            "viewIncrease": 3961,
-            "likeCount": 7458,
-            "likeIncrease": 22,
-            "commentCount": 563,
-            "commentIncrease": 4,
+            "viewCount": 534976,
+            "viewIncrease": 2999,
+            "likeCount": 7478,
+            "likeIncrease": 20,
+            "commentCount": 562,
+            "commentIncrease": 0,
             "subscriberCount": 232000,
             "durationSeconds": 677,
-            "rawScore": 18.2,
-            "normalizedScore": 34.0,
+            "rawScore": 14.8,
+            "normalizedScore": 10.9,
             "genres": [
                 {
                     "slug": "travel",
@@ -1342,563 +1918,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 91.2,
-                "engagement": 24.1,
-                "subscriberRatio": 55.9,
-                "freshness": 10.7
-            }
-        },
-        {
-            "rank": 35,
-            "videoId": "sA3s5eCa1eQ",
-            "title": "【高橋洋一が斬る】米中露首脳会談「平和宣言は戦争勝手宣言」ウラ設定は台湾・イラン・ウクライナ「こんな解説とびっきりだけ」中国一番の非礼は？／片岡剛士が成長戦略重点を解説「歳入110兆超え財源心配ない」",
-            "channelId": "UCvF5vIejmf-H_XSluaBldfg",
-            "channelName": "静岡朝日テレビニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/sA3s5eCa1eQ/maxresdefault.jpg",
-            "publishedAt": "2026-11-20T12:17:50Z",
-            "viewCount": 1001177,
-            "viewIncrease": 689,
-            "sevenDayViewIncrease": 330880,
-            "likeCount": 8257,
-            "likeIncrease": 0,
-            "commentCount": 870,
-            "commentIncrease": 1,
-            "subscriberCount": 204000,
-            "durationSeconds": 3302,
-            "rawScore": 18.0,
-            "normalizedScore": 32.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.95
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 64.8,
-                "engagement": 11.0,
-                "subscriberRatio": 38.5,
-                "freshness": 7.0,
-                "sevenDayVelocity": 10.0
-            }
-        },
-        {
-            "rank": 36,
-            "videoId": "BbT-onj2HTQ",
-            "title": "「台湾の与党、5から9に躍進」でも台北では敗北 総統選の前哨戦、中国はどう出る?【約1分でニュース解説】#shorts #台湾 #中国",
-            "channelId": "UCjI3bGAbG6P7lR7j6vcHjOw",
-            "channelName": "世界の毎日1分ニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/BbT-onj2HTQ/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T22:00:23Z",
-            "viewCount": 1,
-            "viewIncrease": 1,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 24,
-            "durationSeconds": 75,
-            "rawScore": 17.8,
-            "normalizedScore": 30.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.95
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 0.6,
-                "engagement": 0.0,
-                "subscriberRatio": 26.0,
-                "freshness": 66.9
-            }
-        },
-        {
-            "rank": 36,
-            "videoId": "D87rf9qr_cA",
-            "title": "【タカオカ解説】APEC後の帰り道で何が？南米が寄り道した皇室外交とトランプ大統領の直行帰国劇【かんさい情報ネットten.】",
-            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
-            "channelName": "読売テレビニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/D87rf9qr_cA/maxresdefault.jpg",
-            "publishedAt": "2026-11-23T11:30:07Z",
-            "viewCount": 1202709,
-            "viewIncrease": 41318,
-            "likeCount": 7340,
-            "likeIncrease": 138,
-            "commentCount": 317,
-            "commentIncrease": 4,
-            "subscriberCount": 1020000,
-            "durationSeconds": 1049,
-            "rawScore": 17.8,
-            "normalizedScore": 30.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.95
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 126.8,
-                "engagement": 13.5,
-                "subscriberRatio": 65.2,
-                "freshness": 8.7
-            }
-        },
-        {
-            "rank": 38,
-            "videoId": "6OVlIF885I0",
-            "title": "【元eggモデル死亡】「前日もケンカを」川端かな子さんの友人が証言…北原誠容疑者を逮捕 殺意の立証にハードルか｜ABEMA的ニュースショー",
-            "channelId": "UCk5a240pQsTVT9CWPnTyIJw",
-            "channelName": "ABEMAニュース【公式】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/6OVlIF885I0/maxresdefault.jpg",
-            "publishedAt": "2026-11-24T10:00:27Z",
-            "viewCount": 499524,
-            "viewIncrease": 13352,
-            "likeCount": 1072,
-            "likeIncrease": 41,
-            "commentCount": 441,
-            "commentIncrease": 16,
-            "subscriberCount": 1160000,
-            "durationSeconds": 2643,
-            "rawScore": 17.4,
-            "normalizedScore": 26.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.75
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 109.6,
-                "engagement": 21.1,
-                "subscriberRatio": 51.6,
-                "freshness": 9.5
-            }
-        },
-        {
-            "rank": 38,
-            "videoId": "qrABbyCKy2I",
-            "title": "【タカオカ解説】エヌビディアCEO電撃復帰！トランプ大統領の介入と政権後継者の権力争い【かんさい情報ネットten.】",
-            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
-            "channelName": "読売テレビニュース",
-            "thumbnailUrl": "https://i.ytimg.com/vi/qrABbyCKy2I/maxresdefault.jpg",
-            "publishedAt": "2026-11-24T11:30:10Z",
-            "viewCount": 465034,
-            "viewIncrease": 17817,
-            "likeCount": 2016,
-            "likeIncrease": 37,
-            "commentCount": 126,
-            "commentIncrease": 2,
-            "subscriberCount": 1020000,
-            "durationSeconds": 824,
-            "rawScore": 17.4,
-            "normalizedScore": 26.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.95
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 114.0,
-                "engagement": 11.1,
-                "subscriberRatio": 56.1,
-                "freshness": 9.6
-            }
-        },
-        {
-            "rank": 40,
-            "videoId": "EYZ50HscGaw",
-            "title": "unique geometry box✨ #gadget #productreview #geometry #stationery #shorts",
-            "channelId": "UCHEICvdeOiRfzpWZL3U1zMA",
-            "channelName": "Gaurav Maurya",
-            "thumbnailUrl": "https://i.ytimg.com/vi/EYZ50HscGaw/maxresdefault.jpg",
-            "publishedAt": "2026-11-15T13:32:00Z",
-            "viewCount": 3894505,
-            "viewIncrease": 3894505,
-            "likeCount": 82026,
-            "likeIncrease": 82026,
-            "commentCount": 2039,
-            "commentIncrease": 2039,
-            "subscriberCount": 5620000,
-            "durationSeconds": 176,
-            "rawScore": 17.2,
-            "normalizedScore": 22.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 182.4,
-                "engagement": 30.9,
-                "subscriberRatio": 96.0,
-                "freshness": 5.6
-            }
-        },
-        {
-            "rank": 41,
-            "videoId": "KFm_8x2fk4I",
-            "title": "unique geometry box part -2 #gadget #productreview #unboxing #stationery #shorts",
-            "channelId": "UCHEICvdeOiRfzpWZL3U1zMA",
-            "channelName": "Gaurav Maurya",
-            "thumbnailUrl": "https://i.ytimg.com/vi/KFm_8x2fk4I/maxresdefault.jpg",
-            "publishedAt": "2026-11-20T13:37:12Z",
-            "viewCount": 4884900,
-            "viewIncrease": 106184,
-            "likeCount": 169748,
-            "likeIncrease": 2518,
-            "commentCount": 13306,
-            "commentIncrease": 137,
-            "subscriberCount": 5620000,
-            "durationSeconds": 178,
-            "rawScore": 16.4,
-            "normalizedScore": 20.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 141.1,
-                "engagement": 35.5,
-                "subscriberRatio": 57.0,
-                "freshness": 7.0
-            }
-        },
-        {
-            "rank": 42,
-            "videoId": "qcFaL1wfrP4",
-            "title": "中国さん、高市タラップ事件が炎上しすぎて\"クソみたいな釈明\"をし更に大炎上ｗｗｗ",
-            "channelId": "UC67XaHuGbx2RzMhyhtXcfZA",
-            "channelName": "じゃぱん応援隊",
-            "thumbnailUrl": "https://i.ytimg.com/vi/qcFaL1wfrP4/maxresdefault.jpg",
-            "publishedAt": "2026-11-21T13:26:41Z",
-            "viewCount": 1124597,
-            "viewIncrease": 8319,
-            "likeCount": 12725,
-            "likeIncrease": 29,
-            "commentCount": 2311,
-            "commentIncrease": 4,
-            "subscriberCount": 79100,
-            "durationSeconds": 799,
-            "rawScore": 14.7,
-            "normalizedScore": 18.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 102.4,
-                "engagement": 18.1,
-                "subscriberRatio": 75.6,
-                "freshness": 7.5
-            }
-        },
-        {
-            "rank": 43,
-            "videoId": "akfKdcUM6xU",
-            "title": "ウクライナがクリミア橋を“総攻撃” 米中ロ会談後‥強硬プーチン氏の本音は？【11月23日(月) #報道1930】",
-            "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-            "channelName": "TBS NEWS DIG Powered by JNN",
-            "thumbnailUrl": "https://i.ytimg.com/vi/akfKdcUM6xU/maxresdefault.jpg",
-            "publishedAt": "2026-11-23T15:00:06Z",
-            "viewCount": 304814,
-            "viewIncrease": 13700,
-            "likeCount": 958,
-            "likeIncrease": 33,
-            "commentCount": 231,
-            "commentIncrease": 5,
-            "subscriberCount": 3440000,
-            "durationSeconds": 3929,
-            "rawScore": 14.5,
-            "normalizedScore": 16.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 110.0,
-                "engagement": 15.0,
-                "subscriberRatio": 40.3,
-                "freshness": 8.8
-            }
-        },
-        {
-            "rank": 44,
-            "videoId": "i2JSgDqf610",
-            "title": "㊗️20万回再生！【APEC冷遇報道】須田慎一郎氏「オールドメディアと野党は待ち望んでいた」 竹田恒泰氏、段差は「ダッサって感じ」 #shorts",
-            "channelId": "UCjvrwmTTtjA5-F7gi1B0uFg",
-            "channelName": "キーウィの政治ch",
-            "thumbnailUrl": "https://i.ytimg.com/vi/i2JSgDqf610/maxresdefault.jpg",
-            "publishedAt": "2026-11-21T12:00:23Z",
-            "viewCount": 294024,
-            "viewIncrease": 2814,
-            "likeCount": 5744,
-            "likeIncrease": 65,
-            "commentCount": 77,
-            "commentIncrease": 1,
-            "subscriberCount": 37600,
-            "durationSeconds": 145,
-            "rawScore": 14.0,
-            "normalizedScore": 14.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 86.0,
-                "engagement": 30.2,
-                "subscriberRatio": 71.9,
-                "freshness": 7.4
-            }
-        },
-        {
-            "rank": 45,
-            "videoId": "d7kmv2W4toc",
-            "title": "レコード大賞発表！！誰が取っても大荒れとしか思えないネットの反応が話題に #ニュース #解説 #時事ネタ",
-            "channelId": "UC1XJ01wgexiFH4fmXDmK_pw",
-            "channelName": "うさ耳情報局",
-            "thumbnailUrl": "https://i.ytimg.com/vi/d7kmv2W4toc/maxresdefault.jpg",
-            "publishedAt": "2026-11-23T10:54:38Z",
-            "viewCount": 214629,
-            "viewIncrease": 889,
-            "likeCount": 3303,
-            "likeIncrease": 6,
-            "commentCount": 521,
-            "commentIncrease": 3,
-            "subscriberCount": 120000,
-            "durationSeconds": 63,
-            "rawScore": 12.7,
-            "normalizedScore": 12.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.9
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 68.6,
-                "engagement": 31.0,
-                "subscriberRatio": 46.9,
-                "freshness": 8.7
-            }
-        },
-        {
-            "rank": 46,
-            "videoId": "f_ojEJAUHQw",
-            "title": "現役を引退したはずのロナウジーニョ #サッカー",
-            "channelId": "UCWmeAKK-vPabLW8Xtt6gDMQ",
-            "channelName": "アシフットボール-葦フットボール",
-            "thumbnailUrl": "https://i.ytimg.com/vi/f_ojEJAUHQw/maxresdefault.jpg",
-            "publishedAt": "2026-11-21T09:00:02Z",
-            "viewCount": 3762440,
-            "viewIncrease": 15227,
-            "likeCount": 19026,
-            "likeIncrease": 58,
-            "commentCount": 211,
-            "commentIncrease": 0,
-            "subscriberCount": 121000,
-            "durationSeconds": 27,
-            "isShort": true,
-            "rawScore": 12.6,
-            "normalizedScore": 10.0,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.9
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 111.6,
-                "engagement": 12.3,
-                "subscriberRatio": 77.5,
-                "freshness": 7.4,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 47,
-            "videoId": "8oIaBKJkl1U",
-            "title": "高市首相のAPEC後、中国が強い不満をあらわに 日本に厳しい要求",
-            "channelId": "UCO6MPzpxNTzPJCg_lsmsMMQ",
-            "channelName": "余波NEWS",
-            "thumbnailUrl": "https://i.ytimg.com/vi/8oIaBKJkl1U/maxresdefault.jpg",
-            "publishedAt": "2026-11-22T10:21:29Z",
-            "viewCount": 357577,
-            "viewIncrease": 303,
-            "likeCount": 1967,
-            "likeIncrease": 1,
-            "commentCount": 476,
-            "commentIncrease": 0,
-            "subscriberCount": 957,
-            "durationSeconds": 732,
-            "rawScore": 12.0,
-            "normalizedScore": 8.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 52.5,
-                "engagement": 11.4,
-                "subscriberRatio": 87.0,
-                "freshness": 8.0
-            }
-        },
-        {
-            "rank": 48,
-            "videoId": "SsipCiREGb0",
-            "title": "【ざまぁ】中国国営テレビ、高市総理だけ消して大誤算…消された国のリストを見て世界が気づいた中国の本音",
-            "channelId": "UCfwRVLOnSyzTiNn0GkODimw",
-            "channelName": "クロマク",
-            "thumbnailUrl": "https://i.ytimg.com/vi/SsipCiREGb0/maxresdefault.jpg",
-            "publishedAt": "2026-11-23T00:21:24Z",
-            "viewCount": 303019,
-            "viewIncrease": 401,
-            "likeCount": 5146,
-            "likeIncrease": 6,
-            "commentCount": 303,
-            "commentIncrease": 0,
-            "subscriberCount": 28000,
-            "durationSeconds": 1345,
-            "rawScore": 11.0,
-            "normalizedScore": 6.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 56.7,
-                "engagement": 21.7,
-                "subscriberRatio": 54.0,
-                "freshness": 8.3
-            }
-        },
-        {
-            "rank": 49,
-            "videoId": "lc7XVWw-DTo",
-            "title": "【革ジャン不倫OK】ジェンスン・ファン氏がNVIDIAのCEOに復帰することについて解説します",
-            "channelId": "UCXjTiSGclQLVVU83GVrRM4w",
-            "channelName": "堀江貴文 ホリエモン",
-            "thumbnailUrl": "https://i.ytimg.com/vi/lc7XVWw-DTo/maxresdefault.jpg",
-            "publishedAt": "2026-11-23T15:41:26Z",
-            "viewCount": 249876,
-            "viewIncrease": 899,
-            "likeCount": 1943,
-            "likeIncrease": 1,
-            "commentCount": 184,
-            "commentIncrease": 0,
-            "subscriberCount": 2130000,
-            "durationSeconds": 360,
-            "rawScore": 8.2,
-            "normalizedScore": 4.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 68.8,
-                "engagement": 5.8,
-                "subscriberRatio": 17.9,
-                "freshness": 8.8
-            }
-        },
-        {
-            "rank": 50,
-            "videoId": "_9UzxyQrExo",
-            "title": "楽天証券の資産情報流出にブチギレた被害者2万人が集団訴訟へ！！ #ニュース #解説 #時事ネタ",
-            "channelId": "UC1XJ01wgexiFH4fmXDmK_pw",
-            "channelName": "うさ耳情報局",
-            "thumbnailUrl": "https://i.ytimg.com/vi/_9UzxyQrExo/maxresdefault.jpg",
-            "publishedAt": "2026-11-22T05:14:53Z",
-            "viewCount": 241915,
-            "viewIncrease": 153,
-            "likeCount": 4909,
-            "likeIncrease": 4,
-            "commentCount": 338,
-            "commentIncrease": 0,
-            "subscriberCount": 120000,
-            "durationSeconds": 54,
-            "isShort": true,
-            "rawScore": 6.5,
-            "normalizedScore": 2.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.9
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 42.6,
-                "engagement": 25.8,
-                "subscriberRatio": 28.5,
-                "freshness": 7.8,
-                "formatAdjustment": 85.0
+                "velocity": 81.3,
+                "engagement": 15.9,
+                "subscriberRatio": 52.9,
+                "freshness": 9.9
             }
         }
     ]
