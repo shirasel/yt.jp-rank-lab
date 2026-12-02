@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-01T06:07:36.683725594Z",
+    "generatedAt": "2026-12-02T07:16:40.425983348Z",
     "period": "24h",
     "genre": {
         "slug": "sports",
@@ -7,27 +7,133 @@
         "confidence": 0.7
     },
     "status": "official",
-    "totalVideos": 28,
-    "totalChannels": 27,
+    "totalVideos": 32,
+    "totalChannels": 31,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "pogEFtRD-Jc",
-            "title": "#テニス #tiktok秋のスポーツキャンペーン ある選手が、なんとその場で日本の審判に激しく罵倒した！",
-            "channelId": "UCoVRAXZjFnXRs7qHLZ3UwnA",
-            "channelName": "TiTiMYnb",
-            "thumbnailUrl": "https://i.ytimg.com/vi/pogEFtRD-Jc/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T02:01:52Z",
-            "viewCount": 13555,
-            "viewIncrease": 13555,
-            "likeCount": 121,
-            "likeIncrease": 121,
-            "commentCount": 10,
-            "commentIncrease": 10,
-            "subscriberCount": 1450,
-            "durationSeconds": 62,
-            "rawScore": 100.0,
+            "videoId": "khPGl9lRtwk",
+            "title": "たちかわ競輪　サンケイスポーツ杯　モーニング　FII・ガールズ　2日目",
+            "channelId": "UCqm3b6_IkDSBezhVrJUmt1A",
+            "channelName": "立川ライブ中継",
+            "thumbnailUrl": "https://i.ytimg.com/vi/khPGl9lRtwk/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T03:01:07Z",
+            "viewCount": 17235,
+            "viewIncrease": 17235,
+            "likeCount": 40,
+            "likeIncrease": 40,
+            "subscriberCount": 9650,
+            "durationSeconds": 11761,
+            "rawScore": 86.3,
             "normalizedScore": 100.0,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 100.0,
+                "engagement": 9.4,
+                "subscriberRatio": 106.3,
+                "freshness": 40.0
+            }
+        },
+        {
+            "rank": 2,
+            "videoId": "PIiNbH-DlM4",
+            "title": "内股の芸術！これが井上康生だ！#柔道 #judo #スポーツ",
+            "channelId": "UC8YrGP9Fn-PFh7jCSNCMz4w",
+            "channelName": "TATAMI TV",
+            "thumbnailUrl": "https://i.ytimg.com/vi/PIiNbH-DlM4/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T04:23:02Z",
+            "viewCount": 8625,
+            "viewIncrease": 8625,
+            "likeCount": 110,
+            "likeIncrease": 110,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 8360,
+            "durationSeconds": 10,
+            "isShort": true,
+            "rawScore": 80.9,
+            "normalizedScore": 96.8,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 89.5,
+                "engagement": 20.5,
+                "subscriberRatio": 100.3,
+                "freshness": 45.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "ZeOeUyM7qhc",
+            "title": "本当のスポーツマンシップとは、自分より強い相手を称え、その頂点への道を後押しすること",
+            "channelId": "UCKbjtmJs6cm5JFfImypFmLQ",
+            "channelName": "野球記",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ZeOeUyM7qhc/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T03:21:59Z",
+            "viewCount": 8738,
+            "viewIncrease": 8738,
+            "likeCount": 237,
+            "likeIncrease": 237,
+            "commentCount": 6,
+            "commentIncrease": 6,
+            "subscriberCount": 109000,
+            "durationSeconds": 70,
+            "rawScore": 80.7,
+            "normalizedScore": 93.5,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 89.7,
+                "engagement": 33.8,
+                "subscriberRatio": 72.6,
+                "freshness": 41.2
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "Mg_UkJrgPbM",
+            "title": "世界のスポーツ大会で日本人選手とサポーターが毎回絶賛される本当の理由5選",
+            "channelId": "UC3fj_lTJgYZbVlwNWZIUY7g",
+            "channelName": "面白い経済学",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Mg_UkJrgPbM/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T22:00:13Z",
+            "viewCount": 8136,
+            "viewIncrease": 8136,
+            "likeCount": 490,
+            "likeIncrease": 490,
+            "commentCount": 2,
+            "commentIncrease": 2,
+            "subscriberCount": 1560,
+            "durationSeconds": 155,
+            "rawScore": 72.4,
+            "normalizedScore": 90.3,
             "genres": [
                 {
                     "slug": "sports",
@@ -36,70 +142,201 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 96.3,
-                "engagement": 26.0,
-                "subscriberRatio": 124.3,
-                "freshness": 40.5
+                "velocity": 88.6,
+                "engagement": 36.3,
+                "subscriberRatio": 117.9,
+                "freshness": 29.8
             }
         },
         {
-            "rank": 2,
-            "videoId": "FUSUZ09GETU",
-            "title": "今永昇太 レンジャーズが正式発表「テキサスへようこそ！」⚾ #Shorts",
-            "channelId": "UCaaTdC7w8oLzi4k4YcJUrZQ",
-            "channelName": "トレンドニュースがざっくりわかる",
-            "thumbnailUrl": "https://i.ytimg.com/vi/FUSUZ09GETU/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T05:21:49Z",
-            "viewCount": 309,
-            "viewIncrease": 309,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 137,
-            "durationSeconds": 32,
-            "isShort": true,
-            "rawScore": 72.8,
-            "normalizedScore": 96.3,
+            "rank": 5,
+            "videoId": "-QvF2epdNkk",
+            "title": "「ストリートファイターリーグ JAPAN 2026」Division S 第9節　☆☆18時40分より初心者必見！SFリーグ: ウォームアップ☆☆",
+            "channelId": "UCu2Fxqf37DAZ0ZhIsd1FZwA",
+            "channelName": "Capcom Fighters JP",
+            "thumbnailUrl": "https://i.ytimg.com/vi/-QvF2epdNkk/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T14:07:31Z",
+            "viewCount": 1094087,
+            "viewIncrease": 1094087,
+            "likeCount": 5878,
+            "likeIncrease": 5878,
+            "commentCount": 307,
+            "commentIncrease": 307,
+            "subscriberCount": 293000,
+            "durationSeconds": 14887,
+            "rawScore": 67.7,
+            "normalizedScore": 87.1,
             "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.5
+                },
                 {
                     "slug": "learning",
                     "name": "学習・情報",
-                    "confidence": 0.65
+                    "confidence": 0.2
                 },
                 {
                     "slug": "sports",
                     "name": "スポーツ",
                     "confidence": 0.2
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.1
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.1
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 40.0,
-                "engagement": 14.8,
-                "subscriberRatio": 87.3,
-                "freshness": 60.3,
+                "velocity": 163.1,
+                "engagement": 19.0,
+                "subscriberRatio": 114.3,
+                "freshness": 22.9
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "B2iGDvOmIdg",
+            "title": "【もう終わりだよこのスポーツ！】MLB ロックアウト突入【プロ野球反応集】【2chスレ】【なんG】",
+            "channelId": "UCJgpTVEsD6r_vHJ5sIw9kYg",
+            "channelName": "こちら野球の反応集 プロ野球 野球なんj",
+            "thumbnailUrl": "https://i.ytimg.com/vi/B2iGDvOmIdg/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T01:05:33Z",
+            "viewCount": 2499,
+            "viewIncrease": 2499,
+            "likeCount": 24,
+            "likeIncrease": 24,
+            "commentCount": 59,
+            "commentIncrease": 59,
+            "subscriberCount": 52500,
+            "durationSeconds": 124,
+            "rawScore": 63.3,
+            "normalizedScore": 83.9,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 70.8,
+                "engagement": 43.4,
+                "subscriberRatio": 67.0,
+                "freshness": 35.0
+            }
+        },
+        {
+            "rank": 7,
+            "videoId": "CdDsiOPVmZc",
+            "title": "クロース「バルセロナはCL優勝出来ない」 #サッカー #ラリーガ #バルセロナ#クロース  #スポーツダブルcrpキャンペーン",
+            "channelId": "UCVzwr6v-9PFXVNuyNcqrABg",
+            "channelName": "よーいち【マドリディスタ】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/CdDsiOPVmZc/sddefault.jpg",
+            "publishedAt": "2026-12-02T04:30:22Z",
+            "viewCount": 176,
+            "viewIncrease": 176,
+            "likeCount": 2,
+            "likeIncrease": 2,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 0,
+            "durationSeconds": 69,
+            "rawScore": 60.9,
+            "normalizedScore": 80.6,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 32.2,
+                "engagement": 19.7,
+                "subscriberRatio": 81.1,
+                "freshness": 45.8
+            }
+        },
+        {
+            "rank": 8,
+            "videoId": "qYwLC1By6Is",
+            "title": "うざかった？笑　#スポーツ #ジュニアアスリート #ドレミの歌",
+            "channelId": "UCbsthOR92_wC9Sg_ahpj8pw",
+            "channelName": "JPCチャンネル",
+            "thumbnailUrl": "https://i.ytimg.com/vi/qYwLC1By6Is/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T07:00:24Z",
+            "viewCount": 180,
+            "viewIncrease": 180,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 1970,
+            "durationSeconds": 60,
+            "isShort": true,
+            "rawScore": 60.2,
+            "normalizedScore": 77.4,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 32.5,
+                "engagement": 0.0,
+                "subscriberRatio": 74.0,
+                "freshness": 66.4,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 3,
-            "videoId": "kPQvhgk8PhA",
-            "title": "GON's クッキング　豚バラもやしのすき焼き #shorts #独身男性 #料理 #一人暮らし料理 #簡単レシピ #簡単男飯 #cooking #自炊 #独男クッキング",
+            "rank": 9,
+            "videoId": "7uVixLvsRcE",
+            "title": "GON's クッキング　シンプル野菜かき揚げ #shorts #料理  #一人暮らし料理 #簡単レシピ #簡単男飯 #cooking #自炊 #独男クッキング",
             "channelId": "UCJ3777vI0I_GxMCvFkkVYeA",
             "channelName": "GON",
-            "thumbnailUrl": "https://i.ytimg.com/vi/kPQvhgk8PhA/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T02:30:33Z",
-            "viewCount": 554,
-            "viewIncrease": 554,
-            "likeCount": 9,
-            "likeIncrease": 9,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 606,
-            "durationSeconds": 60,
+            "thumbnailUrl": "https://i.ytimg.com/vi/7uVixLvsRcE/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T02:30:38Z",
+            "viewCount": 658,
+            "viewIncrease": 658,
+            "likeCount": 12,
+            "likeIncrease": 12,
+            "commentCount": 2,
+            "commentIncrease": 2,
+            "subscriberCount": 609,
+            "durationSeconds": 56,
             "isShort": true,
-            "rawScore": 65.1,
-            "normalizedScore": 92.6,
+            "rawScore": 60.1,
+            "normalizedScore": 74.2,
             "genres": [
                 {
                     "slug": "cooking",
@@ -123,338 +360,231 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 48.4,
-                "engagement": 39.6,
-                "subscriberRatio": 93.6,
-                "freshness": 42.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "wly6lMjFw88",
-            "title": "大学院を修了した優秀なスポーツ選手3人#fyp#芸能人#工藤公康#稀勢の里",
-            "channelId": "UCX_wGhXbJT6dXSbiVmGgU2w",
-            "channelName": "芸能人スクープ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/wly6lMjFw88/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T01:00:28Z",
-            "viewCount": 2401,
-            "viewIncrease": 2401,
-            "likeCount": 25,
-            "likeIncrease": 25,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 52800,
-            "durationSeconds": 62,
-            "rawScore": 58.3,
-            "normalizedScore": 88.9,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 70.2,
-                "engagement": 19.0,
-                "subscriberRatio": 66.5,
-                "freshness": 37.5
-            }
-        },
-        {
-            "rank": 5,
-            "videoId": "ELU-mSeni6w",
-            "title": "スカッシュがスポーツ界の失敗作と呼ばれる理由",
-            "channelId": "UCg5JNx1ZdAtvKqjL--baL5A",
-            "channelName": "ショートアタック",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ELU-mSeni6w/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T05:00:21Z",
-            "viewCount": 582,
-            "viewIncrease": 582,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 30100,
-            "durationSeconds": 58,
-            "isShort": true,
-            "rawScore": 58.0,
-            "normalizedScore": 85.2,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 49.1,
-                "engagement": 14.2,
-                "subscriberRatio": 57.2,
-                "freshness": 56.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 6,
-            "videoId": "MBQldgqGPFY",
-            "title": "シャドーストライカー#スポーツダブルcrpキャンペーン #サッカー #サッカー戦術",
-            "channelId": "UCfaJpUgeUrbI2hXkpRlHCYg",
-            "channelName": "FootBall Base〜サッカーの秘密基地〜",
-            "thumbnailUrl": "https://i.ytimg.com/vi/MBQldgqGPFY/maxresdefault.jpg",
-            "publishedAt": "2026-11-30T22:25:04Z",
-            "viewCount": 1132,
-            "viewIncrease": 1132,
-            "likeCount": 2,
-            "likeIncrease": 2,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 10,
-            "durationSeconds": 75,
-            "rawScore": 54.0,
-            "normalizedScore": 81.5,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 58.9,
-                "engagement": 8.0,
-                "subscriberRatio": 101.3,
-                "freshness": 32.1
-            }
-        },
-        {
-            "rank": 7,
-            "videoId": "J6KdxcqUzOQ",
-            "title": "スポーツも資本主義も人間が勝手に作ったゲームで熱狂できないから山に登っていたと語る成田悠輔",
-            "channelId": "UC36bPYUSITnyWexPc7BeOew",
-            "channelName": "MISO Mood",
-            "thumbnailUrl": "https://i.ytimg.com/vi/J6KdxcqUzOQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T00:00:30Z",
-            "viewCount": 1172,
-            "viewIncrease": 1172,
-            "likeCount": 9,
-            "likeIncrease": 9,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 19500,
-            "durationSeconds": 208,
-            "rawScore": 51.2,
-            "normalizedScore": 77.8,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 59.4,
-                "engagement": 16.9,
-                "subscriberRatio": 69.5,
-                "freshness": 35.1
-            }
-        },
-        {
-            "rank": 8,
-            "videoId": "mboHnMGYl8U",
-            "title": "🔸キャッチャーのスローイングBaseball Professional Training College #日本プロスポーツ専門学校 #野球 #baseball #キャッチャー #catcher",
-            "channelId": "UCQ6AUZTMF7oQ1hg-F90Odgw",
-            "channelName": "学校法人 尚徳館  日本プロスポーツ専門学校硬式野球部",
-            "thumbnailUrl": "https://i.ytimg.com/vi/mboHnMGYl8U/maxresdefault.jpg",
-            "publishedAt": "2026-11-30T20:00:32Z",
-            "viewCount": 8544,
-            "viewIncrease": 8544,
-            "likeCount": 33,
-            "likeIncrease": 33,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 8270,
-            "durationSeconds": 8,
-            "isShort": true,
-            "rawScore": 49.3,
-            "normalizedScore": 74.1,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 89.3,
-                "engagement": 12.4,
-                "subscriberRatio": 100.4,
-                "freshness": 28.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 9,
-            "videoId": "vyHTnaTjDJw",
-            "title": "【アップを勉強🏀】小さいボールでドリブル！ #Shorts #京都ハンナリーズ #もりもり部屋",
-            "channelId": "UC-Aw7lwHIeFDsBEYC4nhW6A",
-            "channelName": "もりもり部屋【Basketball MoriMori】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vyHTnaTjDJw/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T01:08:14Z",
-            "viewCount": 1627,
-            "viewIncrease": 1627,
-            "likeCount": 5,
-            "likeIncrease": 5,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 36800,
-            "durationSeconds": 11,
-            "isShort": true,
-            "rawScore": 47.9,
-            "normalizedScore": 70.4,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 64.3,
-                "engagement": 18.3,
-                "subscriberRatio": 66.2,
-                "freshness": 37.8,
+                "velocity": 50.9,
+                "engagement": 37.6,
+                "subscriberRatio": 95.5,
+                "freshness": 38.4,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 10,
-            "videoId": "n9MJUln0qHU",
-            "title": "レイオフ4つのコツ#スポーツダブルcrpキャンペーン #サッカー #サッカー戦術",
-            "channelId": "UCfaJpUgeUrbI2hXkpRlHCYg",
-            "channelName": "FootBall Base〜サッカーの秘密基地〜",
-            "thumbnailUrl": "https://i.ytimg.com/vi/n9MJUln0qHU/maxresdefault.jpg",
-            "publishedAt": "2026-11-30T19:06:04Z",
-            "viewCount": 1097,
-            "viewIncrease": 1097,
-            "likeCount": 2,
-            "likeIncrease": 2,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 10,
-            "durationSeconds": 82,
-            "rawScore": 46.4,
-            "normalizedScore": 66.7,
+            "videoId": "vlA4Q7TLt5c",
+            "title": "【武道・武術】父親の伝説更新！？YASUができない風船瞬きしないチャレンジを父親にややらせてみた！！#aikido  ＃karate #martial #武道 #空手＃筋トレ",
+            "channelId": "UCUu1RXivcsExBBDeD7vy3cg",
+            "channelName": "YASU道",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vlA4Q7TLt5c/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T09:00:36Z",
+            "viewCount": 3129119,
+            "viewIncrease": 3129119,
+            "likeCount": 55944,
+            "likeIncrease": 55944,
+            "commentCount": 1303,
+            "commentIncrease": 1303,
+            "subscriberCount": 616000,
+            "durationSeconds": 25,
+            "isShort": true,
+            "rawScore": 56.2,
+            "normalizedScore": 71.0,
             "genres": [
                 {
                     "slug": "sports",
                     "name": "スポーツ",
-                    "confidence": 0.99
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 58.4,
-                "engagement": 8.1,
-                "subscriberRatio": 101.0,
-                "freshness": 27.7
+                "velocity": 179.0,
+                "engagement": 28.8,
+                "subscriberRatio": 117.6,
+                "freshness": 20.3,
+                "formatAdjustment": 85.0
             }
         },
         {
             "rank": 11,
-            "videoId": "FbwogVYMU4I",
-            "title": "【高校駅伝】創部2年目で全国へ！エナジックスポーツ陸上部（沖縄テレビ）2026/11/30",
-            "channelId": "UCjPVLguFrd6DTfHl2McrPjw",
-            "channelName": "沖縄ニュースOTV",
-            "thumbnailUrl": "https://i.ytimg.com/vi/FbwogVYMU4I/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T02:18:29Z",
-            "viewCount": 526,
-            "viewIncrease": 526,
+            "videoId": "69v9_By--e8",
+            "title": "スポーツを辞める子が26%から5%に減った、大人の関わり方",
+            "channelId": "UCO9152lYjfMkqmCo_DMEXoQ",
+            "channelName": "親学.com『親の一言で、結果は変わる』",
+            "thumbnailUrl": "https://i.ytimg.com/vi/69v9_By--e8/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T03:07:20Z",
+            "viewCount": 698,
+            "viewIncrease": 698,
             "likeCount": 3,
             "likeIncrease": 3,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 88200,
-            "durationSeconds": 411,
-            "rawScore": 44.4,
-            "normalizedScore": 63.0,
+            "subscriberCount": 90,
+            "durationSeconds": 58,
+            "isShort": true,
+            "rawScore": 55.1,
+            "normalizedScore": 67.7,
             "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.45
-                },
                 {
                     "slug": "sports",
                     "name": "スポーツ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.1
+                    "confidence": 0.8
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 47.6,
-                "engagement": 14.9,
-                "subscriberRatio": 44.6,
-                "freshness": 41.5
+                "velocity": 51.7,
+                "engagement": 13.0,
+                "subscriberRatio": 96.1,
+                "freshness": 40.3,
+                "formatAdjustment": 85.0
             }
         },
         {
             "rank": 12,
+            "videoId": "sP86H-UH3og",
+            "title": "おっちょこちょいなミスをしちゃう愉快なテニス選手たち #テニス",
+            "channelId": "UCZADPCsw-NO4bSy3VHHLUvg",
+            "channelName": "スポーツ研究所",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sP86H-UH3og/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T09:00:33Z",
+            "viewCount": 1207299,
+            "viewIncrease": 1207299,
+            "likeCount": 5314,
+            "likeIncrease": 5314,
+            "commentCount": 64,
+            "commentIncrease": 64,
+            "subscriberCount": 43700,
+            "durationSeconds": 25,
+            "isShort": true,
+            "rawScore": 54.4,
+            "normalizedScore": 64.5,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 164.6,
+                "engagement": 14.4,
+                "subscriberRatio": 136.0,
+                "freshness": 20.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 13,
+            "videoId": "dwq_ez0hiyk",
+            "title": "宇宙から帰還すると起こる恐ろしい現象",
+            "channelId": "UCKCDdjjV8BvGwyiUqxaOCJw",
+            "channelName": "美味い",
+            "thumbnailUrl": "https://i.ytimg.com/vi/dwq_ez0hiyk/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T02:20:27Z",
+            "viewCount": 2838549,
+            "viewIncrease": 2838549,
+            "likeCount": 41819,
+            "likeIncrease": 41819,
+            "commentCount": 366,
+            "commentIncrease": 366,
+            "subscriberCount": 252000,
+            "durationSeconds": 26,
+            "isShort": true,
+            "rawScore": 50.1,
+            "normalizedScore": 61.3,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 177.6,
+                "engagement": 24.1,
+                "subscriberRatio": 126.3,
+                "freshness": 18.0,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 14,
+            "videoId": "ilO7gH1jUhs",
+            "title": "【ビビる瞬間のヤバ顔集】#shorts #体操",
+            "channelId": "UCLOl-BrCoVqzSnBsjemMkeQ",
+            "channelName": "【現役体操選手】シダックス shidaks",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ilO7gH1jUhs/maxresdefault.jpg",
+            "publishedAt": "2026-11-30T07:00:35Z",
+            "viewCount": 8741249,
+            "viewIncrease": 8741249,
+            "likeCount": 95479,
+            "likeIncrease": 95479,
+            "commentCount": 363,
+            "commentIncrease": 363,
+            "subscriberCount": 1350000,
+            "durationSeconds": 68,
+            "rawScore": 47.3,
+            "normalizedScore": 58.1,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 194.6,
+                "engagement": 20.4,
+                "subscriberRatio": 120.3,
+                "freshness": 14.1
+            }
+        },
+        {
+            "rank": 15,
+            "videoId": "gYKdLPavcfQ",
+            "title": "武庫之荘でMMA（総合格闘技）　ボクシング＆スポーツジムBMC　2026年12月1日　復習動画1",
+            "channelId": "UCEF6KYvUSpTZQMOAc__06rQ",
+            "channelName": "吉沢陸",
+            "thumbnailUrl": "https://i.ytimg.com/vi/gYKdLPavcfQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T22:36:29Z",
+            "viewCount": 882,
+            "viewIncrease": 882,
+            "likeCount": 4,
+            "likeIncrease": 4,
+            "subscriberCount": 10300,
+            "durationSeconds": 45,
+            "isShort": true,
+            "rawScore": 36.9,
+            "normalizedScore": 54.8,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 55.2,
+                "engagement": 13.4,
+                "subscriberRatio": 73.3,
+                "freshness": 30.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 16,
             "videoId": "0D1FWzFwlYM",
-            "title": "㊗️200万再生㊗️高校生の時、カーブを投げられなかった桑田真澄 ＃野球 ＃野球ニュース",
+            "title": "㊗️250万再生㊗️高校生の時、カーブを投げられなかった桑田真澄 ＃野球 ＃野球ニュース",
             "channelId": "UCzUD0ZpNocRL6VEA0gnlzKA",
             "channelName": "野球の殿堂",
             "thumbnailUrl": "https://i.ytimg.com/vi/0D1FWzFwlYM/maxresdefault.jpg",
             "publishedAt": "2026-11-29T03:00:36Z",
-            "viewCount": 1806293,
-            "viewIncrease": 541400,
-            "likeCount": 9581,
-            "likeIncrease": 2536,
-            "commentCount": 285,
-            "commentIncrease": 66,
-            "subscriberCount": 11200,
+            "viewCount": 2358318,
+            "viewIncrease": 552025,
+            "likeCount": 13263,
+            "likeIncrease": 3682,
+            "commentCount": 352,
+            "commentIncrease": 67,
+            "subscriberCount": 11600,
             "durationSeconds": 116,
-            "rawScore": 43.5,
-            "normalizedScore": 59.3,
+            "rawScore": 35.3,
+            "normalizedScore": 51.6,
             "genres": [
                 {
                     "slug": "sports",
@@ -468,30 +598,30 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 158.9,
-                "engagement": 16.1,
-                "subscriberRatio": 142.1,
-                "freshness": 13.7
+                "velocity": 152.0,
+                "engagement": 18.4,
+                "subscriberRatio": 141.9,
+                "freshness": 11.3
             }
         },
         {
-            "rank": 13,
+            "rank": 17,
             "videoId": "lqmKwbjkF1M",
             "title": "【DAY2】配信者ハイパーゲーム大会FINAL",
             "channelId": "UCtV6XPQFY9LW8qI5kPr80Zg",
             "channelName": "mellow-fan【公式】",
             "thumbnailUrl": "https://i.ytimg.com/vi/lqmKwbjkF1M/maxresdefault.jpg",
             "publishedAt": "2026-11-29T12:43:11Z",
-            "viewCount": 6656549,
-            "viewIncrease": 113887,
-            "likeCount": 37775,
-            "likeIncrease": 619,
-            "commentCount": 3855,
-            "commentIncrease": 83,
-            "subscriberCount": 77800,
+            "viewCount": 6790811,
+            "viewIncrease": 134262,
+            "likeCount": 38553,
+            "likeIncrease": 778,
+            "commentCount": 3914,
+            "commentIncrease": 59,
+            "subscriberCount": 77900,
             "durationSeconds": 27521,
-            "rawScore": 39.7,
-            "normalizedScore": 55.6,
+            "rawScore": 31.1,
+            "normalizedScore": 48.4,
             "genres": [
                 {
                     "slug": "gaming",
@@ -535,30 +665,30 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 135.2,
-                "engagement": 22.6,
-                "subscriberRatio": 104.1,
-                "freshness": 15.2
+                "velocity": 130.5,
+                "engagement": 21.0,
+                "subscriberRatio": 105.9,
+                "freshness": 12.1
             }
         },
         {
-            "rank": 14,
+            "rank": 18,
             "videoId": "0B5lJ4Ff9Gc",
             "title": "高校時代から大物の中田翔＆残念な高校生だった西山秀ニ🥹そして糸井嘉男は…",
             "channelId": "UCfcMoyG-qNji15FQmstHbvA",
             "channelName": "気になる🍎切り抜き",
             "thumbnailUrl": "https://i.ytimg.com/vi/0B5lJ4Ff9Gc/maxresdefault.jpg",
             "publishedAt": "2026-11-28T21:03:06Z",
-            "viewCount": 2293403,
-            "viewIncrease": 239982,
-            "likeCount": 13278,
-            "likeIncrease": 1405,
-            "commentCount": 226,
-            "commentIncrease": 8,
-            "subscriberCount": 46900,
+            "viewCount": 2668553,
+            "viewIncrease": 375150,
+            "likeCount": 15260,
+            "likeIncrease": 1982,
+            "commentCount": 242,
+            "commentIncrease": 16,
+            "subscriberCount": 47600,
             "durationSeconds": 87,
-            "rawScore": 36.4,
-            "normalizedScore": 51.9,
+            "rawScore": 30.9,
+            "normalizedScore": 45.2,
             "genres": [
                 {
                     "slug": "learning",
@@ -572,31 +702,65 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 146.5,
-                "engagement": 15.9,
-                "subscriberRatio": 117.7,
-                "freshness": 13.0
+                "velocity": 146.1,
+                "engagement": 15.4,
+                "subscriberRatio": 122.4,
+                "freshness": 10.9
             }
         },
         {
-            "rank": 15,
+            "rank": 19,
+            "videoId": "wj1jHJiieKM",
+            "title": "迷惑扱いされた老人の正体が現役F1選手だった件🏎️",
+            "channelId": "UCunPpLLx1G3ofm78QDOKNvg",
+            "channelName": "奇跡の瞬間",
+            "thumbnailUrl": "https://i.ytimg.com/vi/wj1jHJiieKM/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T12:30:18Z",
+            "viewCount": 3345997,
+            "viewIncrease": 3345997,
+            "likeCount": 31495,
+            "likeIncrease": 31495,
+            "commentCount": 381,
+            "commentIncrease": 381,
+            "subscriberCount": 103000,
+            "durationSeconds": 57,
+            "isShort": true,
+            "rawScore": 29.9,
+            "normalizedScore": 41.9,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.5
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 180.1,
+                "engagement": 20.7,
+                "subscriberRatio": 137.8,
+                "freshness": 10.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 20,
             "videoId": "bbWns1Zuzo0",
             "title": "元10秒台のステゴロパンチャーズのジュンさんとたくやさんのIShowSpeedの100m走のタイムを見た反応",
             "channelId": "UCneWK5jlVUxvGkajYOo6eCg",
             "channelName": "ケチャップチャップ",
             "thumbnailUrl": "https://i.ytimg.com/vi/bbWns1Zuzo0/maxresdefault.jpg",
             "publishedAt": "2026-11-29T07:30:10Z",
-            "viewCount": 1620991,
-            "viewIncrease": 308154,
-            "likeCount": 27491,
-            "likeIncrease": 4476,
-            "commentCount": 286,
-            "commentIncrease": 33,
-            "subscriberCount": 34900,
+            "viewCount": 1889465,
+            "viewIncrease": 268474,
+            "likeCount": 32536,
+            "likeIncrease": 5045,
+            "commentCount": 331,
+            "commentIncrease": 45,
+            "subscriberCount": 35100,
             "durationSeconds": 35,
             "isShort": true,
-            "rawScore": 36.3,
-            "normalizedScore": 48.1,
+            "rawScore": 28.7,
+            "normalizedScore": 38.7,
             "genres": [
                 {
                     "slug": "sports",
@@ -605,64 +769,71 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 150.3,
-                "engagement": 23.7,
-                "subscriberRatio": 123.6,
-                "freshness": 14.3,
+                "velocity": 141.0,
+                "engagement": 26.5,
+                "subscriberRatio": 122.1,
+                "freshness": 11.6,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 16,
-            "videoId": "6NVV8zra_Ws",
-            "title": "日本代表 バズった 煽った各国の末路 TOP5 #サッカー",
-            "channelId": "UCWW6vQR1lYIP1QSBLMxjZrA",
-            "channelName": "フットボール ファクトリー",
-            "thumbnailUrl": "https://i.ytimg.com/vi/6NVV8zra_Ws/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T11:30:18Z",
-            "viewCount": 2129379,
-            "viewIncrease": 179723,
-            "likeCount": 17945,
-            "likeIncrease": 1369,
-            "commentCount": 250,
-            "commentIncrease": 9,
-            "subscriberCount": 148000,
-            "durationSeconds": 136,
-            "rawScore": 31.7,
-            "normalizedScore": 44.4,
+            "rank": 21,
+            "videoId": "XgHeRXEuXpQ",
+            "title": "【💻ログインしてます】何の授業なの⁉️ 誰か教えて‼️🤣 #名門のオキテ #明秀学園日立 #shorts",
+            "channelId": "UCJfU8DeAx_8FdYhJD0nM1Rg",
+            "channelName": "名門のオキテ!",
+            "thumbnailUrl": "https://i.ytimg.com/vi/XgHeRXEuXpQ/maxresdefault.jpg",
+            "publishedAt": "2026-11-27T14:15:02Z",
+            "viewCount": 4068925,
+            "viewIncrease": 4068925,
+            "likeCount": 35383,
+            "likeIncrease": 35383,
+            "commentCount": 98,
+            "commentIncrease": 98,
+            "subscriberCount": 104000,
+            "durationSeconds": 25,
+            "isShort": true,
+            "rawScore": 27.0,
+            "normalizedScore": 35.5,
             "genres": [
                 {
                     "slug": "sports",
                     "name": "スポーツ",
-                    "confidence": 0.4
+                    "confidence": 0.9
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 142.1,
-                "engagement": 18.0,
-                "subscriberRatio": 102.1,
-                "freshness": 12.1
+                "velocity": 183.0,
+                "engagement": 18.4,
+                "subscriberRatio": 139.8,
+                "freshness": 9.3,
+                "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 17,
+            "rank": 22,
             "videoId": "QTJoF0aCWs4",
             "title": "一言。#野球",
             "channelId": "UCP3nQFRuN_t7j11tJwJhIEg",
             "channelName": "カモ井【サポ魂】",
             "thumbnailUrl": "https://i.ytimg.com/vi/QTJoF0aCWs4/maxresdefault.jpg",
             "publishedAt": "2026-11-29T09:12:50Z",
-            "viewCount": 1471377,
-            "viewIncrease": 84104,
-            "likeCount": 10143,
-            "likeIncrease": 611,
-            "commentCount": 132,
-            "commentIncrease": 8,
-            "subscriberCount": 69500,
+            "viewCount": 1697140,
+            "viewIncrease": 225763,
+            "likeCount": 11651,
+            "likeIncrease": 1508,
+            "commentCount": 130,
+            "commentIncrease": 0,
+            "subscriberCount": 69700,
             "durationSeconds": 12,
             "isShort": true,
-            "rawScore": 31.2,
-            "normalizedScore": 40.7,
+            "rawScore": 26.7,
+            "normalizedScore": 32.3,
             "genres": [
                 {
                     "slug": "sports",
@@ -671,32 +842,166 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.6,
-                "engagement": 18.5,
-                "subscriberRatio": 102.1,
-                "freshness": 14.6,
+                "velocity": 138.4,
+                "engagement": 15.9,
+                "subscriberRatio": 112.8,
+                "freshness": 11.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 18,
+            "rank": 23,
+            "videoId": "6NVV8zra_Ws",
+            "title": "日本代表 バズった 煽った各国の末路 TOP5 #サッカー",
+            "channelId": "UCWW6vQR1lYIP1QSBLMxjZrA",
+            "channelName": "フットボール ファクトリー",
+            "thumbnailUrl": "https://i.ytimg.com/vi/6NVV8zra_Ws/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T11:30:18Z",
+            "viewCount": 2258380,
+            "viewIncrease": 129001,
+            "likeCount": 19321,
+            "likeIncrease": 1376,
+            "commentCount": 257,
+            "commentIncrease": 7,
+            "subscriberCount": 148000,
+            "durationSeconds": 136,
+            "rawScore": 25.7,
+            "normalizedScore": 29.0,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 129.9,
+                "engagement": 20.5,
+                "subscriberRatio": 98.5,
+                "freshness": 10.3
+            }
+        },
+        {
+            "rank": 24,
+            "videoId": "TSaYcEA50fo",
+            "title": "全員の意表を突いたフリーキック",
+            "channelId": "UCBt-R2OEL1M6xh-36wXyWug",
+            "channelName": "オクタゴンタイム",
+            "thumbnailUrl": "https://i.ytimg.com/vi/TSaYcEA50fo/maxresdefault.jpg",
+            "publishedAt": "2026-11-27T13:30:04Z",
+            "viewCount": 3722356,
+            "viewIncrease": 1422881,
+            "likeCount": 12022,
+            "likeIncrease": 5424,
+            "commentCount": 81,
+            "commentIncrease": 33,
+            "subscriberCount": 47700,
+            "durationSeconds": 21,
+            "isShort": true,
+            "rawScore": 25.0,
+            "normalizedScore": 25.8,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.7
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 166.3,
+                "engagement": 12.9,
+                "subscriberRatio": 136.9,
+                "freshness": 9.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 25,
+            "videoId": "v6pQm_CONzM",
+            "title": "踵を犠牲にして大谷を打ち取ったピッチャー#メジャー　#野球　#大谷翔平",
+            "channelId": "UC_gQIElS8Ykzy4pLSI98kKw",
+            "channelName": "異次元スタッツTV",
+            "thumbnailUrl": "https://i.ytimg.com/vi/v6pQm_CONzM/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T12:11:58Z",
+            "viewCount": 1694204,
+            "viewIncrease": 257639,
+            "likeCount": 3915,
+            "likeIncrease": 356,
+            "commentCount": 21,
+            "commentIncrease": 0,
+            "subscriberCount": 17300,
+            "durationSeconds": 16,
+            "isShort": true,
+            "rawScore": 24.4,
+            "normalizedScore": 22.6,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 140.4,
+                "engagement": 6.8,
+                "subscriberRatio": 129.3,
+                "freshness": 10.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 26,
+            "videoId": "fOq4b2WkTwg",
+            "title": "今まで見た中で最もクレイジーなサッカーの試合！ #サッカー",
+            "channelId": "UC--zlS4fDlicQyEIRcuKyWQ",
+            "channelName": "リアルフットボール",
+            "thumbnailUrl": "https://i.ytimg.com/vi/fOq4b2WkTwg/maxresdefault.jpg",
+            "publishedAt": "2026-11-27T12:34:27Z",
+            "viewCount": 3748132,
+            "viewIncrease": 565625,
+            "likeCount": 31353,
+            "likeIncrease": 6378,
+            "commentCount": 523,
+            "commentIncrease": 157,
+            "subscriberCount": 30000,
+            "durationSeconds": 21,
+            "isShort": true,
+            "rawScore": 24.3,
+            "normalizedScore": 19.4,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.7
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 152.3,
+                "engagement": 24.1,
+                "subscriberRatio": 131.9,
+                "freshness": 9.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 27,
             "videoId": "tRdgSEcKhNo",
             "title": "笛が鳴った後でも絶対にシュートを決めさせたくないNBA選手たち #バスケ #nba",
             "channelId": "UCgqBE8OLkKlaNApFpOK2JrA",
             "channelName": "なんでもスポーツ",
             "thumbnailUrl": "https://i.ytimg.com/vi/tRdgSEcKhNo/maxresdefault.jpg",
             "publishedAt": "2026-11-28T09:00:16Z",
-            "viewCount": 1584303,
-            "viewIncrease": 138100,
-            "likeCount": 10481,
-            "likeIncrease": 725,
-            "commentCount": 79,
-            "commentIncrease": 9,
-            "subscriberCount": 18300,
+            "viewCount": 1784928,
+            "viewIncrease": 200625,
+            "likeCount": 11699,
+            "likeIncrease": 1218,
+            "commentCount": 86,
+            "commentIncrease": 7,
+            "subscriberCount": 18400,
             "durationSeconds": 28,
             "isShort": true,
-            "rawScore": 27.8,
-            "normalizedScore": 37.0,
+            "rawScore": 24.1,
+            "normalizedScore": 16.1,
             "genres": [
                 {
                     "slug": "sports",
@@ -705,168 +1010,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 138.1,
-                "engagement": 15.8,
-                "subscriberRatio": 121.9,
-                "freshness": 11.9,
+                "velocity": 136.6,
+                "engagement": 16.1,
+                "subscriberRatio": 125.9,
+                "freshness": 10.2,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 19,
-            "videoId": "v6pQm_CONzM",
-            "title": "踵を犠牲にして大谷を打ち取ったピッチャー#メジャー　#野球　#大谷翔平",
-            "channelId": "UC_gQIElS8Ykzy4pLSI98kKw",
-            "channelName": "異次元スタッツTV",
-            "thumbnailUrl": "https://i.ytimg.com/vi/v6pQm_CONzM/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T12:11:58Z",
-            "viewCount": 1436565,
-            "viewIncrease": 132732,
-            "likeCount": 3559,
-            "likeIncrease": 151,
-            "commentCount": 24,
-            "commentIncrease": 1,
-            "subscriberCount": 17200,
-            "durationSeconds": 16,
-            "isShort": true,
-            "rawScore": 27.4,
-            "normalizedScore": 33.3,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 137.5,
-                "engagement": 6.1,
-                "subscriberRatio": 122.2,
-                "freshness": 12.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 20,
-            "videoId": "fOq4b2WkTwg",
-            "title": "今まで見た中で最もクレイジーなサッカーの試合！ #サッカー",
-            "channelId": "UC--zlS4fDlicQyEIRcuKyWQ",
-            "channelName": "リアルフットボール",
-            "thumbnailUrl": "https://i.ytimg.com/vi/fOq4b2WkTwg/maxresdefault.jpg",
-            "publishedAt": "2026-11-27T12:34:27Z",
-            "viewCount": 3182507,
-            "viewIncrease": 499964,
-            "likeCount": 24975,
-            "likeIncrease": 3568,
-            "commentCount": 366,
-            "commentIncrease": 46,
-            "subscriberCount": 29600,
-            "durationSeconds": 21,
-            "isShort": true,
-            "rawScore": 27.2,
-            "normalizedScore": 29.6,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.7
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 157.7,
-                "engagement": 18.4,
-                "subscriberRatio": 130.7,
-                "freshness": 10.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 21,
-            "videoId": "1Zz60F9-8uk",
-            "title": "【驚愕】狡猾な高校生の大谷‼ #野球",
-            "channelId": "UChku4ht5HJlZ6oJgj0WtlIg",
-            "channelName": "朝から野球",
-            "thumbnailUrl": "https://i.ytimg.com/vi/1Zz60F9-8uk/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T11:30:08Z",
-            "viewCount": 2068454,
-            "viewIncrease": 149941,
-            "likeCount": 6921,
-            "likeIncrease": 381,
-            "commentCount": 90,
-            "commentIncrease": 6,
-            "subscriberCount": 187000,
-            "durationSeconds": 25,
-            "isShort": true,
-            "rawScore": 25.4,
-            "normalizedScore": 25.9,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 139.4,
-                "engagement": 10.8,
-                "subscriberRatio": 97.6,
-                "freshness": 12.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 22,
-            "videoId": "TSaYcEA50fo",
-            "title": "全員の意表を突いたフリーキック",
-            "channelId": "UCBt-R2OEL1M6xh-36wXyWug",
-            "channelName": "オクタゴンタイム",
-            "thumbnailUrl": "https://i.ytimg.com/vi/TSaYcEA50fo/maxresdefault.jpg",
-            "publishedAt": "2026-11-27T13:30:04Z",
-            "viewCount": 2299475,
-            "viewIncrease": 254270,
-            "likeCount": 6598,
-            "likeIncrease": 1091,
-            "commentCount": 48,
-            "commentIncrease": 8,
-            "subscriberCount": 47100,
-            "durationSeconds": 21,
-            "isShort": true,
-            "rawScore": 25.0,
-            "normalizedScore": 22.2,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.7
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 147.4,
-                "engagement": 13.8,
-                "subscriberRatio": 118.3,
-                "freshness": 10.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 23,
+            "rank": 28,
             "videoId": "XAUrZuGi5xg",
             "title": "【最高の青春】日本でバズった高校生の爆笑名場面TOP5",
             "channelId": "UCpINXzgnom9unyFKq2u7aQg",
             "channelName": "にちじょう通信",
             "thumbnailUrl": "https://i.ytimg.com/vi/XAUrZuGi5xg/maxresdefault.jpg",
             "publishedAt": "2026-11-27T07:06:44Z",
-            "viewCount": 4230247,
-            "viewIncrease": 685806,
-            "likeCount": 59822,
-            "likeIncrease": 5937,
-            "commentCount": 173,
-            "commentIncrease": 18,
-            "subscriberCount": 371000,
+            "viewCount": 5406785,
+            "viewIncrease": 1176538,
+            "likeCount": 75285,
+            "likeIncrease": 15463,
+            "commentCount": 231,
+            "commentIncrease": 58,
+            "subscriberCount": 372000,
             "durationSeconds": 29,
             "isShort": true,
-            "rawScore": 24.8,
-            "normalizedScore": 18.5,
+            "rawScore": 22.9,
+            "normalizedScore": 12.9,
             "genres": [
                 {
                     "slug": "sports",
@@ -890,32 +1059,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 162.5,
-                "engagement": 18.4,
-                "subscriberRatio": 106.7,
-                "freshness": 10.2,
+                "velocity": 163.5,
+                "engagement": 21.9,
+                "subscriberRatio": 112.5,
+                "freshness": 9.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 24,
-            "videoId": "tuqsk2XjreU",
-            "title": "【武道・武術】ブルーシーYASU道の右左どっち！？しらすが吹っ飛ぶ！！#aikido  ＃karate #martial #武道 #空手＃筋トレ",
-            "channelId": "UCUu1RXivcsExBBDeD7vy3cg",
-            "channelName": "YASU道",
-            "thumbnailUrl": "https://i.ytimg.com/vi/tuqsk2XjreU/maxresdefault.jpg",
-            "publishedAt": "2026-11-28T09:00:03Z",
-            "viewCount": 3990927,
-            "viewIncrease": 85794,
-            "likeCount": 84164,
-            "likeIncrease": 1832,
-            "commentCount": 626,
-            "commentIncrease": 16,
-            "subscriberCount": 613000,
-            "durationSeconds": 32,
+            "rank": 29,
+            "videoId": "1Zz60F9-8uk",
+            "title": "【驚愕】狡猾な高校生の大谷‼ #野球",
+            "channelId": "UChku4ht5HJlZ6oJgj0WtlIg",
+            "channelName": "朝から野球",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1Zz60F9-8uk/maxresdefault.jpg",
+            "publishedAt": "2026-11-28T11:30:08Z",
+            "viewCount": 2299980,
+            "viewIncrease": 231526,
+            "likeCount": 7416,
+            "likeIncrease": 495,
+            "commentCount": 95,
+            "commentIncrease": 5,
+            "subscriberCount": 187000,
+            "durationSeconds": 25,
             "isShort": true,
-            "rawScore": 23.9,
-            "normalizedScore": 14.8,
+            "rawScore": 22.0,
+            "normalizedScore": 9.7,
             "genres": [
                 {
                     "slug": "sports",
@@ -924,89 +1093,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.9,
-                "engagement": 27.7,
-                "subscriberRatio": 78.7,
-                "freshness": 11.9,
+                "velocity": 138.7,
+                "engagement": 9.5,
+                "subscriberRatio": 102.3,
+                "freshness": 10.3,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 25,
-            "videoId": "tF5_9_SbdPM",
-            "title": "「CAPCOM Pro Tour 2026 ワールドウォリアー」日本大会 #5 ゲスト：立川",
-            "channelId": "UCu2Fxqf37DAZ0ZhIsd1FZwA",
-            "channelName": "Capcom Fighters JP",
-            "thumbnailUrl": "https://i.ytimg.com/vi/tF5_9_SbdPM/maxresdefault.jpg",
-            "publishedAt": "2026-11-29T12:39:03Z",
-            "viewCount": 1204671,
-            "viewIncrease": 1352,
-            "likeCount": 4996,
-            "likeIncrease": 44,
-            "commentCount": 47,
-            "commentIncrease": 1,
-            "subscriberCount": 293000,
-            "durationSeconds": 18399,
-            "rawScore": 22.0,
-            "normalizedScore": 11.1,
-            "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 68.0,
-                "engagement": 35.5,
-                "subscriberRatio": 41.8,
-                "freshness": 15.2
-            }
-        },
-        {
-            "rank": 26,
+            "rank": 30,
             "videoId": "UvlwswixN0g",
             "title": "土を投げようとした捕手の天才的な作戦",
             "channelId": "UCwvf1_VTWi7N2QXB49dMilg",
             "channelName": "鳥肌が立つ雑学",
             "thumbnailUrl": "https://i.ytimg.com/vi/UvlwswixN0g/maxresdefault.jpg",
             "publishedAt": "2026-11-26T11:54:40Z",
-            "viewCount": 3118324,
-            "viewIncrease": 76901,
-            "likeCount": 14254,
-            "likeIncrease": 147,
-            "commentCount": 110,
-            "commentIncrease": 0,
-            "subscriberCount": 30400,
+            "viewCount": 3390980,
+            "viewIncrease": 272656,
+            "likeCount": 15362,
+            "likeIncrease": 1108,
+            "commentCount": 111,
+            "commentIncrease": 1,
+            "subscriberCount": 30500,
             "durationSeconds": 30,
             "isShort": true,
-            "rawScore": 19.5,
-            "normalizedScore": 7.4,
+            "rawScore": 19.9,
+            "normalizedScore": 6.5,
             "genres": [
                 {
                     "slug": "sports",
@@ -1015,32 +1127,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 129.2,
-                "engagement": 8.4,
-                "subscriberRatio": 110.1,
-                "freshness": 9.3,
+                "velocity": 141.2,
+                "engagement": 12.8,
+                "subscriberRatio": 123.8,
+                "freshness": 8.4,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 27,
+            "rank": 31,
             "videoId": "Qkjt52BFlBQ",
             "title": "ゴールキーパーだけ地獄すぎるｗ",
             "channelId": "UC1yz5B504pGbQlHHvbm2bKw",
             "channelName": "世界のすべての価値",
             "thumbnailUrl": "https://i.ytimg.com/vi/Qkjt52BFlBQ/maxresdefault.jpg",
             "publishedAt": "2026-11-25T11:58:36Z",
-            "viewCount": 4360934,
-            "viewIncrease": 213328,
-            "likeCount": 21839,
-            "likeIncrease": 690,
-            "commentCount": 167,
-            "commentIncrease": 4,
-            "subscriberCount": 61500,
+            "viewCount": 4597628,
+            "viewIncrease": 236694,
+            "likeCount": 23125,
+            "likeIncrease": 1286,
+            "commentCount": 173,
+            "commentIncrease": 6,
+            "subscriberCount": 61600,
             "durationSeconds": 19,
             "isShort": true,
-            "rawScore": 19.4,
-            "normalizedScore": 3.7,
+            "rawScore": 17.8,
+            "normalizedScore": 3.2,
             "genres": [
                 {
                     "slug": "sports",
@@ -1049,31 +1161,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 144.7,
-                "engagement": 11.7,
-                "subscriberRatio": 113.5,
-                "freshness": 8.4,
+                "velocity": 139.1,
+                "engagement": 15.2,
+                "subscriberRatio": 114.6,
+                "freshness": 7.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 28,
+            "rank": 32,
             "videoId": "8Pzm4ahVZxU",
             "title": "ビンタされても冷静な18歳、圧倒的実力で世界王者へ",
             "channelId": "UCunPpLLx1G3ofm78QDOKNvg",
             "channelName": "奇跡の瞬間",
             "thumbnailUrl": "https://i.ytimg.com/vi/8Pzm4ahVZxU/maxresdefault.jpg",
             "publishedAt": "2026-11-26T07:00:25Z",
-            "viewCount": 3551663,
-            "viewIncrease": 85427,
-            "likeCount": 14542,
-            "likeIncrease": 236,
-            "commentCount": 413,
-            "commentIncrease": 4,
-            "subscriberCount": 102000,
+            "viewCount": 3631517,
+            "viewIncrease": 79854,
+            "likeCount": 14793,
+            "likeIncrease": 251,
+            "commentCount": 415,
+            "commentIncrease": 2,
+            "subscriberCount": 103000,
             "durationSeconds": 52,
             "isShort": true,
-            "rawScore": 18.6,
+            "rawScore": 16.3,
             "normalizedScore": 0.0,
             "genres": [
                 {
@@ -1083,10 +1195,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.8,
-                "engagement": 11.5,
-                "subscriberRatio": 98.1,
-                "freshness": 9.1,
+                "velocity": 122.6,
+                "engagement": 11.7,
+                "subscriberRatio": 97.2,
+                "freshness": 8.3,
                 "formatAdjustment": 85.0
             }
         }
