@@ -1,195 +1,466 @@
 {
-    "generatedAt": "2026-12-02T07:16:40.425983348Z",
+    "generatedAt": "2026-12-03T12:02:55.201376845Z",
     "period": "24h",
     "genre": {
         "slug": "gadgets",
         "name": "ガジェット",
-        "confidence": 0.1
+        "confidence": 0.2
     },
     "status": "official",
-    "totalVideos": 20,
-    "totalChannels": 20,
+    "totalVideos": 24,
+    "totalChannels": 24,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "-QvF2epdNkk",
-            "title": "「ストリートファイターリーグ JAPAN 2026」Division S 第9節　☆☆18時40分より初心者必見！SFリーグ: ウォームアップ☆☆",
-            "channelId": "UCu2Fxqf37DAZ0ZhIsd1FZwA",
-            "channelName": "Capcom Fighters JP",
-            "thumbnailUrl": "https://i.ytimg.com/vi/-QvF2epdNkk/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T14:07:31Z",
-            "viewCount": 1094087,
-            "viewIncrease": 1094087,
-            "likeCount": 5878,
-            "likeIncrease": 5878,
-            "commentCount": 307,
-            "commentIncrease": 307,
-            "subscriberCount": 293000,
-            "durationSeconds": 14887,
-            "rawScore": 67.7,
+            "videoId": "YgQ_ZJ3UAqQ",
+            "title": "ゲーム実況者「P-P」が開発！まふまふ・黒魔など豪華クリエイターも参加した映画館リズムゲーム『ステップシアター』を1分でご紹介！",
+            "channelId": "UClvg0_r-b-NGdpugQarey_A",
+            "channelName": "GameWith 新作ゲームレビュー",
+            "thumbnailUrl": "https://i.ytimg.com/vi/YgQ_ZJ3UAqQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T11:00:11Z",
+            "viewCount": 3293,
+            "viewIncrease": 3293,
+            "likeCount": 208,
+            "likeIncrease": 208,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 363000,
+            "durationSeconds": 53,
+            "isShort": true,
+            "rawScore": 78.7,
             "normalizedScore": 100.0,
             "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 74.9,
+                "engagement": 37.3,
+                "subscriberRatio": 49.1,
+                "freshness": 57.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 2,
+            "videoId": "Y8pf0_leb4g",
+            "title": "評価★4.5超えばかり！今日のおすすめガジェット3選 #Shorts",
+            "channelId": "UCyVEKYLMzkNG5AHd60mPNmA",
+            "channelName": "翔 | ガジェットROOM",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Y8pf0_leb4g/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T11:03:02Z",
+            "viewCount": 233,
+            "viewIncrease": 233,
+            "likeCount": 4,
+            "likeIncrease": 4,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 2,
+            "durationSeconds": 49,
+            "isShort": true,
+            "rawScore": 78.3,
+            "normalizedScore": 95.7,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 36.0,
+                "engagement": 38.9,
+                "subscriberRatio": 84.2,
+                "freshness": 57.9,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "8K0CJ13Nceo",
+            "title": "会話の背後に潜む影が怖すぎる #アニメ #面白い #short",
+            "channelId": "UCx2JCeJozsEbp26Wat4EyGQ",
+            "channelName": "ゆうき_Vtuber",
+            "thumbnailUrl": "https://i.ytimg.com/vi/8K0CJ13Nceo/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T10:15:23Z",
+            "viewCount": 871,
+            "viewIncrease": 871,
+            "likeCount": 7,
+            "likeIncrease": 7,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 1550,
+            "durationSeconds": 35,
+            "isShort": true,
+            "rawScore": 76.9,
+            "normalizedScore": 91.3,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.65
+                },
                 {
                     "slug": "gaming",
                     "name": "ゲーム",
                     "confidence": 0.5
                 },
                 {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.1
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 163.1,
-                "engagement": 19.0,
-                "subscriberRatio": 114.3,
-                "freshness": 22.9
-            }
-        },
-        {
-            "rank": 2,
-            "videoId": "82s2xw48VXA",
-            "title": "毎日使うiPhoneだから、フィルムにも妥協しない！#starhare #iphone #ガジェット好き #おすすめ",
-            "channelId": "UChAK1Hri5Q-_Ta8RSivtDVA",
-            "channelName": "Star Hare ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/82s2xw48VXA/maxresdefault.jpg",
-            "publishedAt": "2026-12-02T01:00:33Z",
-            "viewCount": 1116,
-            "viewIncrease": 1116,
-            "likeCount": 6,
-            "likeIncrease": 6,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 80,
-            "durationSeconds": 68,
-            "rawScore": 60.6,
-            "normalizedScore": 94.7,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
+                    "slug": "anime",
+                    "name": "アニメ",
                     "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 58.7,
-                "engagement": 14.5,
-                "subscriberRatio": 101.2,
-                "freshness": 34.8
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "qYwLC1By6Is",
-            "title": "うざかった？笑　#スポーツ #ジュニアアスリート #ドレミの歌",
-            "channelId": "UCbsthOR92_wC9Sg_ahpj8pw",
-            "channelName": "JPCチャンネル",
-            "thumbnailUrl": "https://i.ytimg.com/vi/qYwLC1By6Is/maxresdefault.jpg",
-            "publishedAt": "2026-12-02T07:00:24Z",
-            "viewCount": 180,
-            "viewIncrease": 180,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1970,
-            "durationSeconds": 60,
-            "isShort": true,
-            "rawScore": 60.2,
-            "normalizedScore": 89.5,
-            "genres": [
+                },
                 {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.6
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
                 },
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.1
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 32.5,
-                "engagement": 0.0,
-                "subscriberRatio": 74.0,
-                "freshness": 66.4,
+                "velocity": 55.0,
+                "engagement": 27.2,
+                "subscriberRatio": 93.7,
+                "freshness": 51.4,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 4,
-            "videoId": "mowm1VK9zGc",
-            "title": "今日も音に酔ってみます #fidget #fidgettoys #ガジェット",
-            "channelId": "UC7O7q5FGIeAsL3dN6P3H0_Q",
-            "channelName": "もちのおもちゃ箱",
-            "thumbnailUrl": "https://i.ytimg.com/vi/mowm1VK9zGc/maxresdefault.jpg",
-            "publishedAt": "2026-12-02T04:13:06Z",
-            "viewCount": 771,
-            "viewIncrease": 771,
-            "likeCount": 19,
-            "likeIncrease": 19,
-            "commentCount": 4,
-            "commentIncrease": 4,
-            "subscriberCount": 28000,
-            "durationSeconds": 22,
+            "videoId": "zhmTEsLU9M8",
+            "title": "iPhone Duoの欠点を補うにはこれ｜AULUMU ADuo",
+            "channelId": "UCYAXL87Y5YmSMgnKvLDZTAw",
+            "channelName": "ポールの浪漫",
+            "thumbnailUrl": "https://i.ytimg.com/vi/zhmTEsLU9M8/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T09:00:09Z",
+            "viewCount": 4042,
+            "viewIncrease": 4042,
+            "likeCount": 175,
+            "likeIncrease": 175,
+            "commentCount": 5,
+            "commentIncrease": 5,
+            "subscriberCount": 62700,
+            "durationSeconds": 50,
             "isShort": true,
-            "rawScore": 59.3,
-            "normalizedScore": 84.2,
+            "rawScore": 71.3,
+            "normalizedScore": 87.0,
             "genres": [
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.4
+                    "confidence": 0.5
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 53.2,
-                "engagement": 42.5,
-                "subscriberRatio": 61.0,
-                "freshness": 44.5,
+                "velocity": 78.0,
+                "engagement": 39.9,
+                "subscriberRatio": 70.3,
+                "freshness": 44.6,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 5,
+            "videoId": "UZ5SpYGH6kM",
+            "title": "【Amazonブラックフライデー】セールで買っておきたいおすすめCIOガジェット7選",
+            "channelId": "UCGtCXcWNOlXoqpG3RHgqazQ",
+            "channelName": "ニノ /  MONOTIVE",
+            "thumbnailUrl": "https://i.ytimg.com/vi/UZ5SpYGH6kM/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T09:09:47Z",
+            "viewCount": 1201,
+            "viewIncrease": 1201,
+            "likeCount": 25,
+            "likeIncrease": 25,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 39200,
+            "durationSeconds": 788,
+            "rawScore": 70.0,
+            "normalizedScore": 82.6,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 59.8,
+                "engagement": 32.7,
+                "subscriberRatio": 62.2,
+                "freshness": 45.3
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "UjdxC0pMMBI",
+            "title": "【ブラックフライデー】会議もデスクも充電も、仕事効率化神ガジェット11選",
+            "channelId": "UCArUs4OojbGjqXprBBaHHxw",
+            "channelName": "GoodsPress公式チャンネル",
+            "thumbnailUrl": "https://i.ytimg.com/vi/UjdxC0pMMBI/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T11:00:36Z",
+            "viewCount": 616,
+            "viewIncrease": 616,
+            "likeCount": 10,
+            "likeIncrease": 10,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 13400,
+            "durationSeconds": 56,
+            "isShort": true,
+            "rawScore": 67.7,
+            "normalizedScore": 78.3,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 49.9,
+                "engagement": 22.3,
+                "subscriberRatio": 66.6,
+                "freshness": 57.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 7,
+            "videoId": "bhI8DCWcJCY",
+            "title": "【レビュー】果たして完全新作モンスターズ4の実力は如何に？",
+            "channelId": "UCGEqm6P8z9QJEOAOSY4v2CA",
+            "channelName": "てつお / ドラクエ考察&解説ch",
+            "thumbnailUrl": "https://i.ytimg.com/vi/bhI8DCWcJCY/maxresdefault.jpg",
+            "publishedAt": "2026-12-02T23:00:12Z",
+            "viewCount": 135404,
+            "viewIncrease": 135404,
+            "likeCount": 702,
+            "likeIncrease": 702,
+            "commentCount": 234,
+            "commentIncrease": 234,
+            "subscriberCount": 162000,
+            "durationSeconds": 1284,
+            "rawScore": 65.9,
+            "normalizedScore": 73.9,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.15
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 131.3,
+                "engagement": 26.1,
+                "subscriberRatio": 98.1,
+                "freshness": 25.8
+            }
+        },
+        {
+            "rank": 8,
+            "videoId": "vzq2C2djtcI",
+            "title": "【Amazonブラックフライデー】結局これを使ってる | 僕の一軍ガジェット＆リピ買い日用品27選",
+            "channelId": "UC7ShkzYGbYiIBtanJ7YxDAA",
+            "channelName": "さっさん / SASSAN",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vzq2C2djtcI/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T09:00:00Z",
+            "viewCount": 1160,
+            "viewIncrease": 1160,
+            "likeCount": 27,
+            "likeIncrease": 27,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 145000,
+            "durationSeconds": 1294,
+            "rawScore": 58.8,
+            "normalizedScore": 69.6,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 59.3,
+                "engagement": 24.9,
+                "subscriberRatio": 47.7,
+                "freshness": 44.6
+            }
+        },
+        {
+            "rank": 9,
+            "videoId": "Ub9OE33Cvxc",
+            "title": "【セール】デスク環境神ガジェット5選！ #セール #ガジェット",
+            "channelId": "UCzmcKw4ENxXDbFzAa4UFISA",
+            "channelName": "ガジェ速ch",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Ub9OE33Cvxc/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T09:06:23Z",
+            "viewCount": 375,
+            "viewIncrease": 375,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 54,
+            "durationSeconds": 36,
+            "isShort": true,
+            "rawScore": 55.9,
+            "normalizedScore": 65.2,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 42.7,
+                "engagement": 13.9,
+                "subscriberRatio": 89.4,
+                "freshness": 45.0,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 10,
+            "videoId": "F7wKhkd384U",
+            "title": "デスクの充電器、もう何個も挿さなくていいです！ATEN essentials 165W充電器",
+            "channelId": "UCFOApREKZXDWZM92XGBoLKw",
+            "channelName": "ツヨシ | techyou",
+            "thumbnailUrl": "https://i.ytimg.com/vi/F7wKhkd384U/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T09:00:23Z",
+            "viewCount": 1497,
+            "viewIncrease": 1497,
+            "likeCount": 44,
+            "likeIncrease": 44,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 191000,
+            "durationSeconds": 55,
+            "isShort": true,
+            "rawScore": 54.9,
+            "normalizedScore": 60.9,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 63.1,
+                "engagement": 34.3,
+                "subscriberRatio": 47.5,
+                "freshness": 44.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 11,
+            "videoId": "hwhvVAQBD5w",
+            "title": "xToolから遂に出た！全てを備えたプロ用モジュール式レーザー加工機。卓上で切断・彫刻・プリントを1台でこなす【クラウドファンディング】『xTool X1』#shorts",
+            "channelId": "UCa8OnR-Qm9-h9yOZaMyShpg",
+            "channelName": "GREEN New Gadget",
+            "thumbnailUrl": "https://i.ytimg.com/vi/hwhvVAQBD5w/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T08:00:17Z",
+            "viewCount": 707,
+            "viewIncrease": 707,
+            "likeCount": 7,
+            "likeIncrease": 7,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 19600,
+            "durationSeconds": 60,
+            "isShort": true,
+            "rawScore": 50.3,
+            "normalizedScore": 56.5,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 51.9,
+                "engagement": 29.6,
+                "subscriberRatio": 64.0,
+                "freshness": 40.7,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 12,
             "videoId": "WIMoo8t2UyI",
             "title": "ス◯ーク並みのステルスプレイで軍事基地を制圧しようとしてみた【GTA6】",
             "channelId": "UCVydcN7qYwwD1_BqMYCOZOA",
             "channelName": "プレイヤーキル大好きプレイヤー",
             "thumbnailUrl": "https://i.ytimg.com/vi/WIMoo8t2UyI/maxresdefault.jpg",
             "publishedAt": "2026-12-01T09:30:36Z",
-            "viewCount": 266271,
-            "viewIncrease": 266271,
-            "likeCount": 1638,
-            "likeIncrease": 1638,
-            "commentCount": 101,
-            "commentIncrease": 101,
-            "subscriberCount": 374000,
+            "viewCount": 375352,
+            "viewIncrease": 109081,
+            "likeCount": 2125,
+            "likeIncrease": 487,
+            "commentCount": 126,
+            "commentIncrease": 25,
+            "subscriberCount": 375000,
             "durationSeconds": 1629,
-            "rawScore": 53.1,
-            "normalizedScore": 78.9,
+            "rawScore": 31.6,
+            "normalizedScore": 52.2,
             "genres": [
                 {
                     "slug": "gaming",
@@ -213,97 +484,90 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 141.6,
-                "engagement": 20.9,
-                "subscriberRatio": 96.3,
-                "freshness": 20.5
+                "velocity": 125.3,
+                "engagement": 17.3,
+                "subscriberRatio": 86.6,
+                "freshness": 13.8
             }
         },
         {
-            "rank": 6,
-            "videoId": "Hdds76ecpQk",
-            "title": "ヘッドホンが口パクを読む Tacit Founder Edition #ガジェット",
-            "channelId": "UCoim1_DZpE-s_O_uwFj4OuA",
-            "channelName": "Gadget Terminal",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Hdds76ecpQk/maxresdefault.jpg",
-            "publishedAt": "2026-12-02T02:00:18Z",
-            "viewCount": 869,
-            "viewIncrease": 869,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 60,
-            "durationSeconds": 17,
-            "isShort": true,
-            "rawScore": 52.1,
-            "normalizedScore": 73.7,
+            "rank": 13,
+            "previousRank": 46,
+            "rankChange": 33,
+            "videoId": "-QvF2epdNkk",
+            "title": "「ストリートファイターリーグ JAPAN 2026」Division S 第9節　☆☆18時40分より初心者必見！SFリーグ: ウォームアップ☆☆",
+            "channelId": "UCu2Fxqf37DAZ0ZhIsd1FZwA",
+            "channelName": "Capcom Fighters JP",
+            "thumbnailUrl": "https://i.ytimg.com/vi/-QvF2epdNkk/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T14:07:31Z",
+            "viewCount": 1125770,
+            "viewIncrease": 31683,
+            "likeCount": 6023,
+            "likeIncrease": 145,
+            "commentCount": 372,
+            "commentIncrease": 65,
+            "subscriberCount": 293000,
+            "durationSeconds": 14887,
+            "rawScore": 30.1,
+            "normalizedScore": 47.8,
             "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.5
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.1
+                },
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.99
+                    "confidence": 0.1
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 55.0,
-                "engagement": 11.7,
-                "subscriberRatio": 98.5,
-                "freshness": 37.1,
-                "formatAdjustment": 85.0
+                "velocity": 106.5,
+                "engagement": 26.1,
+                "subscriberRatio": 75.9,
+                "freshness": 14.4
             }
         },
         {
-            "rank": 7,
-            "videoId": "ajBVljVrDz4",
-            "title": "神ガジェット挙げてけ｜一人暮らしの部屋を格上げする5選",
-            "channelId": "UCwencNnE6-iM5EOUzXJTLVg",
-            "channelName": "ポチ報告スレ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ajBVljVrDz4/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T22:56:57Z",
-            "viewCount": 544,
-            "viewIncrease": 544,
-            "likeCount": 7,
-            "likeIncrease": 7,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1,
-            "durationSeconds": 99,
-            "rawScore": 50.4,
-            "normalizedScore": 68.4,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 48.1,
-                "engagement": 20.6,
-                "subscriberRatio": 93.4,
-                "freshness": 31.1
-            }
-        },
-        {
-            "rank": 8,
+            "rank": 14,
             "videoId": "v6xgooGYwzU",
             "title": "スマホの写真と動画を家でまとめる｜UGREEN NASync DH2300 #shorts",
             "channelId": "UCC8isCjP58bpa_KolysQUeQ",
             "channelName": "いいもの図鑑",
             "thumbnailUrl": "https://i.ytimg.com/vi/v6xgooGYwzU/maxresdefault.jpg",
             "publishedAt": "2026-12-01T09:30:02Z",
-            "viewCount": 141374,
-            "viewIncrease": 141374,
-            "likeCount": 1490,
-            "likeIncrease": 1490,
-            "commentCount": 41,
-            "commentIncrease": 41,
-            "subscriberCount": 94100,
+            "viewCount": 264753,
+            "viewIncrease": 123379,
+            "likeCount": 2733,
+            "likeIncrease": 1243,
+            "commentCount": 64,
+            "commentIncrease": 23,
+            "subscriberCount": 94300,
             "durationSeconds": 30,
             "isShort": true,
-            "rawScore": 45.4,
-            "normalizedScore": 63.2,
+            "rawScore": 29.6,
+            "normalizedScore": 43.5,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -317,104 +581,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 132.0,
-                "engagement": 23.8,
-                "subscriberRatio": 104.4,
-                "freshness": 20.5,
+                "velocity": 127.1,
+                "engagement": 22.2,
+                "subscriberRatio": 102.9,
+                "freshness": 13.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 9,
-            "videoId": "N0iPqKgdVNE",
-            "title": "iPhone Duoを買ってよかった瞬間",
-            "channelId": "UCGZN5iM08by_vcJMhnM_6-Q",
-            "channelName": "ガジェットモ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/N0iPqKgdVNE/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T11:00:04Z",
-            "viewCount": 51098,
-            "viewIncrease": 51098,
-            "likeCount": 861,
-            "likeIncrease": 861,
-            "commentCount": 44,
-            "commentIncrease": 44,
-            "subscriberCount": 160000,
-            "durationSeconds": 16,
-            "isShort": true,
-            "rawScore": 42.4,
-            "normalizedScore": 57.9,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 116.5,
-                "engagement": 31.2,
-                "subscriberRatio": 87.6,
-                "freshness": 21.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 10,
-            "videoId": "YjriyI2bTMg",
-            "title": "Amazonブラックフライデー2026で買うべき2万円以下ガジェット3選 #ガジェット#amazonブラックフライデー #shorts",
-            "channelId": "UCaYcDz7uljU2F1cNMYr2bqw",
-            "channelName": "会社員のガジェット基地",
-            "thumbnailUrl": "https://i.ytimg.com/vi/YjriyI2bTMg/maxresdefault.jpg",
-            "publishedAt": "2026-12-02T06:00:39Z",
-            "viewCount": 54,
-            "viewIncrease": 54,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 5,
-            "durationSeconds": 34,
-            "isShort": true,
-            "rawScore": 40.6,
-            "normalizedScore": 52.6,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 17.9,
-                "engagement": 0.0,
-                "subscriberRatio": 68.3,
-                "freshness": 55.3,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 11,
+            "rank": 15,
             "videoId": "OuBBjSq37vU",
             "title": "2026年　Amazonブラックフライデー おすすめ10選 #ガジェット",
             "channelId": "UCnoVkG8k4CtehdKVrOCl81w",
             "channelName": "たいち | ガジェット紹介",
             "thumbnailUrl": "https://i.ytimg.com/vi/OuBBjSq37vU/maxresdefault.jpg",
             "publishedAt": "2026-11-30T14:53:10Z",
-            "viewCount": 124436,
-            "viewIncrease": 124436,
-            "likeCount": 1381,
-            "likeIncrease": 1381,
-            "commentCount": 13,
-            "commentIncrease": 13,
+            "viewCount": 165740,
+            "viewIncrease": 41304,
+            "likeCount": 1718,
+            "likeIncrease": 337,
+            "commentCount": 17,
+            "commentIncrease": 4,
             "subscriberCount": 83800,
             "durationSeconds": 90,
-            "rawScore": 39.3,
-            "normalizedScore": 47.4,
+            "rawScore": 26.3,
+            "normalizedScore": 39.1,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -428,170 +619,64 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.0,
-                "engagement": 21.7,
-                "subscriberRatio": 104.3,
-                "freshness": 15.4
+                "velocity": 110.5,
+                "engagement": 19.4,
+                "subscriberRatio": 92.3,
+                "freshness": 11.9
             }
         },
         {
-            "rank": 12,
-            "videoId": "CeU63MbwgRs",
-            "title": "【ブラックフライデー】Amazonマニアが30時間探し続けて見つけた本当のオススメ商品まとめ",
-            "channelId": "UC5jLzUQiTIk8CWiShdqQfDQ",
-            "channelName": "たこまる/TAKOMARU",
-            "thumbnailUrl": "https://i.ytimg.com/vi/CeU63MbwgRs/maxresdefault.jpg",
-            "publishedAt": "2026-11-30T10:00:05Z",
-            "viewCount": 572312,
-            "viewIncrease": 572312,
-            "likeCount": 2759,
-            "likeIncrease": 2759,
-            "commentCount": 117,
-            "commentIncrease": 117,
-            "subscriberCount": 696000,
-            "durationSeconds": 2908,
-            "rawScore": 39.1,
-            "normalizedScore": 42.1,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 153.2,
-                "engagement": 17.4,
-                "subscriberRatio": 97.9,
-                "freshness": 14.5
-            }
-        },
-        {
-            "rank": 13,
-            "previousRank": 95,
-            "rankChange": 82,
-            "videoId": "wU_Wu-uSBXk",
-            "title": "【Amazonブラックフライデー】“豊作”の本番期間がスタート。発見した「掘り出し物」を30個くらい紹介する。",
-            "channelId": "UCVUOqvMUHCs-WK6aqe62eJw",
-            "channelName": "さいちょう2nd",
-            "thumbnailUrl": "https://i.ytimg.com/vi/wU_Wu-uSBXk/maxresdefault.jpg",
-            "publishedAt": "2026-11-30T09:00:06Z",
-            "viewCount": 368807,
-            "viewIncrease": 66051,
-            "likeCount": 3359,
-            "likeIncrease": 399,
-            "commentCount": 183,
-            "commentIncrease": 9,
-            "subscriberCount": 123000,
-            "durationSeconds": 1475,
-            "rawScore": 33.2,
-            "normalizedScore": 36.8,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 119.7,
-                "engagement": 18.0,
-                "subscriberRatio": 93.3,
-                "freshness": 14.4
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "vK3cBrJ7NW8",
-            "title": "【Amazonブラックフライデー】本当に買ってよかったガジェット8選｜僕が実際に使ってるものだけ",
-            "channelId": "UCFFTrxH5AKcS_iAHdoD15hA",
-            "channelName": "秋 / ガジェットジョン",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vK3cBrJ7NW8/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T23:00:04Z",
-            "viewCount": 322,
-            "viewIncrease": 322,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 2690,
-            "durationSeconds": 51,
+            "rank": 16,
+            "videoId": "N0iPqKgdVNE",
+            "title": "iPhone Duoを買ってよかった瞬間",
+            "channelId": "UCGZN5iM08by_vcJMhnM_6-Q",
+            "channelName": "ガジェットモ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/N0iPqKgdVNE/maxresdefault.jpg",
+            "publishedAt": "2026-12-01T11:00:04Z",
+            "viewCount": 74985,
+            "viewIncrease": 23887,
+            "likeCount": 1168,
+            "likeIncrease": 307,
+            "commentCount": 67,
+            "commentIncrease": 23,
+            "subscriberCount": 160000,
+            "durationSeconds": 16,
             "isShort": true,
-            "rawScore": 31.2,
-            "normalizedScore": 31.6,
+            "rawScore": 25.1,
+            "normalizedScore": 34.8,
             "genres": [
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
+                    "confidence": 0.5
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 40.6,
-                "engagement": 0.0,
-                "subscriberRatio": 77.0,
-                "freshness": 31.2,
+                "velocity": 102.2,
+                "engagement": 29.7,
+                "subscriberRatio": 79.4,
+                "freshness": 14.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 15,
+            "rank": 17,
             "videoId": "lqmKwbjkF1M",
             "title": "【DAY2】配信者ハイパーゲーム大会FINAL",
             "channelId": "UCtV6XPQFY9LW8qI5kPr80Zg",
             "channelName": "mellow-fan【公式】",
             "thumbnailUrl": "https://i.ytimg.com/vi/lqmKwbjkF1M/maxresdefault.jpg",
             "publishedAt": "2026-11-29T12:43:11Z",
-            "viewCount": 6790811,
-            "viewIncrease": 134262,
-            "likeCount": 38553,
-            "likeIncrease": 778,
-            "commentCount": 3914,
-            "commentIncrease": 59,
+            "viewCount": 6889952,
+            "viewIncrease": 99141,
+            "likeCount": 39053,
+            "likeIncrease": 500,
+            "commentCount": 3951,
+            "commentIncrease": 37,
             "subscriberCount": 77900,
             "durationSeconds": 27521,
-            "rawScore": 31.1,
-            "normalizedScore": 26.3,
+            "rawScore": 24.9,
+            "normalizedScore": 30.4,
             "genres": [
                 {
                     "slug": "gaming",
@@ -635,76 +720,163 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.5,
-                "engagement": 21.0,
-                "subscriberRatio": 105.9,
-                "freshness": 12.1
+                "velocity": 123.8,
+                "engagement": 19.6,
+                "subscriberRatio": 102.6,
+                "freshness": 10.1
             }
         },
         {
-            "rank": 16,
-            "videoId": "QapAoWPtXLQ",
-            "title": "5,000円以下で暮らしが捗る神ガジェット5選",
-            "channelId": "UCX2wYa59-Pv0NaRq_40t4CA",
-            "channelName": "モノミツ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/QapAoWPtXLQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-01T22:00:05Z",
-            "viewCount": 15,
-            "viewIncrease": 15,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 10,
-            "durationSeconds": 59,
-            "isShort": true,
-            "rawScore": 22.3,
-            "normalizedScore": 21.1,
+            "rank": 18,
+            "videoId": "CeU63MbwgRs",
+            "title": "【～12/7まで】年に1度の神セール『Amazonブラックフライデー』で本当に買うべき商品をプロが厳選しました。",
+            "channelId": "UC5jLzUQiTIk8CWiShdqQfDQ",
+            "channelName": "たこまる/TAKOMARU",
+            "thumbnailUrl": "https://i.ytimg.com/vi/CeU63MbwgRs/maxresdefault.jpg",
+            "publishedAt": "2026-11-30T10:00:05Z",
+            "viewCount": 640843,
+            "viewIncrease": 68531,
+            "likeCount": 3028,
+            "likeIncrease": 269,
+            "commentCount": 126,
+            "commentIncrease": 9,
+            "subscriberCount": 696000,
+            "durationSeconds": 2908,
+            "rawScore": 23.9,
+            "normalizedScore": 26.1,
             "genres": [
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.99
+                    "confidence": 0.6
                 },
                 {
-                    "slug": "cooking",
-                    "name": "料理",
+                    "slug": "vtuber",
+                    "name": "VTuber",
                     "confidence": 0.3
                 },
                 {
-                    "slug": "beauty",
-                    "name": "美容",
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 118.2,
+                "engagement": 15.1,
+                "subscriberRatio": 74.8,
+                "freshness": 11.5
+            }
+        },
+        {
+            "rank": 19,
+            "videoId": "wU_Wu-uSBXk",
+            "title": "【Amazonブラックフライデー】“豊作”の本番期間がスタート。発見した「掘り出し物」を30個くらい紹介する。",
+            "channelId": "UCVUOqvMUHCs-WK6aqe62eJw",
+            "channelName": "さいちょう2nd",
+            "thumbnailUrl": "https://i.ytimg.com/vi/wU_Wu-uSBXk/maxresdefault.jpg",
+            "publishedAt": "2026-11-30T09:00:06Z",
+            "viewCount": 399564,
+            "viewIncrease": 30757,
+            "likeCount": 3514,
+            "likeIncrease": 155,
+            "commentCount": 189,
+            "commentIncrease": 6,
+            "subscriberCount": 124000,
+            "durationSeconds": 1475,
+            "rawScore": 23.8,
+            "normalizedScore": 21.7,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
                     "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 7.4,
-                "engagement": 26.1,
-                "subscriberRatio": 54.5,
-                "freshness": 29.8,
-                "formatAdjustment": 85.0
+                "velocity": 106.0,
+                "engagement": 17.6,
+                "subscriberRatio": 84.9,
+                "freshness": 11.4
             }
         },
         {
-            "rank": 17,
+            "rank": 20,
+            "videoId": "_e4iotrZfnA",
+            "title": "【Amazonブラックフライデー】DJI Osmo Pocket 3｜厳選ガジェット10選 Part6 #ガジェット #ブラックフライデー",
+            "channelId": "UCfVfikCAycJw2Eh7LA1T6jg",
+            "channelName": "クラフトデイズ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/_e4iotrZfnA/maxresdefault.jpg",
+            "publishedAt": "2026-12-03T08:00:31Z",
+            "viewCount": 40,
+            "viewIncrease": 40,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 13100,
+            "durationSeconds": 78,
+            "rawScore": 21.3,
+            "normalizedScore": 17.4,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 14.9,
+                "engagement": 0.0,
+                "subscriberRatio": 37.5,
+                "freshness": 40.7
+            }
+        },
+        {
+            "rank": 21,
             "videoId": "x55hyoHxtA8",
             "title": "月給が消える…寝ながら遊べるサソリ型チェア",
             "channelId": "UCATv06SWiBTAyyf07mrRydA",
             "channelName": "ガジェット兄さん",
             "thumbnailUrl": "https://i.ytimg.com/vi/x55hyoHxtA8/maxresdefault.jpg",
             "publishedAt": "2026-11-18T08:30:17Z",
-            "viewCount": 3844024,
-            "viewIncrease": 188708,
-            "sevenDayViewIncrease": 1888814,
-            "likeCount": 18611,
-            "likeIncrease": 1394,
-            "commentCount": 874,
-            "commentIncrease": 32,
-            "subscriberCount": 109000,
+            "viewCount": 4061776,
+            "viewIncrease": 217752,
+            "sevenDayViewIncrease": 1833503,
+            "likeCount": 20315,
+            "likeIncrease": 1704,
+            "commentCount": 903,
+            "commentIncrease": 29,
+            "subscriberCount": 110000,
             "durationSeconds": 15,
             "isShort": true,
-            "rawScore": 20.6,
-            "normalizedScore": 15.8,
+            "rawScore": 20.2,
+            "normalizedScore": 13.0,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -718,66 +890,34 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 135.6,
-                "engagement": 19.8,
-                "subscriberRatio": 106.0,
-                "freshness": 5.4,
+                "velocity": 135.8,
+                "engagement": 19.7,
+                "subscriberRatio": 107.4,
+                "freshness": 5.2,
                 "sevenDayVelocity": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 18,
-            "videoId": "4msuxBcuWPc",
-            "title": "😱 These Wedding Gadgets are CRAZY!",
-            "channelId": "UCOTGVctbHD4UJK3R6Evfx9Q",
-            "channelName": "TECH-iELA Shorts",
-            "thumbnailUrl": "https://i.ytimg.com/vi/4msuxBcuWPc/maxresdefault.jpg",
-            "publishedAt": "2026-11-21T08:35:11Z",
-            "viewCount": 5888049,
-            "viewIncrease": 5888049,
-            "likeCount": 209073,
-            "likeIncrease": 209073,
-            "commentCount": 319,
-            "commentIncrease": 319,
-            "subscriberCount": 11000000,
-            "durationSeconds": 70,
-            "rawScore": 19.1,
-            "normalizedScore": 10.5,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 188.6,
-                "engagement": 29.4,
-                "subscriberRatio": 93.2,
-                "freshness": 6.1
-            }
-        },
-        {
-            "rank": 19,
+            "rank": 22,
             "videoId": "oGMpA2AQ9C4",
             "title": "大人も思わず見入る赤ちゃん向けの本",
             "channelId": "UCcYIWRvuaPoNrXQDv7qYfRQ",
             "channelName": "パパラボ",
             "thumbnailUrl": "https://i.ytimg.com/vi/oGMpA2AQ9C4/maxresdefault.jpg",
             "publishedAt": "2026-11-12T13:47:12Z",
-            "viewCount": 3492538,
-            "viewIncrease": 45786,
-            "sevenDayViewIncrease": 468410,
-            "likeCount": 44885,
-            "likeIncrease": 575,
-            "commentCount": 548,
-            "commentIncrease": 4,
-            "subscriberCount": 55400,
+            "viewCount": 3576860,
+            "viewIncrease": 84322,
+            "sevenDayViewIncrease": 478857,
+            "likeCount": 45936,
+            "likeIncrease": 1051,
+            "commentCount": 557,
+            "commentIncrease": 9,
+            "subscriberCount": 55500,
             "durationSeconds": 35,
             "isShort": true,
-            "rawScore": 17.6,
-            "normalizedScore": 5.3,
+            "rawScore": 17.9,
+            "normalizedScore": 8.7,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -786,31 +926,78 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 114.1,
-                "engagement": 22.3,
-                "subscriberRatio": 97.9,
-                "freshness": 4.6,
+                "velocity": 121.4,
+                "engagement": 22.6,
+                "subscriberRatio": 104.5,
+                "freshness": 4.5,
                 "sevenDayVelocity": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 20,
-            "videoId": "BkzTNmGIR_g",
-            "title": "【異常事態】Amazonブラックフライデー先行セールで過去最安しか言ってない件 [超猫拳]",
-            "channelId": "UCtu3QGmMXAVjc6UFbTOIVGQ",
-            "channelName": "超猫拳/SUPER NEKOPUNCH",
-            "thumbnailUrl": "https://i.ytimg.com/vi/BkzTNmGIR_g/maxresdefault.jpg",
-            "publishedAt": "2026-11-27T11:09:48Z",
-            "viewCount": 312828,
-            "viewIncrease": 8128,
-            "likeCount": 1538,
-            "likeIncrease": 19,
-            "commentCount": 110,
-            "commentIncrease": 4,
-            "subscriberCount": 279000,
-            "durationSeconds": 3643,
-            "rawScore": 15.2,
+            "rank": 23,
+            "videoId": "pZATR3NxcfU",
+            "title": "今、飲食界隈の話題を全部かっさらってるすき家の豚タン丼が本当に美味しいのか料理研究家が検証します #リュウジ #すき家 #レビュー #検証 #バズレシピ",
+            "channelId": "UCW01sMEVYQdhcvkrhbxdBpw",
+            "channelName": "料理研究家リュウジのバズレシピ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/pZATR3NxcfU/maxresdefault.jpg",
+            "publishedAt": "2026-11-20T08:00:29Z",
+            "viewCount": 1926193,
+            "viewIncrease": 1926193,
+            "likeCount": 15506,
+            "likeIncrease": 15506,
+            "commentCount": 515,
+            "commentIncrease": 515,
+            "subscriberCount": 5720000,
+            "durationSeconds": 68,
+            "rawScore": 15.8,
+            "normalizedScore": 4.3,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 171.7,
+                "engagement": 21.6,
+                "subscriberRatio": 88.2,
+                "freshness": 5.6
+            }
+        },
+        {
+            "rank": 24,
+            "videoId": "4msuxBcuWPc",
+            "title": "😱 These Wedding Gadgets are CRAZY!",
+            "channelId": "UCOTGVctbHD4UJK3R6Evfx9Q",
+            "channelName": "TECH-iELA Shorts",
+            "thumbnailUrl": "https://i.ytimg.com/vi/4msuxBcuWPc/maxresdefault.jpg",
+            "publishedAt": "2026-11-21T08:35:11Z",
+            "viewCount": 6248397,
+            "viewIncrease": 360348,
+            "likeCount": 219461,
+            "likeIncrease": 10388,
+            "commentCount": 331,
+            "commentIncrease": 12,
+            "subscriberCount": 11000000,
+            "durationSeconds": 70,
+            "rawScore": 13.6,
             "normalizedScore": 0.0,
             "genres": [
                 {
@@ -820,10 +1007,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 87.9,
-                "engagement": 15.9,
-                "subscriberRatio": 61.6,
-                "freshness": 9.2
+                "velocity": 143.4,
+                "engagement": 27.3,
+                "subscriberRatio": 62.9,
+                "freshness": 5.8
             }
         }
     ]
