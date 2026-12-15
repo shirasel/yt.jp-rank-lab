@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-14T09:41:46.942520509Z",
+    "generatedAt": "2026-12-15T07:04:11.131151028Z",
     "period": "24h",
     "genre": {
         "slug": "vtuber",
@@ -7,190 +7,180 @@
         "confidence": 0.3
     },
     "status": "official",
-    "totalVideos": 114,
-    "totalChannels": 108,
+    "totalVideos": 109,
+    "totalChannels": 99,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "0mApOeiueHs",
-            "title": "【アニメ】北風と太陽 #ミリプロ #anime",
-            "channelId": "UCaDO3fGfvXCP8m85ttSlYww",
-            "channelName": "ミリプロ - MillionProduction -",
-            "thumbnailUrl": "https://i.ytimg.com/vi/0mApOeiueHs/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:35Z",
-            "viewCount": 31493,
-            "viewIncrease": 31493,
-            "likeCount": 4277,
-            "likeIncrease": 4277,
-            "commentCount": 160,
-            "commentIncrease": 160,
-            "subscriberCount": 535000,
-            "durationSeconds": 68,
-            "rawScore": 142.2,
+            "videoId": "OCuu-xvO_iE",
+            "title": "This Vtuber Is Missing?! #vtuber #music #jpop #japan #indie",
+            "channelId": "UC6kSg-NQaA4ARwPTeI4dZeg",
+            "channelName": "Dragondog Ch.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/OCuu-xvO_iE/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T05:04:08Z",
+            "viewCount": 2161,
+            "viewIncrease": 2161,
+            "likeCount": 391,
+            "likeIncrease": 391,
+            "commentCount": 11,
+            "commentIncrease": 11,
+            "subscriberCount": 29800,
+            "durationSeconds": 72,
+            "rawScore": 97.3,
             "normalizedScore": 100.0,
             "genres": [
                 {
-                    "slug": "anime",
-                    "name": "アニメ",
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.5
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.5
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 68.6,
+                "engagement": 54.6,
+                "subscriberRatio": 71.5,
+                "freshness": 50.0
+            }
+        },
+        {
+            "rank": 2,
+            "videoId": "m4MPoY4mXho",
+            "title": "誕生日教えて！ #vtuber #マイクラ #あるある #shorts",
+            "channelId": "UChSn7VwU0LfC2KYsyO2UEkg",
+            "channelName": "No.82",
+            "thumbnailUrl": "https://i.ytimg.com/vi/m4MPoY4mXho/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:00:03Z",
+            "viewCount": 1239,
+            "viewIncrease": 1239,
+            "likeCount": 56,
+            "likeIncrease": 56,
+            "commentCount": 33,
+            "commentIncrease": 33,
+            "subscriberCount": 7370,
+            "durationSeconds": 24,
+            "isShort": true,
+            "rawScore": 95.3,
+            "normalizedScore": 99.1,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 60.2,
+                "engagement": 55.5,
+                "subscriberRatio": 80.6,
+                "freshness": 57.1,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "3Tr-CB4U2iY",
+            "title": "เรื่องสำคัญที่อยากให้รู้ไว้ #vtuberth #vtuber",
+            "channelId": "UCNDYUXSVC7ffBAGEktilzUQ",
+            "channelName": "Hanami Lay CH.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/3Tr-CB4U2iY/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:30:01Z",
+            "viewCount": 349,
+            "viewIncrease": 349,
+            "likeCount": 87,
+            "likeIncrease": 87,
+            "commentCount": 13,
+            "commentIncrease": 13,
+            "subscriberCount": 71800,
+            "durationSeconds": 70,
+            "rawScore": 92.2,
+            "normalizedScore": 98.1,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 41.7,
+                "engagement": 63.6,
+                "subscriberRatio": 42.4,
+                "freshness": 62.4
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "Q53-lwM2SwM",
+            "title": "ロストプリンセス歌ってみた",
+            "channelId": "UCR-HWkgBR9WlVJpNb_Nb9ZQ",
+            "channelName": "鈴蘭なの【めろすた】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Q53-lwM2SwM/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:40:21Z",
+            "viewCount": 329,
+            "viewIncrease": 329,
+            "likeCount": 5,
+            "likeIncrease": 5,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 604,
+            "durationSeconds": 17,
+            "isShort": true,
+            "rawScore": 90.9,
+            "normalizedScore": 97.2,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
                     "confidence": 0.4
                 },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
                     "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 109.1,
-                "engagement": 54.5,
-                "subscriberRatio": 69.3,
-                "freshness": 61.0
-            }
-        },
-        {
-            "rank": 2,
-            "videoId": "GjXgoAgRuaU",
-            "title": "【 #歌枠 / #作業用bgm 】マイペースに好きな曲を好きなだけ ✦ Singing Stream #Shorts【 #伊月知世を見ろ / #無原唱レコード 】",
-            "channelId": "UC1FnOvfv5G6EkFIdUmbGGPg",
-            "channelName": "伊月知世 / CHISE ITSUKI",
-            "thumbnailUrl": "https://i.ytimg.com/vi/GjXgoAgRuaU/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:07:43Z",
-            "viewCount": 16535,
-            "viewIncrease": 16535,
-            "likeCount": 409,
-            "likeIncrease": 409,
-            "commentCount": 4,
-            "commentIncrease": 4,
-            "subscriberCount": 35900,
-            "durationSeconds": 10575,
-            "rawScore": 137.6,
-            "normalizedScore": 99.1,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 99.4,
-                "engagement": 29.5,
-                "subscriberRatio": 91.6,
-                "freshness": 62.4
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "r5VoreHHshw",
-            "title": "いないよー😡 #vtuber #shorts",
-            "channelId": "UCqGeb04uIKqgiYFYP9YGBNw",
-            "channelName": "世良こたる / SeraKotaru",
-            "thumbnailUrl": "https://i.ytimg.com/vi/r5VoreHHshw/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:11:13Z",
-            "viewCount": 10521,
-            "viewIncrease": 10521,
-            "likeCount": 465,
-            "likeIncrease": 465,
-            "commentCount": 44,
-            "commentIncrease": 44,
-            "subscriberCount": 119000,
-            "durationSeconds": 10,
-            "isShort": true,
-            "rawScore": 114.0,
-            "normalizedScore": 98.2,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 92.5,
-                "engagement": 45.9,
-                "subscriberRatio": 73.7,
-                "freshness": 63.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "k0PW_LO2oPc",
-            "title": "勉強きらいなのに絵の勉強はしっかりできてそうな絵師",
-            "channelId": "UCEhHBqa8Nbc78eFvHroxD9g",
-            "channelName": "そーた の暇つぶし",
-            "thumbnailUrl": "https://i.ytimg.com/vi/k0PW_LO2oPc/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:05:43Z",
-            "viewCount": 6824,
-            "viewIncrease": 6824,
-            "likeCount": 770,
-            "likeIncrease": 770,
-            "commentCount": 5,
-            "commentIncrease": 5,
-            "subscriberCount": 292000,
-            "durationSeconds": 35,
-            "isShort": true,
-            "rawScore": 100.3,
-            "normalizedScore": 97.3,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 85.9,
-                "engagement": 45.0,
-                "subscriberRatio": 59.3,
-                "freshness": 62.0,
+                "velocity": 40.9,
+                "engagement": 36.3,
+                "subscriberRatio": 87.9,
+                "freshness": 64.8,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 5,
-            "videoId": "9O0omlIfi0o",
-            "title": "料理のカロリーを当ててBINGOを狙ったら、沼でしたw",
-            "channelId": "UC4b2j0oY5iop4cqREcBGs3A",
-            "channelName": "ひみつ基地。",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9O0omlIfi0o/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:15Z",
-            "viewCount": 5031,
-            "viewIncrease": 5031,
-            "likeCount": 266,
-            "likeIncrease": 266,
-            "commentCount": 15,
-            "commentIncrease": 15,
-            "subscriberCount": 1870000,
-            "durationSeconds": 98,
-            "rawScore": 99.5,
-            "normalizedScore": 96.5,
+            "videoId": "yDLwP7xfXsA",
+            "title": "ボドカをよいしょしながら裏では悪口を言いまくるローレン&ツルギで大爆笑【VCR STORY】",
+            "channelId": "UCWnQDjlXTLDyYowc3LaHyJQ",
+            "channelName": "柊ツルギ / Hiiragi Tsurugi",
+            "thumbnailUrl": "https://i.ytimg.com/vi/yDLwP7xfXsA/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T02:22:03Z",
+            "viewCount": 70400,
+            "viewIncrease": 70400,
+            "likeCount": 1450,
+            "likeIncrease": 1450,
+            "commentCount": 110,
+            "commentIncrease": 110,
+            "subscriberCount": 516000,
+            "durationSeconds": 4543,
+            "rawScore": 90.8,
+            "normalizedScore": 96.3,
             "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.6
-                },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
@@ -200,115 +190,113 @@
                     "slug": "entertainment",
                     "name": "エンタメ",
                     "confidence": 0.3
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 81.3,
-                "engagement": 45.6,
-                "subscriberRatio": 36.1,
-                "freshness": 61.0
+                "velocity": 121.4,
+                "engagement": 35.4,
+                "subscriberRatio": 78.4,
+                "freshness": 38.6
             }
         },
         {
             "rank": 6,
-            "videoId": "oUv2LnbWpI0",
-            "title": "初日からVCRの街で神楽めあと出会うSHAKA【VCR STORY】",
-            "channelId": "UCjg5-lUiUzdmzzBRY9Xqrhw",
-            "channelName": "SHAKAch",
-            "thumbnailUrl": "https://i.ytimg.com/vi/oUv2LnbWpI0/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T05:30:31Z",
-            "viewCount": 162971,
-            "viewIncrease": 162971,
-            "likeCount": 2457,
-            "likeIncrease": 2457,
-            "commentCount": 136,
-            "commentIncrease": 136,
-            "subscriberCount": 1240000,
-            "durationSeconds": 2861,
-            "rawScore": 97.5,
-            "normalizedScore": 95.6,
-            "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 134.1,
-                "engagement": 30.3,
-                "subscriberRatio": 78.0,
-                "freshness": 40.2
-            }
-        },
-        {
-            "rank": 7,
-            "videoId": "6K8vNdPK198",
-            "title": "【即落ち】歌い手に床抜け歌ってみたチャレンジさせたら細かすぎて全然伝わらないwww #shorts #まぐりば #新人歌い手グループ #新人vtuber",
-            "channelId": "UCGNDot8TQPjX8gizr81GZDw",
-            "channelName": "まぐりば@崖っぷち系歌い手グループ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/6K8vNdPK198/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:09Z",
-            "viewCount": 2683,
-            "viewIncrease": 2683,
-            "likeCount": 137,
-            "likeIncrease": 137,
-            "commentCount": 10,
-            "commentIncrease": 10,
-            "subscriberCount": 79200,
-            "durationSeconds": 15,
+            "videoId": "iP96rwLISv8",
+            "title": "【朗報】にじさんじ所属のVtuberさん、品薄が続いていた“あるもの”についに動きがありファン歓喜 #にじさんじ #VOLTACTION #vtuber",
+            "channelId": "UCKYGsu0InCXUoF5mCNqLovw",
+            "channelName": "ぶいトピっ 【Vtuberトピックス】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/iP96rwLISv8/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:01:56Z",
+            "viewCount": 949,
+            "viewIncrease": 949,
+            "likeCount": 28,
+            "likeIncrease": 28,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 1810,
+            "durationSeconds": 56,
             "isShort": true,
-            "rawScore": 94.2,
-            "normalizedScore": 94.7,
+            "rawScore": 90.6,
+            "normalizedScore": 95.4,
             "genres": [
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.5
+                    "confidence": 0.99
                 },
                 {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.4
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 71.8,
-                "engagement": 46.4,
-                "subscriberRatio": 63.3,
-                "freshness": 61.0,
+                "velocity": 56.3,
+                "engagement": 36.3,
+                "subscriberRatio": 93.0,
+                "freshness": 57.4,
                 "formatAdjustment": 85.0
             }
         },
         {
+            "rank": 7,
+            "videoId": "Lm4TiXzKQFc",
+            "title": "【吹替】予告映像『スター・ウォーズ：アソーカ』シーズン2｜2027年1月20日(水) ディズニープラスで独占配信｜Star Wars(スター・ウォーズ)",
+            "channelId": "UCGzKKabQ36Chhas5nermAGA",
+            "channelName": "スター・ウォーズ公式",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Lm4TiXzKQFc/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T02:59:48Z",
+            "viewCount": 28771,
+            "viewIncrease": 28771,
+            "likeCount": 529,
+            "likeIncrease": 529,
+            "commentCount": 44,
+            "commentIncrease": 44,
+            "subscriberCount": 213000,
+            "durationSeconds": 95,
+            "rawScore": 89.5,
+            "normalizedScore": 94.4,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 107.8,
+                "engagement": 34.4,
+                "subscriberRatio": 78.3,
+                "freshness": 40.6
+            }
+        },
+        {
             "rank": 8,
-            "videoId": "bHTCDu3NcDg",
-            "title": "【愛が重いだけ】『モニタリング』歌ってみた！【#新人Vtuber】",
-            "channelId": "UC0fy0AQTnCUaKOvnOoyp-Pg",
-            "channelName": "待宵しゃも🌔",
-            "thumbnailUrl": "https://i.ytimg.com/vi/bHTCDu3NcDg/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:31Z",
-            "viewCount": 400,
-            "viewIncrease": 400,
-            "likeCount": 20,
-            "likeIncrease": 20,
-            "commentCount": 11,
-            "commentIncrease": 11,
-            "subscriberCount": 2570,
-            "durationSeconds": 44,
+            "videoId": "3l5zxLsyoOg",
+            "title": "ぶっちゃけご飯とパンどっち派？#vtuber #マイクラ #あるある",
+            "channelId": "UCw4_1ZVj_vvJwkun-4Z7bqA",
+            "channelName": "酔【超清楚同盟】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/3l5zxLsyoOg/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:00:08Z",
+            "viewCount": 1922,
+            "viewIncrease": 1922,
+            "commentCount": 12,
+            "commentIncrease": 12,
+            "subscriberCount": 2930,
+            "durationSeconds": 30,
             "isShort": true,
-            "rawScore": 93.3,
-            "normalizedScore": 93.8,
+            "rawScore": 87.5,
+            "normalizedScore": 93.5,
             "genres": [
                 {
                     "slug": "vtuber",
@@ -316,719 +304,83 @@
                     "confidence": 0.8
                 },
                 {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
+                    "slug": "gaming",
+                    "name": "ゲーム",
                     "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 43.7,
-                "engagement": 56.4,
-                "subscriberRatio": 79.8,
-                "freshness": 61.0,
+                "velocity": 66.8,
+                "engagement": 18.1,
+                "subscriberRatio": 95.4,
+                "freshness": 57.1,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 9,
-            "videoId": "0bx_LozejQg",
-            "title": "【料理】夫が「おうち焼肉の方が安い」と言うけど…準備も片付けも誰がするの？【夫婦・家事・2ch面白いスレ】",
-            "channelId": "UC4YUezhb2H-pIADxl3E_Jig",
-            "channelName": "人間模様chーあるある本音スレまとめ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/0bx_LozejQg/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T08:38:15Z",
-            "viewCount": 2755,
-            "viewIncrease": 2755,
-            "likeCount": 31,
-            "likeIncrease": 31,
-            "commentCount": 2,
-            "commentIncrease": 2,
-            "subscriberCount": 6130,
-            "durationSeconds": 10,
-            "isShort": true,
-            "rawScore": 93.0,
-            "normalizedScore": 92.9,
+            "videoId": "_pJ2OuLzuSA",
+            "title": "たちかわ競輪　スポーツニッポン杯　モーニング　FII　最終日",
+            "channelId": "UCqm3b6_IkDSBezhVrJUmt1A",
+            "channelName": "立川ライブ中継",
+            "thumbnailUrl": "https://i.ytimg.com/vi/_pJ2OuLzuSA/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T03:14:46Z",
+            "viewCount": 13517,
+            "viewIncrease": 13517,
+            "likeCount": 28,
+            "likeIncrease": 28,
+            "subscriberCount": 9740,
+            "durationSeconds": 11776,
+            "rawScore": 86.5,
+            "normalizedScore": 92.6,
             "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 72.2,
-                "engagement": 27.6,
-                "subscriberRatio": 91.3,
-                "freshness": 57.3,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 10,
-            "videoId": "lduyyoh4P5Y",
-            "title": "【Rap arramgement】DEMON'S SHOT / Aiobahn +81 feat. DEMONDICE #shorts  #歌ってみた",
-            "channelId": "UCej-d8JPWyistkP3gBmw7qQ",
-            "channelName": "K4RUMA.",
-            "thumbnailUrl": "https://i.ytimg.com/vi/lduyyoh4P5Y/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:17Z",
-            "viewCount": 289,
-            "viewIncrease": 289,
-            "likeCount": 11,
-            "likeIncrease": 11,
-            "commentCount": 6,
-            "commentIncrease": 6,
-            "subscriberCount": 324,
-            "durationSeconds": 19,
-            "isShort": true,
-            "rawScore": 92.6,
-            "normalizedScore": 92.0,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 39.0,
-                "engagement": 52.9,
-                "subscriberRatio": 86.5,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 11,
-            "videoId": "pxV0H9-rVuo",
-            "title": "TVアニメ『世界最高の暗殺者、異世界貴族に転生する Season2』メインPV第2弾｜2027年1月13日放送開始！",
-            "channelId": "UCY5fcqgSrQItPAX_Z5Frmwg",
-            "channelName": "KADOKAWAanime",
-            "thumbnailUrl": "https://i.ytimg.com/vi/pxV0H9-rVuo/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:07Z",
-            "viewCount": 2730,
-            "viewIncrease": 2730,
-            "likeCount": 266,
-            "likeIncrease": 266,
-            "commentCount": 9,
-            "commentIncrease": 9,
-            "subscriberCount": 3100000,
-            "durationSeconds": 81,
-            "rawScore": 90.1,
-            "normalizedScore": 91.2,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 72.1,
-                "engagement": 50.8,
-                "subscriberRatio": 24.8,
-                "freshness": 61.0
-            }
-        },
-        {
-            "rank": 12,
-            "videoId": "XZzP7mm_7QE",
-            "title": "Vtuberのなりすましがヤバい話 #天羽しろっぷ #Vtuber #アニメ",
-            "channelId": "UCDxHeaaTTRVgb2Pa2rQXSPw",
-            "channelName": "天羽しろっぷ 【Amau Syrup】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/XZzP7mm_7QE/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:06Z",
-            "viewCount": 3007,
-            "viewIncrease": 3007,
-            "likeCount": 216,
-            "likeIncrease": 216,
-            "commentCount": 13,
-            "commentIncrease": 13,
-            "subscriberCount": 480000,
-            "durationSeconds": 28,
-            "isShort": true,
-            "rawScore": 87.4,
-            "normalizedScore": 90.3,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 73.5,
-                "engagement": 49.8,
-                "subscriberRatio": 45.1,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "dgeUvy_GH7A",
-            "title": "【アニメ】このアイテム名前はなんでしょう!!",
-            "channelId": "UCd1MYC8I07PlcU9c1OTmvNQ",
-            "channelName": "パプグリ-papuguri-",
-            "thumbnailUrl": "https://i.ytimg.com/vi/dgeUvy_GH7A/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:36Z",
-            "viewCount": 1598,
-            "viewIncrease": 1598,
-            "likeCount": 13,
-            "likeIncrease": 13,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 5500,
-            "durationSeconds": 34,
-            "isShort": true,
-            "rawScore": 87.1,
-            "normalizedScore": 89.4,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 64.0,
-                "engagement": 17.3,
-                "subscriberRatio": 86.6,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "b5d6GgvRjVo",
-            "title": "【VCR STORY】初日から破壊力抜群の神楽めあに出会ってしまうLTKキッズのローレン【ローレン にじさんじ 切り抜き】",
-            "channelId": "UC-UxhoAxlq57uZ8BA0b1Jyw",
-            "channelName": "FPS切り抜きボット【ローレン・イロアス】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/b5d6GgvRjVo/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T02:28:10Z",
-            "viewCount": 139765,
-            "viewIncrease": 139765,
-            "likeCount": 1291,
-            "likeIncrease": 1291,
-            "commentCount": 45,
-            "commentIncrease": 45,
-            "subscriberCount": 142000,
-            "durationSeconds": 1882,
-            "rawScore": 83.9,
-            "normalizedScore": 88.5,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 131.8,
-                "engagement": 23.2,
-                "subscriberRatio": 99.8,
-                "freshness": 32.9
-            }
-        },
-        {
-            "rank": 15,
-            "videoId": "prP5rifildc",
-            "title": "綺麗に【悪魔の子/ヒグチアイ】#歌ってみた　#shorts #vtuber",
-            "channelId": "UCH8v8bjXU2uxvfYVDO__-jA",
-            "channelName": "10FeiY",
-            "thumbnailUrl": "https://i.ytimg.com/vi/prP5rifildc/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:04Z",
-            "viewCount": 255,
-            "viewIncrease": 255,
-            "likeCount": 8,
-            "likeIncrease": 8,
-            "commentCount": 2,
-            "commentIncrease": 2,
-            "subscriberCount": 1980,
-            "durationSeconds": 44,
-            "isShort": true,
-            "rawScore": 83.8,
-            "normalizedScore": 87.6,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 37.3,
-                "engagement": 46.4,
-                "subscriberRatio": 77.8,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 16,
-            "videoId": "l6ax3RCY-js",
-            "title": "【SAO2】強チェで書き換えたと信じたいVTuber #shorts",
-            "channelId": "UC26pmuZFholQ6mEdYmWt5JQ",
-            "channelName": "紅羽ちぇり_来店実戦VTuber",
-            "thumbnailUrl": "https://i.ytimg.com/vi/l6ax3RCY-js/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:38Z",
-            "viewCount": 167,
-            "viewIncrease": 167,
-            "likeCount": 6,
-            "likeIncrease": 6,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1430,
-            "durationSeconds": 74,
-            "rawScore": 83.3,
-            "normalizedScore": 86.7,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 31.5,
-                "engagement": 28.2,
-                "subscriberRatio": 76.7,
-                "freshness": 61.0
-            }
-        },
-        {
-            "rank": 17,
-            "videoId": "s4erTsFSPjM",
-            "title": "3年前の歌ってみたが発掘されました… #歌ってみた#aiイラスト #vtuber #しと #新人歌い手 #新人vtuber #アニメ",
-            "channelId": "UC7RO4mrhOmY3DFk4AK7h4uA",
-            "channelName": "天音川しと",
-            "thumbnailUrl": "https://i.ytimg.com/vi/s4erTsFSPjM/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:15Z",
-            "viewCount": 282,
-            "viewIncrease": 282,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 35,
-            "durationSeconds": 44,
-            "isShort": true,
-            "rawScore": 82.7,
-            "normalizedScore": 85.8,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 38.7,
-                "engagement": 34.5,
-                "subscriberRatio": 86.3,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 18,
-            "videoId": "OS6iSuwH0SE",
-            "title": "ルカルカ★ナイトフィーバー　踊ってみたにゃ！ #踊ってみた #vtuber #猫音こまり",
-            "channelId": "UCEftrEN7OfHUsDITvX4zvug",
-            "channelName": "猫音こまりKomari Ch.",
-            "thumbnailUrl": "https://i.ytimg.com/vi/OS6iSuwH0SE/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:01:22Z",
-            "viewCount": 433,
-            "viewIncrease": 433,
-            "likeCount": 14,
-            "likeIncrease": 14,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 11100,
-            "durationSeconds": 38,
-            "isShort": true,
-            "rawScore": 81.0,
-            "normalizedScore": 85.0,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 44.8,
-                "engagement": 46.0,
-                "subscriberRatio": 64.8,
-                "freshness": 61.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 19,
-            "videoId": "l9j3YGMWc14",
-            "title": "最誠實的虛擬主播 #vtuber #vtuberclips #台灣vtuber",
-            "channelId": "UC6sa4q1MO4eLs2kq2a4FAnQ",
-            "channelName": "515 VTuber【official】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/l9j3YGMWc14/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:20:55Z",
-            "viewCount": 494,
-            "viewIncrease": 494,
-            "likeCount": 100,
-            "likeIncrease": 100,
-            "commentCount": 7,
-            "commentIncrease": 7,
-            "subscriberCount": 149000,
-            "durationSeconds": 24,
-            "isShort": true,
-            "rawScore": 80.6,
-            "normalizedScore": 84.1,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 46.7,
-                "engagement": 59.8,
-                "subscriberRatio": 38.3,
-                "freshness": 65.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 20,
-            "videoId": "YD-Gfh_qbL0",
-            "title": "なんで唐揚げって金賞多いん？【アニメ】",
-            "channelId": "UCVbblBkbmTf0t9i0RAKltZQ",
-            "channelName": "ぱるふぇなアニメ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/YD-Gfh_qbL0/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:10:23Z",
-            "viewCount": 385,
-            "viewIncrease": 385,
-            "likeCount": 8,
-            "likeIncrease": 8,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 2050,
-            "durationSeconds": 13,
-            "isShort": true,
-            "rawScore": 79.9,
-            "normalizedScore": 83.2,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.8
-                },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
                     "confidence": 0.4
                 },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 43.1,
-                "engagement": 24.1,
-                "subscriberRatio": 81.8,
-                "freshness": 63.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 21,
-            "videoId": "Ox_EnO0XrE4",
-            "title": "手あつすぎる焼き肉屋【アニメ】【コント】",
-            "channelId": "UCN7Zki9D_W_iAqspn-ZFDJA",
-            "channelName": "気になるショウジョー【りんちゅアニメ】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Ox_EnO0XrE4/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:28Z",
-            "viewCount": 668,
-            "viewIncrease": 668,
-            "likeCount": 1,
-            "likeIncrease": 1,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 867,
-            "durationSeconds": 27,
-            "isShort": true,
-            "rawScore": 79.8,
-            "normalizedScore": 82.3,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 51.1,
-                "engagement": 7.2,
-                "subscriberRatio": 95.6,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 22,
-            "videoId": "fbvceDlLXrA",
-            "title": "控えめに言って#vtuber 【長月にこ】#shorts #short #個人vtuber #個人勢vtuber #バーチャルyoutuber",
-            "channelId": "UCCDgvRkILHUoxZkqyDAYDSA",
-            "channelName": "長月にこ⛩️🐱個人Vsinger",
-            "thumbnailUrl": "https://i.ytimg.com/vi/fbvceDlLXrA/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:11:07Z",
-            "viewCount": 357,
-            "viewIncrease": 357,
-            "likeCount": 4,
-            "likeIncrease": 4,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 4650,
-            "durationSeconds": 8,
-            "isShort": true,
-            "rawScore": 79.5,
-            "normalizedScore": 81.4,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 42.0,
-                "engagement": 33.7,
-                "subscriberRatio": 72.1,
-                "freshness": 63.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 23,
-            "videoId": "9YaRcfgq0ek",
-            "title": "たしかなこと　歌ってみた　#vtuber #歌ってみた #shorts",
-            "channelId": "UCrDRepCC81GaakxeWwJhMFA",
-            "channelName": "明智光月 / akechi mitsuki",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9YaRcfgq0ek/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:33Z",
-            "viewCount": 290,
-            "viewIncrease": 290,
-            "likeCount": 43,
-            "likeIncrease": 43,
-            "commentCount": 25,
-            "commentIncrease": 25,
-            "subscriberCount": 30100,
-            "durationSeconds": 51,
-            "isShort": true,
-            "rawScore": 79.1,
-            "normalizedScore": 80.5,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 39.1,
-                "engagement": 63.6,
-                "subscriberRatio": 49.7,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 24,
-            "videoId": "QVoaooVndp0",
-            "title": "【2年ぶり参戦】VCRGTA初日に赤髪Vtuberにいじられ大暴れするボドカ【VCR GTA】",
-            "channelId": "UCIYaPLvP0y2LbSYk7QbRSmQ",
-            "channelName": "ボドカ / Riddle - ゲーム実況",
-            "thumbnailUrl": "https://i.ytimg.com/vi/QVoaooVndp0/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T03:00:07Z",
-            "viewCount": 95633,
-            "viewIncrease": 95633,
-            "likeCount": 1261,
-            "likeIncrease": 1261,
-            "commentCount": 82,
-            "commentIncrease": 82,
-            "subscriberCount": 985000,
-            "durationSeconds": 4923,
-            "rawScore": 78.1,
-            "normalizedScore": 79.6,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.55
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 126.0,
-                "engagement": 29.4,
-                "subscriberRatio": 74.7,
-                "freshness": 33.9
-            }
-        },
-        {
-            "rank": 25,
-            "videoId": "hHnOdvYamhs",
-            "title": "水やり1滴こぼして新スポーツ誕生｜One Spilled Water Drop Invented a New Sport #Shorts",
-            "channelId": "UC9JP0eKgSJBktfjYXApRc1g",
-            "channelName": "あなたが変えた世界 - World You Changed",
-            "thumbnailUrl": "https://i.ytimg.com/vi/hHnOdvYamhs/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:37Z",
-            "viewCount": 172,
-            "viewIncrease": 172,
-            "likeCount": 2,
-            "likeIncrease": 2,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 0,
-            "durationSeconds": 46,
-            "isShort": true,
-            "rawScore": 78.0,
-            "normalizedScore": 78.8,
-            "genres": [
                 {
                     "slug": "sports",
                     "name": "スポーツ",
                     "confidence": 0.4
                 },
                 {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 96.3,
+                "engagement": 8.8,
+                "subscriberRatio": 103.6,
+                "freshness": 41.5
+            }
+        },
+        {
+            "rank": 10,
+            "videoId": "nIUXesJkBYs",
+            "title": "ポンコツ発揮した瞬間がこちらです…#白汰まゆ #vtuber  #新人vtuber",
+            "channelId": "UCgGy3QyrsbmXcLDZJGDOKBQ",
+            "channelName": "白汰まゆ shiratamayu",
+            "thumbnailUrl": "https://i.ytimg.com/vi/nIUXesJkBYs/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:05:11Z",
+            "viewCount": 510,
+            "viewIncrease": 510,
+            "likeCount": 9,
+            "likeIncrease": 9,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 634,
+            "durationSeconds": 32,
+            "isShort": true,
+            "rawScore": 86.2,
+            "normalizedScore": 91.7,
+            "genres": [
+                {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.3
+                    "confidence": 0.99
                 },
                 {
                     "slug": "entertainment",
@@ -1036,42 +388,118 @@
                     "confidence": 0.3
                 },
                 {
-                    "slug": "anime",
-                    "name": "アニメ",
+                    "slug": "gaming",
+                    "name": "ゲーム",
                     "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 31.9,
-                "engagement": 37.6,
-                "subscriberRatio": 80.9,
-                "freshness": 61.0,
+                "velocity": 47.2,
+                "engagement": 35.3,
+                "subscriberRatio": 92.7,
+                "freshness": 57.9,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 26,
-            "videoId": "_0IanvuOFcQ",
-            "title": "連敗後の勝利が”染みる” #valorant   #valorantclips #ヴァロラント #ゲーム実況 #shorts #shortvideo",
-            "channelId": "UCH10qWQxBZbgh7kINzWNQrw",
-            "channelName": "ユウレイです",
-            "thumbnailUrl": "https://i.ytimg.com/vi/_0IanvuOFcQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:32Z",
-            "viewCount": 200,
-            "viewIncrease": 200,
-            "likeCount": 15,
-            "likeIncrease": 15,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 11300,
-            "durationSeconds": 74,
-            "rawScore": 75.7,
-            "normalizedScore": 77.9,
+            "rank": 11,
+            "videoId": "BgN_0WfhY1E",
+            "title": "Элечка — Забыла @EllySteiny #vtuber #pitomnik33 #twitch #мем #юмор #ellysteiny #vtuberclips #юмор",
+            "channelId": "UC6Mt3ASW2TdDkF1oHawVxEQ",
+            "channelName": "EllySteiny",
+            "thumbnailUrl": "https://i.ytimg.com/vi/BgN_0WfhY1E/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T05:15:25Z",
+            "viewCount": 1225,
+            "viewIncrease": 1225,
+            "likeCount": 74,
+            "likeIncrease": 74,
+            "commentCount": 3,
+            "commentIncrease": 3,
+            "subscriberCount": 3190,
+            "durationSeconds": 21,
+            "isShort": true,
+            "rawScore": 85.2,
+            "normalizedScore": 90.7,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.8
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 60.1,
+                "engagement": 45.7,
+                "subscriberRatio": 89.6,
+                "freshness": 51.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 12,
+            "videoId": "AvnSNW-k-uE",
+            "title": "【VCR STORY】煽り性能◎ パトカー泥棒常習犯の\"れつげり兄弟\"を追う ひなーの＆なずぴ【ローレン にじさんじ 切り抜き】",
+            "channelId": "UC-UxhoAxlq57uZ8BA0b1Jyw",
+            "channelName": "FPS切り抜きボット【ローレン・イロアス】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/AvnSNW-k-uE/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T23:08:08Z",
+            "viewCount": 78619,
+            "viewIncrease": 78619,
+            "likeCount": 713,
+            "likeIncrease": 713,
+            "commentCount": 40,
+            "commentIncrease": 40,
+            "subscriberCount": 142000,
+            "durationSeconds": 1889,
+            "rawScore": 76.6,
+            "normalizedScore": 89.8,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 123.0,
+                "engagement": 24.6,
+                "subscriberRatio": 93.6,
+                "freshness": 31.7
+            }
+        },
+        {
+            "rank": 13,
+            "videoId": "h8DyHoR6vFc",
+            "title": "【VCR STORY】アニキ大丈夫っすか俺アニキに一生ついていｋ【ローレン・イロアス/にじさんじ】",
+            "channelId": "UCgmFrRcyH7d1zR9sIVQhFow",
+            "channelName": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/h8DyHoR6vFc/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T18:39:46Z",
+            "viewCount": 1226906,
+            "viewIncrease": 1226906,
+            "likeCount": 8956,
+            "likeIncrease": 8956,
+            "commentCount": 50,
+            "commentIncrease": 50,
+            "subscriberCount": 1070000,
+            "durationSeconds": 32575,
+            "rawScore": 74.8,
+            "normalizedScore": 88.9,
             "genres": [
                 {
                     "slug": "gaming",
                     "name": "ゲーム",
-                    "confidence": 0.99
+                    "confidence": 0.3
                 },
                 {
                     "slug": "vtuber",
@@ -1080,75 +508,68 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 34.0,
-                "engagement": 33.9,
-                "subscriberRatio": 56.3,
-                "freshness": 61.0
+                "velocity": 164.8,
+                "engagement": 17.5,
+                "subscriberRatio": 101.5,
+                "freshness": 26.4
             }
         },
         {
-            "rank": 27,
-            "videoId": "fpk0AYgrtJg",
-            "title": "北海道を置くゲームが面白すぎる！！ #shorts #ホラーゲーム  #ゲーム実況 #horrorgaming #北海道だけ、ない",
-            "channelId": "UCpc-7tEnaDZ76T83lMafMrQ",
-            "channelName": "有頂天メル",
-            "thumbnailUrl": "https://i.ytimg.com/vi/fpk0AYgrtJg/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:27Z",
-            "viewCount": 504,
-            "viewIncrease": 504,
-            "likeCount": 13,
-            "likeIncrease": 13,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 20000,
-            "durationSeconds": 40,
-            "isShort": true,
-            "rawScore": 75.4,
-            "normalizedScore": 77.0,
+            "rank": 14,
+            "videoId": "O-liVvEb1Yw",
+            "title": "【スパロボXO】初代ガンダム！！  #shorts  #vtuber  #スパロボ #ゲーム実況",
+            "channelId": "UC9WrMaSxIDRKR4wcz86IJxQ",
+            "channelName": "みんも / 奈良のVTuber【セシんもーZ】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/O-liVvEb1Yw/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T03:00:37Z",
+            "viewCount": 2402,
+            "viewIncrease": 2402,
+            "likeCount": 129,
+            "likeIncrease": 129,
+            "commentCount": 10,
+            "commentIncrease": 10,
+            "subscriberCount": 63900,
+            "durationSeconds": 98,
+            "rawScore": 74.0,
+            "normalizedScore": 88.0,
             "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.7
-                },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.3
+                    "confidence": 0.85
                 },
                 {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.8
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 47.0,
-                "engagement": 38.2,
-                "subscriberRatio": 60.1,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
+                "velocity": 70.2,
+                "engagement": 47.3,
+                "subscriberRatio": 64.4,
+                "freshness": 40.7
             }
         },
         {
-            "rank": 28,
-            "videoId": "abNOmgiWkRo",
-            "title": "スミナガシート ガチエリア確保①【スプラトゥーン3】【Vtuber】 #shorts",
-            "channelId": "UCbpIQ_aNz03bLFhRcQQYEJw",
-            "channelName": "ぺるch. / Pelu_Project",
-            "thumbnailUrl": "https://i.ytimg.com/vi/abNOmgiWkRo/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:11Z",
-            "viewCount": 264,
-            "viewIncrease": 264,
-            "likeCount": 4,
-            "likeIncrease": 4,
+            "rank": 15,
+            "videoId": "khGRm1xNzTw",
+            "title": "みこち…相当溜まってる？【ホロライブ切り抜き/さくらみこ】#shorts #ホロライブ #vtuber #hololive",
+            "channelId": "UCOHj3ml7KFaTlnyd00aU_PA",
+            "channelName": "ホロっと一息【ホロライブ切り抜き】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/khGRm1xNzTw/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T04:51:09Z",
+            "viewCount": 1058,
+            "viewIncrease": 1058,
+            "likeCount": 20,
+            "likeIncrease": 20,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 294,
-            "durationSeconds": 44,
+            "subscriberCount": 2000,
+            "durationSeconds": 33,
             "isShort": true,
-            "rawScore": 75.3,
-            "normalizedScore": 76.1,
+            "rawScore": 72.2,
+            "normalizedScore": 87.0,
             "genres": [
                 {
                     "slug": "vtuber",
@@ -1162,35 +583,36 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 37.8,
-                "engagement": 21.7,
-                "subscriberRatio": 85.5,
-                "freshness": 61.0,
+                "velocity": 57.9,
+                "engagement": 23.4,
+                "subscriberRatio": 93.1,
+                "freshness": 48.7,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 29,
-            "videoId": "YZLIWUxM0II",
-            "title": "このシャンプー買った方がいい？ #ハニークイーン #リファ #美容師",
-            "channelId": "UCNg9r1XCx6WXxwlRPsazA9w",
-            "channelName": "【Five by ikki】竹内一輝",
-            "thumbnailUrl": "https://i.ytimg.com/vi/YZLIWUxM0II/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:37Z",
-            "viewCount": 405,
-            "viewIncrease": 405,
-            "likeCount": 4,
-            "likeIncrease": 4,
+            "rank": 16,
+            "videoId": "0kep4IRDeRk",
+            "title": "両親に見せたかった日本｜初めての海外旅行で味わうプリン",
+            "channelId": "UCciUkIdM-dv3OwHqL7Nba6A",
+            "channelName": "日本のぬくもり",
+            "thumbnailUrl": "https://i.ytimg.com/vi/0kep4IRDeRk/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T04:37:02Z",
+            "viewCount": 1057,
+            "viewIncrease": 1057,
+            "likeCount": 12,
+            "likeIncrease": 12,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 15100,
-            "durationSeconds": 62,
-            "rawScore": 75.2,
-            "normalizedScore": 75.2,
+            "subscriberCount": 919,
+            "durationSeconds": 50,
+            "isShort": true,
+            "rawScore": 71.8,
+            "normalizedScore": 86.1,
             "genres": [
                 {
-                    "slug": "beauty",
-                    "name": "美容",
+                    "slug": "travel",
+                    "name": "旅行",
                     "confidence": 0.6
                 },
                 {
@@ -1205,74 +627,70 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 43.8,
-                "engagement": 18.7,
-                "subscriberRatio": 60.8,
-                "freshness": 61.0
+                "velocity": 57.9,
+                "engagement": 19.7,
+                "subscriberRatio": 100.6,
+                "freshness": 47.4,
+                "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 30,
-            "videoId": "EfTs7EER2pw",
-            "title": "【アイカツアカデミー！】満開！エリオントずんだもんが歌ってみた！",
-            "channelId": "UClSifYhhmfdWCsIWVQk4ETg",
-            "channelName": "デミカツ切り抜きチャンネル",
-            "thumbnailUrl": "https://i.ytimg.com/vi/EfTs7EER2pw/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:05Z",
-            "viewCount": 252,
-            "viewIncrease": 252,
+            "rank": 17,
+            "videoId": "tTA0DcC1HGI",
+            "title": "これがいわゆる\"もってる配信者\"らしい #ゲーム実況#妖怪ウォッチ",
+            "channelId": "UCrxmcAGlEsn6KAlYpGAyFqw",
+            "channelName": "エウレカ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/tTA0DcC1HGI/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T06:10:45Z",
+            "viewCount": 266,
+            "viewIncrease": 266,
             "likeCount": 3,
             "likeIncrease": 3,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 335,
-            "durationSeconds": 35,
+            "subscriberCount": 19,
+            "durationSeconds": 43,
             "isShort": true,
-            "rawScore": 73.8,
-            "normalizedScore": 74.3,
+            "rawScore": 71.6,
+            "normalizedScore": 85.2,
             "genres": [
                 {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.6
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.8
                 },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 37.1,
-                "engagement": 20.0,
-                "subscriberRatio": 85.0,
-                "freshness": 61.0,
+                "velocity": 37.9,
+                "engagement": 19.6,
+                "subscriberRatio": 85.6,
+                "freshness": 58.9,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 31,
-            "videoId": "Hs0GFbvlE5k",
-            "title": "英語でレスバするサイネとrprに爆笑、牢屋内で言い合うめあとあかりんに動揺する関優太や爆笑するひなーの、のせさんのキャラクリをいじる釈迦にツッコむひなーのｗｗ【VCR STORY/橘ひなの/ぶいすぽ】",
+            "rank": 18,
+            "videoId": "ChAlCQrjJSQ",
+            "title": "サイネを返品要求するrprに爆笑、ローレンとツルギにチェイスで煽られキレるなずぴに爆笑、たかスペにヘラムーブするも結婚報告されそうになりツッコむひなーのｗｗ【VCR STORY/橘ひなの/ぶいすぽ】",
             "channelId": "UCoM5tr4Uf8qYDe48IOyMLNw",
             "channelName": "ぶいすぽ倉庫",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Hs0GFbvlE5k/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T20:27:38Z",
-            "viewCount": 336856,
-            "viewIncrease": 336856,
-            "likeCount": 2737,
-            "likeIncrease": 2737,
-            "commentCount": 111,
-            "commentIncrease": 111,
+            "thumbnailUrl": "https://i.ytimg.com/vi/ChAlCQrjJSQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T19:57:17Z",
+            "viewCount": 169984,
+            "viewIncrease": 169984,
+            "likeCount": 1062,
+            "likeIncrease": 1062,
+            "commentCount": 10,
+            "commentIncrease": 10,
             "subscriberCount": 116000,
-            "durationSeconds": 2760,
-            "rawScore": 71.5,
-            "normalizedScore": 73.5,
+            "durationSeconds": 2482,
+            "rawScore": 70.7,
+            "normalizedScore": 84.3,
             "genres": [
                 {
                     "slug": "gaming",
@@ -1286,30 +704,30 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 145.2,
-                "engagement": 22.4,
-                "subscriberRatio": 111.6,
-                "freshness": 25.6
+                "velocity": 134.8,
+                "engagement": 16.8,
+                "subscriberRatio": 104.1,
+                "freshness": 27.6
             }
         },
         {
-            "rank": 32,
-            "videoId": "vJwc9YtktyE",
-            "title": "【1日目#4】ポンを連発しまくる天才りりむに振り回されるエビオ達、さっそく抱え込むことになりそうなエビオ【にじさんじ/切り抜き/エクス・アルビオ/ぺいんと/狂蘭メロコ/魔界ノりりむ/VCRGTA4】",
-            "channelId": "UCMZjGiJ8lD94DaRwfVrdWlA",
-            "channelName": "びーの【にじさんじ切り抜き】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vJwc9YtktyE/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T23:36:40Z",
-            "viewCount": 91286,
-            "viewIncrease": 91286,
-            "likeCount": 1085,
-            "likeIncrease": 1085,
-            "commentCount": 42,
-            "commentIncrease": 42,
-            "subscriberCount": 123000,
-            "durationSeconds": 1040,
-            "rawScore": 71.4,
-            "normalizedScore": 72.6,
+            "rank": 19,
+            "videoId": "s7PVYzki-Rs",
+            "title": "【VCR STORY】今日は何をしようｶﾅ❓【ぶいすぽ/一ノ瀬うるは】",
+            "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
+            "channelName": "一ノ瀬うるは",
+            "thumbnailUrl": "https://i.ytimg.com/vi/s7PVYzki-Rs/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T18:00:11Z",
+            "viewCount": 698085,
+            "viewIncrease": 698085,
+            "likeCount": 4268,
+            "likeIncrease": 4268,
+            "commentCount": 37,
+            "commentIncrease": 37,
+            "subscriberCount": 776000,
+            "durationSeconds": 29935,
+            "rawScore": 70.0,
+            "normalizedScore": 83.3,
             "genres": [
                 {
                     "slug": "gaming",
@@ -1320,108 +738,39 @@
                     "slug": "vtuber",
                     "name": "VTuber",
                     "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 125.3,
-                "engagement": 26.2,
-                "subscriberRatio": 96.8,
-                "freshness": 28.8
-            }
-        },
-        {
-            "rank": 33,
-            "videoId": "6phM3KiOOXA",
-            "title": "『フジヤマBOY』予告編 - Netflix",
-            "channelId": "UCv2ejD5B1xOYtGB2cf80B8g",
-            "channelName": "Netflix Japan",
-            "thumbnailUrl": "https://i.ytimg.com/vi/6phM3KiOOXA/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T23:00:00Z",
-            "viewCount": 537324,
-            "viewIncrease": 537324,
-            "likeCount": 2702,
-            "likeIncrease": 2702,
-            "commentCount": 207,
-            "commentIncrease": 207,
-            "subscriberCount": 2880000,
-            "durationSeconds": 139,
-            "rawScore": 71.2,
-            "normalizedScore": 71.7,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.4
                 },
                 {
                     "slug": "entertainment",
                     "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 152.3,
-                "engagement": 19.6,
-                "subscriberRatio": 81.8,
-                "freshness": 28.1
-            }
-        },
-        {
-            "rank": 34,
-            "videoId": "1OoAWDa15IQ",
-            "title": "【VCR STORY】パチスロVCR店長イブラヒム開店前準備/オリジナル台熱血コヴァ校を試打・ガチすぎる従業員面接【にじさんじ切り抜き/イブラヒム/わきを/千燈ゆうひ/歌衣メイカ/GTA】",
-            "channelId": "UC4E6OzPLcKbcCP1qRzGZlNg",
-            "channelName": "VTuver切り抜き隊",
-            "thumbnailUrl": "https://i.ytimg.com/vi/1OoAWDa15IQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T20:09:25Z",
-            "viewCount": 248800,
-            "viewIncrease": 248800,
-            "likeCount": 2063,
-            "likeIncrease": 2063,
-            "commentCount": 110,
-            "commentIncrease": 110,
-            "subscriberCount": 73300,
-            "durationSeconds": 2367,
-            "rawScore": 70.4,
-            "normalizedScore": 70.8,
-            "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
                     "confidence": 0.1
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 140.5,
-                "engagement": 23.5,
-                "subscriberRatio": 113.3,
-                "freshness": 25.4
+                "velocity": 156.2,
+                "engagement": 16.6,
+                "subscriberRatio": 98.9,
+                "freshness": 25.8
             }
         },
         {
-            "rank": 34,
-            "videoId": "18FqmkMHnlU",
-            "title": "第207話 日本一周旅行 60日目【愛媛県 タオル美術館③】#ハムジー #癒やし #ぬいぐるみ #毛糸 #旅行",
-            "channelId": "UCb6FShpobiQyPDSF1x_x4xw",
-            "channelName": "【ぬいぐるみ系YouTuber🐹】ハムジーがいっしょ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/18FqmkMHnlU/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T08:00:05Z",
-            "viewCount": 719,
-            "viewIncrease": 719,
-            "likeCount": 2,
-            "likeIncrease": 2,
+            "rank": 20,
+            "videoId": "ojJxAKiAqo4",
+            "title": "終于有人說出了旅行的意義 每到一個新的地方，就像開一次盲盒，就像重新回到童年，對這個陌生的地方的一切充滿新鮮感#旅行 #娛樂評論大賞 DOU+小助手",
+            "channelId": "UCL01i--0YIc1TvIHMHkfUww",
+            "channelName": "吃瓜少年",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ojJxAKiAqo4/hqdefault.jpg",
+            "publishedAt": "2026-12-15T04:40:44Z",
+            "viewCount": 677,
+            "viewIncrease": 677,
+            "likeCount": 31,
+            "likeIncrease": 31,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 235,
-            "durationSeconds": 39,
+            "subscriberCount": 2720,
+            "durationSeconds": 32,
             "isShort": true,
-            "rawScore": 70.4,
-            "normalizedScore": 70.8,
+            "rawScore": 67.5,
+            "normalizedScore": 82.4,
             "genres": [
                 {
                     "slug": "travel",
@@ -1440,31 +789,65 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 52.2,
-                "engagement": 10.4,
-                "subscriberRatio": 96.4,
-                "freshness": 52.1,
+                "velocity": 51.3,
+                "engagement": 30.1,
+                "subscriberRatio": 84.9,
+                "freshness": 47.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 36,
-            "videoId": "b7bsBqCWZjQ",
-            "title": "【VCR STORY】新しい街きたあああああああああああ【ローレン・イロアス/にじさんじ】",
-            "channelId": "UCgmFrRcyH7d1zR9sIVQhFow",
-            "channelName": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T18:31:00Z",
-            "viewCount": 1326407,
-            "viewIncrease": 1326407,
-            "likeCount": 12252,
-            "likeIncrease": 12252,
-            "commentCount": 94,
-            "commentIncrease": 94,
-            "subscriberCount": 1060000,
-            "durationSeconds": 32265,
-            "rawScore": 69.6,
-            "normalizedScore": 69.0,
+            "rank": 21,
+            "videoId": "jShxnbTaF_4",
+            "title": "mantequilla #vtuber #vtuberclips #vtuberclips #vtuberespañol",
+            "channelId": "UCiq0IfzanCMnznG5nnU1lsg",
+            "channelName": "Kairucku",
+            "thumbnailUrl": "https://i.ytimg.com/vi/jShxnbTaF_4/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T04:50:47Z",
+            "viewCount": 625,
+            "viewIncrease": 625,
+            "likeCount": 110,
+            "likeIncrease": 110,
+            "commentCount": 4,
+            "commentIncrease": 4,
+            "subscriberCount": 43300,
+            "durationSeconds": 15,
+            "isShort": true,
+            "rawScore": 66.2,
+            "normalizedScore": 81.5,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.5
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 50.1,
+                "engagement": 55.7,
+                "subscriberRatio": 54.1,
+                "freshness": 48.7,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 22,
+            "videoId": "O9DG6pRxRhs",
+            "title": "【2日目】仲間(りりむ)を迷いなく警察に売るエビオ、唯一神りりむの爆笑チェイス【にじさんじ/切り抜き/エクス・アルビオ/ぺいんと/狂蘭メロコ/魔界ノりりむ/VCRGTA4】",
+            "channelId": "UCMZjGiJ8lD94DaRwfVrdWlA",
+            "channelName": "びーの【にじさんじ切り抜き】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/O9DG6pRxRhs/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T18:41:45Z",
+            "viewCount": 131523,
+            "viewIncrease": 131523,
+            "likeCount": 983,
+            "likeIncrease": 983,
+            "commentCount": 15,
+            "commentIncrease": 15,
+            "subscriberCount": 123000,
+            "durationSeconds": 1560,
+            "rawScore": 66.1,
+            "normalizedScore": 80.6,
             "genres": [
                 {
                     "slug": "gaming",
@@ -1478,30 +861,192 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 166.0,
-                "engagement": 19.8,
-                "subscriberRatio": 102.4,
+                "velocity": 130.9,
+                "engagement": 19.1,
+                "subscriberRatio": 100.7,
+                "freshness": 26.4
+            }
+        },
+        {
+            "rank": 22,
+            "videoId": "I2buZAUNyzU",
+            "title": "【夫婦】料理の素を使った料理が嫌という夫のためにイチから手作りしてたのに…【朗読版・2ch面白いスレ】",
+            "channelId": "UC4YUezhb2H-pIADxl3E_Jig",
+            "channelName": "人間模様chーあるある本音スレまとめ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/I2buZAUNyzU/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T03:32:58Z",
+            "viewCount": 1206,
+            "viewIncrease": 1206,
+            "likeCount": 30,
+            "likeIncrease": 30,
+            "commentCount": 4,
+            "commentIncrease": 4,
+            "subscriberCount": 6140,
+            "durationSeconds": 44,
+            "isShort": true,
+            "rawScore": 66.1,
+            "normalizedScore": 80.6,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 59.8,
+                "engagement": 40.4,
+                "subscriberRatio": 82.3,
+                "freshness": 42.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 24,
+            "videoId": "eSb7hJsLymg",
+            "title": "【VCR STORY】一年半ぶりGTA",
+            "channelId": "UC_TB84O6gD4uhxPgPG4JqSw",
+            "channelName": "らっだぁの寝床",
+            "thumbnailUrl": "https://i.ytimg.com/vi/eSb7hJsLymg/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T15:48:44Z",
+            "viewCount": 905095,
+            "viewIncrease": 905095,
+            "commentCount": 273,
+            "commentIncrease": 273,
+            "subscriberCount": 535000,
+            "durationSeconds": 18964,
+            "rawScore": 65.2,
+            "normalizedScore": 78.7,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 160.2,
+                "engagement": 4.8,
+                "subscriberRatio": 105.7,
                 "freshness": 24.1
             }
         },
         {
-            "rank": 36,
-            "videoId": "3NdVWBiOwlM",
-            "title": "【VCR STORY】大悪口界隈のローレンにツボって今年一の笑いが出るツルギ【ローレン にじさんじ 切り抜き】",
-            "channelId": "UC-UxhoAxlq57uZ8BA0b1Jyw",
-            "channelName": "FPS切り抜きボット【ローレン・イロアス】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/3NdVWBiOwlM/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T21:10:58Z",
-            "viewCount": 191593,
-            "viewIncrease": 191593,
-            "likeCount": 2154,
-            "likeIncrease": 2154,
-            "commentCount": 78,
-            "commentIncrease": 78,
-            "subscriberCount": 142000,
-            "durationSeconds": 1520,
-            "rawScore": 69.6,
-            "normalizedScore": 69.0,
+            "rank": 24,
+            "videoId": "pK1fOC2Fz5w",
+            "title": "［ゆれなづき］エゴロック × ボカロ曲 マッシュアップ［歌ってみた］ #cover #vtuber #shorts",
+            "channelId": "UCrPNAV-aKFoYclQQ_cPRjPw",
+            "channelName": "𝐘𝐨𝐮𝐚 𝐋𝐚𝐞𝐭𝐢𝐭𝐢𝐚",
+            "thumbnailUrl": "https://i.ytimg.com/vi/pK1fOC2Fz5w/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T04:01:34Z",
+            "viewCount": 950,
+            "viewIncrease": 950,
+            "likeCount": 26,
+            "likeIncrease": 26,
+            "commentCount": 2,
+            "commentIncrease": 2,
+            "subscriberCount": 7950,
+            "durationSeconds": 43,
+            "isShort": true,
+            "rawScore": 65.2,
+            "normalizedScore": 78.7,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.5
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 56.3,
+                "engagement": 38.9,
+                "subscriberRatio": 76.9,
+                "freshness": 44.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 26,
+            "videoId": "9l-RCJ9isRI",
+            "title": "『映画 1リットルの涙』本予告【2027年2月26日公開】",
+            "channelId": "UCZkfXrnutZFtlTMFq4FbNWQ",
+            "channelName": "SDP -STARDUST PICTURES-",
+            "thumbnailUrl": "https://i.ytimg.com/vi/9l-RCJ9isRI/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T21:00:34Z",
+            "viewCount": 91993,
+            "viewIncrease": 91993,
+            "likeCount": 526,
+            "likeIncrease": 526,
+            "commentCount": 34,
+            "commentIncrease": 34,
+            "subscriberCount": 20800,
+            "durationSeconds": 60,
+            "isShort": true,
+            "rawScore": 64.1,
+            "normalizedScore": 76.9,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 125.4,
+                "engagement": 20.3,
+                "subscriberRatio": 116.1,
+                "freshness": 28.8,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 27,
+            "videoId": "RZlBtsPF7gU",
+            "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+            "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
+            "channelName": "Okayu Ch. 猫又おかゆ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/RZlBtsPF7gU/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T15:16:45Z",
+            "viewCount": 663026,
+            "viewIncrease": 663026,
+            "likeCount": 12432,
+            "likeIncrease": 12432,
+            "commentCount": 99,
+            "commentIncrease": 99,
+            "subscriberCount": 2150000,
+            "durationSeconds": 14485,
+            "rawScore": 63.8,
+            "normalizedScore": 75.9,
             "genres": [
                 {
                     "slug": "music",
@@ -1516,35 +1061,265 @@
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 155.4,
+                "engagement": 26.2,
+                "subscriberRatio": 87.2,
+                "freshness": 23.7
+            }
+        },
+        {
+            "rank": 28,
+            "videoId": "43mjjtWy_n0",
+            "title": "＃2 今日には今日の風が吹く | #VCRSTORY【にじさんじ/叶】",
+            "channelId": "UCspv01oxUFf_MTSipURRhkA",
+            "channelName": "Kanae Channel",
+            "thumbnailUrl": "https://i.ytimg.com/vi/43mjjtWy_n0/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T18:21:55Z",
+            "viewCount": 546334,
+            "viewIncrease": 546334,
+            "commentCount": 32,
+            "commentIncrease": 32,
+            "subscriberCount": 1660000,
+            "durationSeconds": 19172,
+            "rawScore": 63.1,
+            "normalizedScore": 75.0,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 152.5,
+                "engagement": 1.3,
+                "subscriberRatio": 87.9,
+                "freshness": 26.1
+            }
+        },
+        {
+            "rank": 29,
+            "videoId": "dvKY9j2g40M",
+            "title": "初心者麻雀会に向けて！兎田流ぺコーチに磨き上げてもらう【ホロライブ/宝鐘マリン】",
+            "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
+            "channelName": "Marine Ch. 宝鐘マリン hololive3期生",
+            "thumbnailUrl": "https://i.ytimg.com/vi/dvKY9j2g40M/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T14:05:33Z",
+            "viewCount": 718873,
+            "viewIncrease": 718873,
+            "likeCount": 15116,
+            "likeIncrease": 15116,
+            "commentCount": 136,
+            "commentIncrease": 136,
+            "subscriberCount": 4460000,
+            "durationSeconds": 7165,
+            "rawScore": 60.7,
+            "normalizedScore": 74.1,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.5
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 156.7,
+                "engagement": 27.6,
+                "subscriberRatio": 80.2,
+                "freshness": 23.0
+            }
+        },
+        {
+            "rank": 30,
+            "videoId": "DDuNMxDZ0l4",
+            "title": "Ryosuke Yamada & JEONGHAN - \"Afterglow\" [Official Music Video]",
+            "channelId": "UCFzXU6-djdXlDvXI3-2Appw",
+            "channelName": "Hey! Say! JUMP",
+            "thumbnailUrl": "https://i.ytimg.com/vi/DDuNMxDZ0l4/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T12:00:08Z",
+            "viewCount": 191647,
+            "viewIncrease": 191647,
+            "likeCount": 17875,
+            "likeIncrease": 17875,
+            "commentCount": 1032,
+            "commentIncrease": 1032,
+            "subscriberCount": 903000,
+            "durationSeconds": 233,
+            "rawScore": 59.4,
+            "normalizedScore": 73.1,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
                     "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
                 "velocity": 136.6,
-                "engagement": 25.4,
-                "subscriberRatio": 103.3,
-                "freshness": 26.3
+                "engagement": 52.9,
+                "subscriberRatio": 83.2,
+                "freshness": 21.8
             }
         },
         {
-            "rank": 38,
-            "videoId": "wrGdAKa2QmM",
-            "title": "ジェットコースター前後どっち？ #vtuber",
-            "channelId": "UC5_F-Q2bCVUG9eopGT_yrXA",
-            "channelName": "ストーリアランド / Suto-riaLand",
-            "thumbnailUrl": "https://i.ytimg.com/vi/wrGdAKa2QmM/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:15:28Z",
-            "viewCount": 151,
-            "viewIncrease": 151,
-            "likeCount": 1,
-            "likeIncrease": 1,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 596,
-            "durationSeconds": 57,
+            "rank": 31,
+            "videoId": "phzcTOLUSCA",
+            "title": "熱々のタオルは危険w　#shorts",
+            "channelId": "UCAZ1LxHttiiaw-e8XGG6nnA",
+            "channelName": "音ハメ軍曹",
+            "thumbnailUrl": "https://i.ytimg.com/vi/phzcTOLUSCA/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T09:32:30Z",
+            "viewCount": 2692957,
+            "viewIncrease": 2692957,
+            "likeCount": 34416,
+            "likeIncrease": 34416,
+            "commentCount": 386,
+            "commentIncrease": 386,
+            "subscriberCount": 88900,
+            "durationSeconds": 15,
             "isShort": true,
-            "rawScore": 68.4,
-            "normalizedScore": 67.3,
+            "rawScore": 59.1,
+            "normalizedScore": 72.2,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 176.8,
+                "engagement": 23.3,
+                "subscriberRatio": 137.0,
+                "freshness": 20.6,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 32,
+            "videoId": "uyHvJnEQI-c",
+            "title": "【台湾有事より深刻】※緊急対談※中国経済の崩壊に加えて政治・社会が限界…習近平体制のリミットは？（須田慎一郎,柯隆,虎ノ門ニュース切り抜き）",
+            "channelId": "UCuSPai4fj2nvwcCeyfq2sIA",
+            "channelName": "真相深入り! 虎ノ門ニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/uyHvJnEQI-c/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T10:58:14Z",
+            "viewCount": 697023,
+            "viewIncrease": 697023,
+            "likeCount": 8506,
+            "likeIncrease": 8506,
+            "commentCount": 529,
+            "commentIncrease": 529,
+            "subscriberCount": 1440000,
+            "durationSeconds": 3362,
+            "rawScore": 58.9,
+            "normalizedScore": 71.3,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.75
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 156.2,
+                "engagement": 28.3,
+                "subscriberRatio": 92.1,
+                "freshness": 21.3
+            }
+        },
+        {
+            "rank": 33,
+            "videoId": "XSPvY7A0ytE",
+            "title": "【タカオカ解説】G20マイアミ開幕　トランプ大統領の“特別扱い”はどの国？プーチン氏オンライン参加の狙いと日本の思惑　高市総理は米中前に日米会談できるか【かんさい情報ネットten.】",
+            "channelId": "UCv7_krlrre3GQi79d4guxHQ",
+            "channelName": "読売テレビニュース",
+            "thumbnailUrl": "https://i.ytimg.com/vi/XSPvY7A0ytE/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T11:30:11Z",
+            "viewCount": 465998,
+            "viewIncrease": 465998,
+            "likeCount": 2349,
+            "likeIncrease": 2349,
+            "commentCount": 185,
+            "commentIncrease": 185,
+            "subscriberCount": 1020000,
+            "durationSeconds": 925,
+            "rawScore": 56.3,
+            "normalizedScore": 70.4,
+            "genres": [
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.95
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 150.1,
+                "engagement": 19.8,
+                "subscriberRatio": 91.5,
+                "freshness": 21.5
+            }
+        },
+        {
+            "rank": 34,
+            "videoId": "k28zZmbU4rg",
+            "title": "*Markiplier meme* #g10 #vtuber #bigwalk",
+            "channelId": "UCt-ykJqBqtBNMjzM51QtmEw",
+            "channelName": "G10 Gaming",
+            "thumbnailUrl": "https://i.ytimg.com/vi/k28zZmbU4rg/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T04:43:10Z",
+            "viewCount": 582,
+            "viewIncrease": 582,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 9130,
+            "durationSeconds": 14,
+            "isShort": true,
+            "rawScore": 53.4,
+            "normalizedScore": 69.4,
             "genres": [
                 {
                     "slug": "vtuber",
@@ -1558,70 +1333,101 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 30.2,
-                "engagement": 15.9,
-                "subscriberRatio": 79.5,
-                "freshness": 64.1,
+                "velocity": 49.1,
+                "engagement": 11.8,
+                "subscriberRatio": 70.1,
+                "freshness": 47.9,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 39,
-            "videoId": "1Gl-VaGlcqc",
-            "title": "【ポケモンチャンピオンズ】ペラペラやん #ポケモンチャンピオンズ #ポケチャン #ポケモン対戦 #shorts  #vtuber",
-            "channelId": "UCyaAHgOIXiSUZA6nL4Jbr_A",
-            "channelName": "九尾乃むらくも / Kuono Murakumo",
-            "thumbnailUrl": "https://i.ytimg.com/vi/1Gl-VaGlcqc/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:00:00Z",
-            "viewCount": 303,
-            "viewIncrease": 303,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 2560,
-            "durationSeconds": 21,
-            "isShort": true,
-            "rawScore": 68.2,
-            "normalizedScore": 66.4,
+            "rank": 35,
+            "videoId": "OySD2q87kLc",
+            "title": "美容師の収入状況について、老舗サロンケンジの田坂社長にインタビュー！　【美容サロン経営は#サロプロ】",
+            "channelId": "UCZDpWi6aFcMkbxNdjc0YNdA",
+            "channelName": "#サロプロ 美容サロン経営者の裏側",
+            "thumbnailUrl": "https://i.ytimg.com/vi/OySD2q87kLc/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T22:00:07Z",
+            "viewCount": 1222,
+            "viewIncrease": 1222,
+            "likeCount": 2,
+            "likeIncrease": 2,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 322,
+            "durationSeconds": 67,
+            "rawScore": 51.0,
+            "normalizedScore": 68.5,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 60.0,
+                "engagement": 7.6,
+                "subscriberRatio": 102.2,
+                "freshness": 30.1
+            }
+        },
+        {
+            "rank": 36,
+            "videoId": "v2Vq7MiK-nc",
+            "title": "小学生になる前に、おうちで「聞く・マネする・使う」勉強法📖",
+            "channelId": "UC1qBxVWGn8k-B0_24UBXHpg",
+            "channelName": "Wings",
+            "thumbnailUrl": "https://i.ytimg.com/vi/v2Vq7MiK-nc/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T00:00:06Z",
+            "viewCount": 450,
+            "viewIncrease": 450,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 39,
+            "durationSeconds": 104,
+            "rawScore": 50.7,
+            "normalizedScore": 67.6,
             "genres": [
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.9
+                    "confidence": 0.3
                 },
                 {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.5
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 39.7,
-                "engagement": 14.9,
-                "subscriberRatio": 76.8,
-                "freshness": 61.0,
-                "formatAdjustment": 85.0
+                "velocity": 45.3,
+                "engagement": 15.9,
+                "subscriberRatio": 91.3,
+                "freshness": 33.2
             }
         },
         {
-            "rank": 40,
-            "videoId": "5neMnsU_4A4",
-            "title": "【VCR STORY】DAY.1 上陸",
-            "channelId": "UC3eYAvjCVwNHgkaGbXX3sig",
-            "channelName": "中村悠一",
-            "thumbnailUrl": "https://i.ytimg.com/vi/5neMnsU_4A4/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T18:20:44Z",
-            "viewCount": 868615,
-            "viewIncrease": 868615,
-            "likeCount": 9648,
-            "likeIncrease": 9648,
-            "commentCount": 59,
-            "commentIncrease": 59,
-            "subscriberCount": 642000,
-            "durationSeconds": 23421,
-            "rawScore": 68.1,
-            "normalizedScore": 65.5,
+            "rank": 37,
+            "videoId": "BYLdfchioQs",
+            "title": "『ONE PIECE バウンティラッシュ』8thアニバーサリー生放送",
+            "channelId": "UCqly9F4Fr_jf2Y1Cy5hacRg",
+            "channelName": "Bandai Namco Entertainment",
+            "thumbnailUrl": "https://i.ytimg.com/vi/BYLdfchioQs/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T12:04:20Z",
+            "viewCount": 366638,
+            "viewIncrease": 366638,
+            "subscriberCount": 2020000,
+            "durationSeconds": 3900,
+            "rawScore": 49.8,
+            "normalizedScore": 66.7,
             "genres": [
                 {
                     "slug": "gaming",
@@ -1635,36 +1441,79 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 159.6,
-                "engagement": 21.0,
-                "subscriberRatio": 103.3,
-                "freshness": 24.0
+                "velocity": 146.4,
+                "engagement": 0.0,
+                "subscriberRatio": 81.5,
+                "freshness": 21.8
             }
         },
         {
-            "rank": 41,
-            "videoId": "eM-b3PVhTJo",
-            "title": "お洋服お披露目集 #夜乃くろむ さん #ストリヌ #shorts #vtuber",
-            "channelId": "UC16P6nSFhimmcjQKrdOx2IQ",
-            "channelName": "瀬兎一也/SetoKazuya",
-            "thumbnailUrl": "https://i.ytimg.com/vi/eM-b3PVhTJo/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T09:04:55Z",
-            "viewCount": 591,
-            "viewIncrease": 591,
-            "likeCount": 28,
-            "likeIncrease": 28,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 286000,
-            "durationSeconds": 39,
-            "isShort": true,
-            "rawScore": 65.8,
-            "normalizedScore": 64.6,
+            "rank": 38,
+            "previousRank": 13,
+            "rankChange": -25,
+            "videoId": "oUv2LnbWpI0",
+            "title": "初日からVCRの街で神楽めあと出会うSHAKA【VCR STORY】",
+            "channelId": "UCjg5-lUiUzdmzzBRY9Xqrhw",
+            "channelName": "SHAKAch",
+            "thumbnailUrl": "https://i.ytimg.com/vi/oUv2LnbWpI0/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T05:30:31Z",
+            "viewCount": 680125,
+            "viewIncrease": 517154,
+            "likeCount": 5077,
+            "likeIncrease": 2620,
+            "commentCount": 204,
+            "commentIncrease": 68,
+            "subscriberCount": 1240000,
+            "durationSeconds": 2861,
+            "rawScore": 49.7,
+            "normalizedScore": 65.7,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 153.4,
+                "engagement": 16.7,
+                "subscriberRatio": 90.5,
+                "freshness": 19.1
+            }
+        },
+        {
+            "rank": 39,
+            "videoId": "TasA-8UP0OM",
+            "title": "【期間限定公開】『THE RAMPAGE LIMITED LIVE 2024 *p(R)ojectR® at TOKYO DOME』",
+            "channelId": "UCgb4EcM040YuvHGX0E882-g",
+            "channelName": "LDH JAPAN",
+            "thumbnailUrl": "https://i.ytimg.com/vi/TasA-8UP0OM/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T10:00:19Z",
+            "viewCount": 67138,
+            "viewIncrease": 67138,
+            "likeCount": 2238,
+            "likeIncrease": 2238,
+            "commentCount": 130,
+            "commentIncrease": 130,
+            "subscriberCount": 544000,
+            "durationSeconds": 10018,
+            "rawScore": 49.6,
+            "normalizedScore": 64.8,
             "genres": [
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.8
+                    "confidence": 0.4
                 },
                 {
                     "slug": "entertainment",
@@ -1673,318 +1522,224 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 49.3,
-                "engagement": 42.0,
-                "subscriberRatio": 33.4,
-                "freshness": 62.0,
+                "velocity": 120.6,
+                "engagement": 40.0,
+                "subscriberRatio": 77.3,
+                "freshness": 20.8
+            }
+        },
+        {
+            "rank": 40,
+            "videoId": "sIwByxXDDJQ",
+            "title": "このシャンプー買った方がいい？ #無印良品 #スカルプシャンプー #美容師",
+            "channelId": "UCNg9r1XCx6WXxwlRPsazA9w",
+            "channelName": "【Five by ikki】竹内一輝",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sIwByxXDDJQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T22:00:29Z",
+            "viewCount": 1774,
+            "viewIncrease": 1774,
+            "likeCount": 26,
+            "likeIncrease": 26,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 15100,
+            "durationSeconds": 64,
+            "rawScore": 49.3,
+            "normalizedScore": 63.9,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 65.6,
+                "engagement": 21.5,
+                "subscriberRatio": 76.8,
+                "freshness": 30.1
+            }
+        },
+        {
+            "rank": 41,
+            "videoId": "TZzWeiAWFVs",
+            "title": "A gadget for removing pits from fruit 🥑😱#RM 💙 #Jin 💗 #Suga 🖤 #JHope ❤️ #Jimin 💛 #V 💚 #Jungkook 💜",
+            "channelId": "UCFsnb2l83-yIFiR_cfQLW1g",
+            "channelName": "Facto Radha",
+            "thumbnailUrl": "https://i.ytimg.com/vi/TZzWeiAWFVs/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T15:30:50Z",
+            "viewCount": 6705303,
+            "viewIncrease": 6705303,
+            "commentCount": 7,
+            "commentIncrease": 7,
+            "subscriberCount": 87100,
+            "durationSeconds": 16,
+            "isShort": true,
+            "rawScore": 44.5,
+            "normalizedScore": 63.0,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 190.6,
+                "engagement": 0.0,
+                "subscriberRatio": 147.2,
+                "freshness": 15.5,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 42,
+            "previousRank": 72,
+            "rankChange": 30,
+            "videoId": "6phM3KiOOXA",
+            "title": "『フジヤマBOY』予告編 - Netflix",
+            "channelId": "UCv2ejD5B1xOYtGB2cf80B8g",
+            "channelName": "Netflix Japan",
+            "thumbnailUrl": "https://i.ytimg.com/vi/6phM3KiOOXA/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T23:00:00Z",
+            "viewCount": 1216098,
+            "viewIncrease": 678774,
+            "likeCount": 4535,
+            "likeIncrease": 1833,
+            "commentCount": 295,
+            "commentIncrease": 88,
+            "subscriberCount": 2880000,
+            "durationSeconds": 139,
+            "rawScore": 43.6,
+            "normalizedScore": 62.0,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 157.6,
+                "engagement": 12.8,
+                "subscriberRatio": 84.3,
+                "freshness": 17.1
+            }
+        },
+        {
+            "rank": 43,
+            "videoId": "VwbVdQsflnE",
+            "title": "【作業用BGM LIVE】映像と音楽を流しっぱなし｜Cinematic Music / Y-ARC",
+            "channelId": "UCipzeIjT_hKZaCwVbl4ES0g",
+            "channelName": "Kカオル",
+            "thumbnailUrl": "https://i.ytimg.com/vi/VwbVdQsflnE/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T05:35:09Z",
+            "viewCount": 73,
+            "viewIncrease": 73,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 46500,
+            "durationSeconds": 39599,
+            "rawScore": 43.4,
+            "normalizedScore": 61.1,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 21.2,
+                "engagement": 29.2,
+                "subscriberRatio": 30.6,
+                "freshness": 53.6
+            }
+        },
+        {
+            "rank": 44,
             "videoId": "AsLDqQVljbs",
             "title": "Smartest Sink🚰 Drain Gadget Ever! 🤯😱 #RM 💙 #Jin 💗 #Suga 🖤 #JHope ❤️ #Jimin 💛 #V 💚 #Jungkook 💜",
             "channelId": "UCwiqCxrjXNPYByRl4EJ7nGw",
             "channelName": "Crazy Toons",
             "thumbnailUrl": "https://i.ytimg.com/vi/AsLDqQVljbs/maxresdefault.jpg",
             "publishedAt": "2026-12-13T13:30:22Z",
-            "viewCount": 11805038,
-            "viewIncrease": 11805038,
-            "commentCount": 7,
-            "commentIncrease": 7,
-            "subscriberCount": 80800,
+            "viewCount": 17162311,
+            "viewIncrease": 5357273,
+            "commentCount": 12,
+            "commentIncrease": 5,
+            "subscriberCount": 83600,
             "durationSeconds": 23,
             "isShort": true,
-            "rawScore": 63.8,
-            "normalizedScore": 63.7,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 199.2,
-                "engagement": 0.0,
-                "subscriberRatio": 154.1,
-                "freshness": 21.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 43,
-            "videoId": "Ge5b_ocWKsk",
-            "title": "【VCR STORY/GTA5】さぁ、なにしようね? DAY.1【ぺいんと】",
-            "channelId": "UC_qzqv92T-tY9wMnLndGYSQ",
-            "channelName": "ぺいんと",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Ge5b_ocWKsk/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T17:23:05Z",
-            "viewCount": 493337,
-            "viewIncrease": 493337,
-            "likeCount": 6151,
-            "likeIncrease": 6151,
-            "commentCount": 35,
-            "commentIncrease": 35,
-            "subscriberCount": 579000,
-            "durationSeconds": 28932,
-            "rawScore": 63.4,
-            "normalizedScore": 62.8,
-            "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 151.0,
-                "engagement": 21.9,
-                "subscriberRatio": 98.3,
-                "freshness": 23.4
-            }
-        },
-        {
-            "rank": 44,
-            "videoId": "o3HN5N8Td8I",
-            "title": "＃1 さてさて、今回の街では一体何を・・・？ | #VCRSTORY【にじさんじ/叶】",
-            "channelId": "UCspv01oxUFf_MTSipURRhkA",
-            "channelName": "Kanae Channel",
-            "thumbnailUrl": "https://i.ytimg.com/vi/o3HN5N8Td8I/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T18:29:39Z",
-            "viewCount": 1204231,
-            "viewIncrease": 1204231,
-            "commentCount": 44,
-            "commentIncrease": 44,
-            "subscriberCount": 1660000,
-            "durationSeconds": 31700,
-            "rawScore": 63.2,
-            "normalizedScore": 61.9,
-            "genres": [
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 164.5,
-                "engagement": 0.9,
-                "subscriberRatio": 96.5,
-                "freshness": 24.1
-            }
-        },
-        {
-            "rank": 45,
-            "videoId": "Dd3EeRkRd6o",
-            "title": "インポスター純一、低IQ達を騙して支配する【2026/12/13】",
-            "channelId": "UCH-lygWpHodDff3iQurnWnQ",
-            "channelName": "加藤純一切り抜き集",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Dd3EeRkRd6o/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T22:00:34Z",
-            "viewCount": 98309,
-            "viewIncrease": 98309,
-            "likeCount": 576,
-            "likeIncrease": 576,
-            "commentCount": 177,
-            "commentIncrease": 177,
-            "subscriberCount": 625000,
-            "durationSeconds": 2347,
-            "rawScore": 63.1,
-            "normalizedScore": 61.1,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 126.4,
-                "engagement": 27.1,
-                "subscriberRatio": 79.9,
-                "freshness": 27.0
-            }
-        },
-        {
-            "rank": 46,
-            "previousRank": 3,
-            "rankChange": -43,
-            "videoId": "nqu_-c9WubI",
-            "title": "【定点観測】ラブリーズン / #原因は自分にある 。",
-            "channelId": "UCz3x9qQNFcbc37R3ND0B8kw",
-            "channelName": "原因は自分にある。Official",
-            "thumbnailUrl": "https://i.ytimg.com/vi/nqu_-c9WubI/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T12:00:30Z",
-            "viewCount": 329240,
-            "viewIncrease": 127347,
-            "likeCount": 24223,
-            "likeIncrease": 5577,
-            "commentCount": 1932,
-            "commentIncrease": 176,
-            "subscriberCount": 343000,
-            "durationSeconds": 218,
-            "rawScore": 54.9,
+            "rawScore": 43.0,
             "normalizedScore": 60.2,
             "genres": [
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
-                    "confidence": 0.4
+                    "confidence": 0.3
                 },
                 {
                     "slug": "entertainment",
                     "name": "エンタメ",
                     "confidence": 0.3
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 137.3,
-                "engagement": 40.5,
-                "subscriberRatio": 89.2,
-                "freshness": 20.5
+                "velocity": 189.0,
+                "engagement": 0.0,
+                "subscriberRatio": 145.2,
+                "freshness": 15.2,
+                "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 47,
-            "videoId": "oDOHXj5UA14",
-            "title": "中国製EV車のサス性能ステマ自滅",
-            "channelId": "UCJT_RUL9gKTg2kmCt9LgRXg",
-            "channelName": "世界ビックリ発見",
-            "thumbnailUrl": "https://i.ytimg.com/vi/oDOHXj5UA14/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T08:19:26Z",
-            "viewCount": 2745772,
-            "viewIncrease": 2745772,
-            "likeCount": 20472,
-            "likeIncrease": 20472,
-            "commentCount": 746,
-            "commentIncrease": 746,
-            "subscriberCount": 109000,
-            "durationSeconds": 26,
-            "isShort": true,
-            "rawScore": 54.1,
+            "rank": 45,
+            "previousRank": 74,
+            "rankChange": 29,
+            "videoId": "1OoAWDa15IQ",
+            "title": "【VCR STORY】パチスロVCR店長イブラヒム開店前準備/オリジナル台熱血コヴァ校を試打・ガチすぎる従業員面接【にじさんじ切り抜き/イブラヒム/わきを/千燈ゆうひ/歌衣メイカ/GTA】",
+            "channelId": "UC4E6OzPLcKbcCP1qRzGZlNg",
+            "channelName": "VTuver切り抜き隊",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1OoAWDa15IQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T20:09:25Z",
+            "viewCount": 368980,
+            "viewIncrease": 120180,
+            "likeCount": 2801,
+            "likeIncrease": 738,
+            "commentCount": 131,
+            "commentIncrease": 21,
+            "subscriberCount": 73500,
+            "durationSeconds": 2367,
+            "rawScore": 42.0,
             "normalizedScore": 59.3,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 177.0,
-                "engagement": 21.2,
-                "subscriberRatio": 135.0,
-                "freshness": 19.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 48,
-            "previousRank": 36,
-            "rankChange": -12,
-            "videoId": "oWWyCIcltoQ",
-            "title": "脱毛に悩む女性の克服方法",
-            "channelId": "UC4QlWrJQcpLe5QQZw4p7jPw",
-            "channelName": "思わず見ちゃう",
-            "thumbnailUrl": "https://i.ytimg.com/vi/oWWyCIcltoQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T04:30:34Z",
-            "viewCount": 2475448,
-            "viewIncrease": 534446,
-            "likeCount": 46757,
-            "likeIncrease": 12609,
-            "commentCount": 217,
-            "commentIncrease": 57,
-            "subscriberCount": 20900,
-            "durationSeconds": 25,
-            "isShort": true,
-            "rawScore": 48.9,
-            "normalizedScore": 58.4,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 159.1,
-                "engagement": 27.3,
-                "subscriberRatio": 135.2,
-                "freshness": 17.9,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 49,
-            "previousRank": 18,
-            "rankChange": -31,
-            "videoId": "OQ_Wz9gvZs8",
-            "title": "【スト6】PVのティファがやっぱり強そうに見えるのでヤスミンのPVとリアルの答え合わせしてみた【なるお・ストリートファイター6】",
-            "channelId": "UC6dI7knIUj6Qx_S58MOe7sA",
-            "channelName": "なるおのひとりでできるもん",
-            "thumbnailUrl": "https://i.ytimg.com/vi/OQ_Wz9gvZs8/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T09:45:00Z",
-            "viewCount": 211120,
-            "viewIncrease": 82360,
-            "likeCount": 1544,
-            "likeIncrease": 461,
-            "commentCount": 150,
-            "commentIncrease": 33,
-            "subscriberCount": 116000,
-            "durationSeconds": 929,
-            "rawScore": 48.6,
-            "normalizedScore": 57.5,
             "genres": [
                 {
                     "slug": "gaming",
@@ -1998,30 +1753,192 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 130.7,
-                "engagement": 20.5,
-                "subscriberRatio": 96.3,
-                "freshness": 19.6
+                "velocity": 131.3,
+                "engagement": 18.6,
+                "subscriberRatio": 105.3,
+                "freshness": 16.5
             }
         },
         {
-            "rank": 50,
-            "videoId": "pMUmdJYP3CU",
-            "title": "【カバーLIVE映像】FRUITS ZIPPER「ぴたぴたきゅん(MORE STAR)」📍有明アリーナ(2026/12/13)",
-            "channelId": "UCQG8tNnV4hKetLhMb4MopHQ",
-            "channelName": "FRUITS ZIPPER",
-            "thumbnailUrl": "https://i.ytimg.com/vi/pMUmdJYP3CU/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T12:30:26Z",
-            "viewCount": 62597,
-            "viewIncrease": 62597,
-            "likeCount": 2785,
-            "likeIncrease": 2785,
-            "commentCount": 222,
-            "commentIncrease": 222,
-            "subscriberCount": 1210000,
-            "durationSeconds": 130,
-            "rawScore": 48.3,
-            "normalizedScore": 56.6,
+            "rank": 46,
+            "previousRank": 71,
+            "rankChange": 25,
+            "videoId": "vJwc9YtktyE",
+            "title": "【1日目#4】ポンを連発しまくる天才りりむに振り回されるエビオ達、さっそく抱え込むことになりそうなエビオ【にじさんじ/切り抜き/エクス・アルビオ/ぺいんと/狂蘭メロコ/魔界ノりりむ/VCRGTA4】",
+            "channelId": "UCMZjGiJ8lD94DaRwfVrdWlA",
+            "channelName": "びーの【にじさんじ切り抜き】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vJwc9YtktyE/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T23:36:40Z",
+            "viewCount": 163310,
+            "viewIncrease": 72024,
+            "likeCount": 1734,
+            "likeIncrease": 649,
+            "commentCount": 55,
+            "commentIncrease": 13,
+            "subscriberCount": 123000,
+            "durationSeconds": 1040,
+            "rawScore": 41.3,
+            "normalizedScore": 58.3,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 123.5,
+                "engagement": 21.4,
+                "subscriberRatio": 94.2,
+                "freshness": 17.3
+            }
+        },
+        {
+            "rank": 47,
+            "previousRank": 70,
+            "rankChange": 23,
+            "videoId": "Hs0GFbvlE5k",
+            "title": "英語でレスバするサイネとrprに爆笑、牢屋内で言い合うめあとあかりんに動揺する関優太や爆笑するひなーの、のせさんのキャラクリをいじる釈迦にツッコむひなーのｗｗ【VCR STORY/橘ひなの/ぶいすぽ】",
+            "channelId": "UCoM5tr4Uf8qYDe48IOyMLNw",
+            "channelName": "ぶいすぽ倉庫",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Hs0GFbvlE5k/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T20:27:38Z",
+            "viewCount": 449008,
+            "viewIncrease": 112152,
+            "likeCount": 3363,
+            "likeIncrease": 626,
+            "commentCount": 133,
+            "commentIncrease": 22,
+            "subscriberCount": 116000,
+            "durationSeconds": 2760,
+            "rawScore": 41.0,
+            "normalizedScore": 57.4,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 130.2,
+                "engagement": 18.3,
+                "subscriberRatio": 99.6,
+                "freshness": 16.5
+            }
+        },
+        {
+            "rank": 48,
+            "previousRank": 47,
+            "rankChange": -1,
+            "videoId": "QVoaooVndp0",
+            "title": "【2年ぶり参戦】VCRGTA初日に赤髪Vtuberにいじられ大暴れするボドカ【VCR GTA】",
+            "channelId": "UCIYaPLvP0y2LbSYk7QbRSmQ",
+            "channelName": "ボドカ / Riddle - ゲーム実況",
+            "thumbnailUrl": "https://i.ytimg.com/vi/QVoaooVndp0/maxresdefault.jpg",
+            "publishedAt": "2026-12-14T03:00:07Z",
+            "viewCount": 194336,
+            "viewIncrease": 98703,
+            "likeCount": 2057,
+            "likeIncrease": 796,
+            "commentCount": 104,
+            "commentIncrease": 22,
+            "subscriberCount": 985000,
+            "durationSeconds": 4923,
+            "rawScore": 40.9,
+            "normalizedScore": 56.5,
+            "genres": [
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.55
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 128.3,
+                "engagement": 21.1,
+                "subscriberRatio": 75.0,
+                "freshness": 18.2
+            }
+        },
+        {
+            "rank": 49,
+            "previousRank": 80,
+            "rankChange": 31,
+            "videoId": "3NdVWBiOwlM",
+            "title": "【VCR STORY】大悪口界隈のローレンにツボって今年一の笑いが出るツルギ【ローレン にじさんじ 切り抜き】",
+            "channelId": "UC-UxhoAxlq57uZ8BA0b1Jyw",
+            "channelName": "FPS切り抜きボット【ローレン・イロアス】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/3NdVWBiOwlM/maxresdefault.jpg",
+            "publishedAt": "2026-12-13T21:10:58Z",
+            "viewCount": 285621,
+            "viewIncrease": 94028,
+            "likeCount": 2935,
+            "likeIncrease": 781,
+            "commentCount": 94,
+            "commentIncrease": 16,
+            "subscriberCount": 142000,
+            "durationSeconds": 1520,
+            "rawScore": 40.7,
+            "normalizedScore": 55.6,
+            "genres": [
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 127.5,
+                "engagement": 20.6,
+                "subscriberRatio": 95.5,
+                "freshness": 16.7
+            }
+        },
+        {
+            "rank": 49,
+            "videoId": "BeWG7WkFY7Y",
+            "title": "このドローン、頭で向きを変えられます。試してみない？🚁｜DJI Avata 2・Avata 360・Neo 2",
+            "channelId": "UCdhK95UIacBxxtIPdkxGL0w",
+            "channelName": "DJI JAPAN",
+            "thumbnailUrl": "https://i.ytimg.com/vi/BeWG7WkFY7Y/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T03:30:34Z",
+            "viewCount": 881,
+            "viewIncrease": 881,
+            "likeCount": 14,
+            "likeIncrease": 14,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 346000,
+            "durationSeconds": 14,
+            "isShort": true,
+            "rawScore": 40.7,
+            "normalizedScore": 55.6,
             "genres": [
                 {
                     "slug": "vtuber",
@@ -2032,13 +1949,19 @@
                     "slug": "entertainment",
                     "name": "エンタメ",
                     "confidence": 0.3
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 119.6,
-                "engagement": 45.1,
-                "subscriberRatio": 67.9,
-                "freshness": 20.8
+                "velocity": 55.2,
+                "engagement": 22.1,
+                "subscriberRatio": 35.6,
+                "freshness": 42.4,
+                "formatAdjustment": 85.0
             }
         }
     ]
