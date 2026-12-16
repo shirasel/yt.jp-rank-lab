@@ -1,72 +1,513 @@
 {
-    "generatedAt": "2026-12-15T07:04:11.131151028Z",
+    "generatedAt": "2026-12-16T04:32:49.602348151Z",
     "period": "24h",
     "genre": {
         "slug": "anime",
         "name": "アニメ",
-        "confidence": 0.3
+        "confidence": 0.2
     },
     "status": "official",
-    "totalVideos": 23,
-    "totalChannels": 22,
+    "totalVideos": 22,
+    "totalChannels": 20,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "ipGN4uUr9fg",
-            "title": "会長が昼食を奢ってくれた #アニメ #生徒会にも穴はある",
-            "channelId": "UCtnYtrYNfkCwt27PsFDVm0Q",
-            "channelName": "エルナのアニメ解説",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ipGN4uUr9fg/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T06:00:22Z",
-            "viewCount": 7518,
-            "viewIncrease": 7518,
-            "likeCount": 329,
-            "likeIncrease": 329,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 11700,
-            "durationSeconds": 37,
+            "videoId": "-I93EH-HPCA",
+            "title": "オフの日の怠惰すぎるメイドVTuberの1日",
+            "channelId": "UCwvrdMtJVWPgmjp3n3Ybu6Q",
+            "channelName": "ねしちゃんねる",
+            "thumbnailUrl": "https://i.ytimg.com/vi/-I93EH-HPCA/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:21Z",
+            "viewCount": 633,
+            "viewIncrease": 633,
+            "likeCount": 9,
+            "likeIncrease": 9,
+            "commentCount": 6,
+            "commentIncrease": 6,
+            "subscriberCount": 133,
+            "durationSeconds": 32,
             "isShort": true,
-            "rawScore": 106.1,
+            "rawScore": 84.5,
             "normalizedScore": 100.0,
             "genres": [
                 {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.9
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.8
                 },
                 {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.15
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 87.4,
-                "engagement": 35.4,
-                "subscriberRatio": 95.2,
-                "freshness": 57.3,
+                "velocity": 50.3,
+                "engagement": 41.5,
+                "subscriberRatio": 95.0,
+                "freshness": 53.2,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 2,
+            "videoId": "ZLH2E8WDQJU",
+            "title": "アニメ漫画の実はヤバいハッピーエンド #shorts #アニメ #漫画",
+            "channelId": "UCDYpvcW61LdJqcg0GstJrNg",
+            "channelName": "バズりオタクの反応集",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ZLH2E8WDQJU/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:37Z",
+            "viewCount": 819,
+            "viewIncrease": 819,
+            "likeCount": 10,
+            "likeIncrease": 10,
+            "commentCount": 2,
+            "commentIncrease": 2,
+            "subscriberCount": 220,
+            "durationSeconds": 54,
+            "isShort": true,
+            "rawScore": 83.9,
+            "normalizedScore": 95.2,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 54.1,
+                "engagement": 33.6,
+                "subscriberRatio": 97.8,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "1BBoNnznQyQ",
+            "title": "ワンピースの麦わらの一味にランダムで入れるけど… #2ch #アニメ",
+            "channelId": "UC_BIQJA6vYg_C6MyzQ812Sg",
+            "channelName": "ラクニキのアニメ漫談",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1BBoNnznQyQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:33Z",
+            "viewCount": 758,
+            "viewIncrease": 758,
+            "likeCount": 12,
+            "likeIncrease": 12,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 199,
+            "durationSeconds": 55,
+            "isShort": true,
+            "rawScore": 77.8,
+            "normalizedScore": 90.5,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 53.0,
+                "engagement": 22.1,
+                "subscriberRatio": 97.0,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "rZX3sSWBL5w",
+            "title": "冬休み、ゲームを禁止したら勉強する？ ひろゆきが挙げた「二択」の落とし穴 #Shorts",
+            "channelId": "UCteRR4TPERh-QE2u8CDcXHg",
+            "channelName": "ひろゆきの秘密の部屋【切り抜き】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/rZX3sSWBL5w/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:15:09Z",
+            "viewCount": 751,
+            "viewIncrease": 751,
+            "likeCount": 5,
+            "likeIncrease": 5,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 605,
+            "durationSeconds": 24,
+            "isShort": true,
+            "rawScore": 77.7,
+            "normalizedScore": 85.7,
+            "genres": [
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.5
+                },
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.1
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 52.8,
+                "engagement": 15.9,
+                "subscriberRatio": 96.9,
+                "freshness": 55.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 5,
+            "videoId": "X5lzmWUASoo",
+            "title": "伏線だったのか⋯  #shorts #漫画 #アニメ #アンパンマン",
+            "channelId": "UC8_miyB5bm-SowKdt9L3dPA",
+            "channelName": "夜のひと漫画",
+            "thumbnailUrl": "https://i.ytimg.com/vi/X5lzmWUASoo/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:00Z",
+            "viewCount": 2102,
+            "viewIncrease": 2102,
+            "likeCount": 41,
+            "likeIncrease": 41,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 17200,
+            "durationSeconds": 6,
+            "isShort": true,
+            "rawScore": 76.4,
+            "normalizedScore": 81.0,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 68.2,
+                "engagement": 23.6,
+                "subscriberRatio": 77.2,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "HqlAGOKi6oM",
+            "title": "主人公には勝てナイ感じです #ポケモン #アニメ #おすすめ #shorts",
+            "channelId": "UCYj9RZoEKwmVzI23BxjhhKg",
+            "channelName": "ムサシの反応集",
+            "thumbnailUrl": "https://i.ytimg.com/vi/HqlAGOKi6oM/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:06:45Z",
+            "viewCount": 1167,
+            "viewIncrease": 1167,
+            "likeCount": 24,
+            "likeIncrease": 24,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 17600,
+            "durationSeconds": 18,
+            "isShort": true,
+            "rawScore": 74.6,
+            "normalizedScore": 76.2,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 59.3,
+                "engagement": 32.7,
+                "subscriberRatio": 70.6,
+                "freshness": 54.0,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 7,
+            "videoId": "q7DH-cWYOBI",
+            "title": "【速報】デジモン新作アニメ、まさかの学園モノでコメ欄がざわついてしまう #デジモン #shorts",
+            "channelId": "UCvL2ByVkr-PgVslEp49bplg",
+            "channelName": "コメ欄がやばい",
+            "thumbnailUrl": "https://i.ytimg.com/vi/q7DH-cWYOBI/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:18Z",
+            "viewCount": 715,
+            "viewIncrease": 715,
+            "likeCount": 5,
+            "likeIncrease": 5,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 116,
+            "durationSeconds": 36,
+            "isShort": true,
+            "rawScore": 74.5,
+            "normalizedScore": 71.4,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 52.1,
+                "engagement": 16.2,
+                "subscriberRatio": 96.4,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 8,
+            "videoId": "XaBgAO0sFqo",
+            "title": "赤ちゃんがミルクを飲まなくなるのはなぜ？【アニメ】",
+            "channelId": "UCC7Do6I_ivOMJhqD7PbmUlg",
+            "channelName": "からだの中のはなし",
+            "thumbnailUrl": "https://i.ytimg.com/vi/XaBgAO0sFqo/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:12Z",
+            "viewCount": 610,
+            "viewIncrease": 610,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 21,
+            "durationSeconds": 25,
+            "isShort": true,
+            "rawScore": 71.6,
+            "normalizedScore": 66.7,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 49.8,
+                "engagement": 13.9,
+                "subscriberRatio": 94.6,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 9,
+            "videoId": "31QZMC-jaN0",
+            "title": "たんと買い出しに行った結果【生穴る】 #漫画 #アニメ",
+            "channelId": "UCTzEWUD-rR-UzgU0pbYo1_Q",
+            "channelName": "本日の反応集",
+            "thumbnailUrl": "https://i.ytimg.com/vi/31QZMC-jaN0/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:04Z",
+            "viewCount": 404,
+            "viewIncrease": 404,
+            "likeCount": 4,
+            "likeIncrease": 4,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 9,
+            "durationSeconds": 46,
+            "isShort": true,
+            "rawScore": 69.0,
+            "normalizedScore": 61.9,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.7
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 43.8,
+                "engagement": 18.7,
+                "subscriberRatio": 90.2,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 10,
+            "videoId": "bOFQYbqWleI",
+            "title": "天使の宿題が難しすぎる…⁉︎ #ショートアニメ #天使",
+            "channelId": "UCWLw4RxfY6DQPh-CggVHW1w",
+            "channelName": "【アニメ】ほぼ天国",
+            "thumbnailUrl": "https://i.ytimg.com/vi/bOFQYbqWleI/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:00:36Z",
+            "viewCount": 763,
+            "viewIncrease": 763,
+            "likeCount": 7,
+            "likeIncrease": 7,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 23300,
+            "durationSeconds": 46,
+            "isShort": true,
+            "rawScore": 65.4,
+            "normalizedScore": 57.1,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 53.1,
+                "engagement": 28.7,
+                "subscriberRatio": 62.9,
+                "freshness": 53.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 11,
+            "videoId": "gu8kQy6hKeE",
+            "title": "既存IPのAIアニメ、大量発生中",
+            "channelId": "UCQnX4H-heFbBJY5GdR6pgFw",
+            "channelName": "クリエイターch",
+            "thumbnailUrl": "https://i.ytimg.com/vi/gu8kQy6hKeE/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:23:23Z",
+            "viewCount": 167,
+            "viewIncrease": 167,
+            "likeCount": 1,
+            "likeIncrease": 1,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 0,
+            "durationSeconds": 59,
+            "isShort": true,
+            "rawScore": 61.0,
+            "normalizedScore": 52.4,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 31.5,
+                "engagement": 15.2,
+                "subscriberRatio": 80.6,
+                "freshness": 56.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 12,
+            "videoId": "sx_xduWo2Vw",
+            "title": "公式アニメ化されてない『ファイアパンチ』のAIアニメが物議",
+            "channelId": "UCQnX4H-heFbBJY5GdR6pgFw",
+            "channelName": "クリエイターch",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sx_xduWo2Vw/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T03:45:06Z",
+            "viewCount": 100,
+            "viewIncrease": 100,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 0,
+            "durationSeconds": 47,
+            "isShort": true,
+            "rawScore": 50.9,
+            "normalizedScore": 47.6,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 25.0,
+                "engagement": 0.0,
+                "subscriberRatio": 75.0,
+                "freshness": 59.9,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 13,
+            "previousRank": 11,
+            "rankChange": -2,
             "videoId": "Lm4TiXzKQFc",
             "title": "【吹替】予告映像『スター・ウォーズ：アソーカ』シーズン2｜2027年1月20日(水) ディズニープラスで独占配信｜Star Wars(スター・ウォーズ)",
             "channelId": "UCGzKKabQ36Chhas5nermAGA",
             "channelName": "スター・ウォーズ公式",
             "thumbnailUrl": "https://i.ytimg.com/vi/Lm4TiXzKQFc/maxresdefault.jpg",
             "publishedAt": "2026-12-15T02:59:48Z",
-            "viewCount": 28771,
-            "viewIncrease": 28771,
-            "likeCount": 529,
-            "likeIncrease": 529,
-            "commentCount": 44,
-            "commentIncrease": 44,
+            "viewCount": 198458,
+            "viewIncrease": 169687,
+            "likeCount": 1488,
+            "likeIncrease": 959,
+            "commentCount": 103,
+            "commentIncrease": 59,
             "subscriberCount": 213000,
             "durationSeconds": 95,
-            "rawScore": 89.5,
-            "normalizedScore": 95.5,
+            "rawScore": 48.4,
+            "normalizedScore": 42.9,
             "genres": [
                 {
                     "slug": "anime",
@@ -80,279 +521,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 107.8,
-                "engagement": 34.4,
-                "subscriberRatio": 78.3,
-                "freshness": 40.6
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "xzusELQ8lJU",
-            "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-            "channelId": "UCjmJDM5pRKbUlVIzDYYWb6g",
-            "channelName": "Warner Bros.",
-            "thumbnailUrl": "https://i.ytimg.com/vi/xzusELQ8lJU/maxresdefault.jpg",
-            "publishedAt": "2026-12-14T17:00:32Z",
-            "viewCount": 9092969,
-            "viewIncrease": 9092969,
-            "likeCount": 244466,
-            "likeIncrease": 244466,
-            "commentCount": 18664,
-            "commentIncrease": 18664,
-            "subscriberCount": 12900000,
-            "durationSeconds": 90,
-            "rawScore": 82.4,
-            "normalizedScore": 90.9,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 195.2,
-                "engagement": 38.6,
-                "subscriberRatio": 96.2,
-                "freshness": 25.0
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "93mF1t_AnF0",
-            "title": "意地悪するほどお金がふえる世界 #shorts #ショートアニメ #感動 #不思議な世界 #アニメ",
-            "channelId": "UCeld_q1c5Xb8b9QzW3OsQ1g",
-            "channelName": "れんの奇妙な日常",
-            "thumbnailUrl": "https://i.ytimg.com/vi/93mF1t_AnF0/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T04:00:34Z",
-            "viewCount": 836,
-            "viewIncrease": 836,
-            "likeCount": 11,
-            "likeIncrease": 11,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 120,
-            "durationSeconds": 162,
-            "rawScore": 81.6,
-            "normalizedScore": 86.4,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.9
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 54.4,
-                "engagement": 30.8,
-                "subscriberRatio": 98.1,
-                "freshness": 44.5
-            }
-        },
-        {
-            "rank": 5,
-            "videoId": "9kB-YqxM0ec",
-            "title": "ノッブのパワハラとかいう【Fate反応集】 #アニメ #ゆっくり解説 #fatestaynight #アルトリア #fategrandorder #ギルガメッシュ",
-            "channelId": "UC8YRkMEV4HF_c_qco6sEIgg",
-            "channelName": "これが儂の反応集じゃ【FGO反応集】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9kB-YqxM0ec/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T05:00:07Z",
-            "viewCount": 1536,
-            "viewIncrease": 1536,
-            "likeCount": 50,
-            "likeIncrease": 50,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 4370,
-            "durationSeconds": 56,
-            "isShort": true,
-            "rawScore": 75.7,
-            "normalizedScore": 81.8,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 63.5,
-                "engagement": 27.5,
-                "subscriberRatio": 88.7,
-                "freshness": 49.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 6,
-            "videoId": "Yal3PQGk-BQ",
-            "title": "春の嵐とモンスターのアニメ出るのまじうれしい！めちゃ楽しみ！！🌸😈 #生活音 #雰囲気 #日常vlog #人気になりたい #おすすめ #春の嵐とモンスター #アニメ #春モン #fyp",
-            "channelId": "UCkPOm-fJazUMb3ZY_bgq5Cg",
-            "channelName": "ぷりんあらもーど",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Yal3PQGk-BQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T06:27:00Z",
-            "viewCount": 139,
-            "viewIncrease": 139,
-            "likeCount": 11,
-            "likeIncrease": 11,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1250,
-            "durationSeconds": 19,
-            "isShort": true,
-            "rawScore": 73.3,
-            "normalizedScore": 77.3,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 29.1,
-                "engagement": 34.3,
-                "subscriberRatio": 76.2,
-                "freshness": 61.8,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 7,
-            "videoId": "aYAmOpiMktI",
-            "title": "SALVAGE EP11 少しだけですよ #オリジナルアニメ #サルベージ #アニメ #salvage #漫画 #自主制作アニメ #anime #reistudio",
-            "channelId": "UCHYcCPH09Db0KMalvIJ08pA",
-            "channelName": "REI STUDIO",
-            "thumbnailUrl": "https://i.ytimg.com/vi/aYAmOpiMktI/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T06:30:01Z",
-            "viewCount": 164,
-            "viewIncrease": 164,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 33,
-            "durationSeconds": 48,
-            "isShort": true,
-            "rawScore": 71.5,
-            "normalizedScore": 72.7,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.9
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 31.3,
-                "engagement": 23.1,
-                "subscriberRatio": 80.4,
-                "freshness": 62.4,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 8,
-            "videoId": "axjJiJetWN4",
-            "title": "お決まり#生徒会にも穴はある #アニメ #1コマ#shorts",
-            "channelId": "UCZXRZbYUHqgYImElRZVOHRg",
-            "channelName": "みんなが好きそうな反応集",
-            "thumbnailUrl": "https://i.ytimg.com/vi/axjJiJetWN4/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T06:12:05Z",
-            "viewCount": 497,
-            "viewIncrease": 497,
-            "likeCount": 6,
-            "likeIncrease": 6,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 10200,
-            "durationSeconds": 26,
-            "isShort": true,
-            "rawScore": 67.3,
-            "normalizedScore": 68.2,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 46.8,
+                "velocity": 136.4,
                 "engagement": 20.1,
-                "subscriberRatio": 67.2,
-                "freshness": 59.1,
-                "formatAdjustment": 85.0
+                "subscriberRatio": 97.5,
+                "freshness": 19.1
             }
         },
         {
-            "rank": 9,
-            "videoId": "BsNk18b4w7o",
-            "title": "【生穴る】アニメ10話でこまろの初バイト面接がカオスすぎるw #反応集 #アニメ #生徒会にも穴はある",
-            "channelId": "UC7uDCYWv1f7omaQea2L-aBA",
-            "channelName": "ぬまちゃんのアニまん反応集",
-            "thumbnailUrl": "https://i.ytimg.com/vi/BsNk18b4w7o/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:00:37Z",
-            "viewCount": 1241,
-            "viewIncrease": 1241,
-            "likeCount": 40,
-            "likeIncrease": 40,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 60,
-            "durationSeconds": 56,
-            "isShort": true,
-            "rawScore": 65.7,
-            "normalizedScore": 63.6,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 60.3,
-                "engagement": 27.4,
-                "subscriberRatio": 102.3,
-                "freshness": 40.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 10,
+            "rank": 14,
+            "previousRank": 75,
+            "rankChange": 61,
             "videoId": "khwBi-fJ1Wo",
             "title": "米津玄師 - 春が灯り　Kenshi Yonezu - Harugatomori",
             "channelId": "UCUCeZaZeJbEYAAzvMgrKOPQ",
             "channelName": "Kenshi Yonezu  米津玄師",
             "thumbnailUrl": "https://i.ytimg.com/vi/khwBi-fJ1Wo/maxresdefault.jpg",
             "publishedAt": "2026-12-14T11:02:38Z",
-            "viewCount": 1693224,
-            "viewIncrease": 1693224,
-            "likeCount": 60090,
-            "likeIncrease": 60090,
-            "commentCount": 2001,
-            "commentIncrease": 2001,
+            "viewCount": 2936091,
+            "viewIncrease": 1242867,
+            "likeCount": 78325,
+            "likeIncrease": 18235,
+            "commentCount": 2365,
+            "commentIncrease": 364,
             "subscriberCount": 8800000,
             "durationSeconds": 208,
-            "rawScore": 61.8,
-            "normalizedScore": 59.1,
+            "rawScore": 41.2,
+            "normalizedScore": 38.1,
             "genres": [
                 {
                     "slug": "music",
@@ -366,191 +560,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 169.7,
-                "engagement": 38.2,
-                "subscriberRatio": 82.1,
-                "freshness": 21.3
+                "velocity": 166.7,
+                "engagement": 26.2,
+                "subscriberRatio": 78.8,
+                "freshness": 15.2
             }
         },
         {
-            "rank": 11,
-            "videoId": "aglIS4GAp6U",
-            "title": "【無職転生】リーリャが主人に火照った理由 #アニメ #無職転生",
-            "channelId": "UCapK5onyCvOxoBZhBKN8PMA",
-            "channelName": "ミリムのアニメ雑学解説",
-            "thumbnailUrl": "https://i.ytimg.com/vi/aglIS4GAp6U/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:00:18Z",
-            "viewCount": 2946,
-            "viewIncrease": 2946,
-            "likeCount": 39,
-            "likeIncrease": 39,
-            "commentCount": 2,
-            "commentIncrease": 2,
-            "subscriberCount": 31700,
-            "durationSeconds": 39,
-            "isShort": true,
-            "rawScore": 60.8,
-            "normalizedScore": 54.5,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.9
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.15
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 73.2,
-                "engagement": 28.5,
-                "subscriberRatio": 74.2,
-                "freshness": 40.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 12,
-            "videoId": "YHVUAaoieiQ",
-            "title": "【#歌ってみた】夢をかなえてドラえもん 🤍 #shorts",
-            "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-            "channelName": "心白てと / Kohaku Teto",
-            "thumbnailUrl": "https://i.ytimg.com/vi/YHVUAaoieiQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:05:29Z",
-            "viewCount": 1726,
-            "viewIncrease": 1726,
-            "likeCount": 177,
-            "likeIncrease": 177,
-            "commentCount": 13,
-            "commentIncrease": 13,
-            "subscriberCount": 131000,
-            "durationSeconds": 58,
-            "isShort": true,
-            "rawScore": 60.4,
-            "normalizedScore": 50.0,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 65.2,
-                "engagement": 55.3,
-                "subscriberRatio": 53.1,
-                "freshness": 40.9,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "ptk7l9ucly0",
-            "title": "ジョジョの作者、テレビアニメ化は「ない」と思ってた！？実現したのは連載25年後だった",
-            "channelId": "UCxK6ava3CmIEamjdcFkd23g",
-            "channelName": "くさいほど知りたい雑学【ゆっくり解説】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ptk7l9ucly0/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:00:14Z",
-            "viewCount": 1050,
-            "viewIncrease": 1050,
-            "likeCount": 5,
-            "likeIncrease": 5,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1070,
-            "durationSeconds": 53,
-            "isShort": true,
-            "rawScore": 59.2,
-            "normalizedScore": 45.5,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.15
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 57.8,
-                "engagement": 13.7,
-                "subscriberRatio": 99.8,
-                "freshness": 40.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "WNHnCIqtc6g",
-            "title": "ネジ対鬼童丸、最後の一撃が熱すぎる【ナルト】 #アニメ #アニメ反応集 #反応集",
-            "channelId": "UCDUJIbD4skEpqvgdHAz5LAg",
-            "channelName": "アニメ名シーン反応集",
-            "thumbnailUrl": "https://i.ytimg.com/vi/WNHnCIqtc6g/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:00:24Z",
-            "viewCount": 1024,
-            "viewIncrease": 1024,
-            "likeCount": 4,
-            "likeIncrease": 4,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 25,
-            "durationSeconds": 32,
-            "isShort": true,
-            "rawScore": 58.8,
-            "normalizedScore": 40.9,
-            "genres": [
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 57.4,
-                "engagement": 12.4,
-                "subscriberRatio": 100.3,
-                "freshness": 40.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 14,
+            "rank": 15,
+            "previousRank": 92,
+            "rankChange": 77,
             "videoId": "qF7lDJibr2Q",
             "title": "『ロード・オブ・ザ・リング 失われたゴラム』 特報",
             "channelId": "UCSrwpEM8lBM4jR5YoKX3XOQ",
             "channelName": "ワーナー ブラザース 公式チャンネル",
             "thumbnailUrl": "https://i.ytimg.com/vi/qF7lDJibr2Q/maxresdefault.jpg",
             "publishedAt": "2026-12-14T17:00:35Z",
-            "viewCount": 105343,
-            "viewIncrease": 105343,
-            "likeCount": 915,
-            "likeIncrease": 915,
-            "commentCount": 161,
-            "commentIncrease": 161,
+            "viewCount": 339832,
+            "viewIncrease": 234489,
+            "likeCount": 2091,
+            "likeIncrease": 1176,
+            "commentCount": 316,
+            "commentIncrease": 155,
             "subscriberCount": 719000,
             "durationSeconds": 86,
-            "rawScore": 58.8,
-            "normalizedScore": 40.9,
+            "rawScore": 40.9,
+            "normalizedScore": 33.3,
             "genres": [
                 {
                     "slug": "anime",
@@ -564,31 +599,112 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 127.5,
-                "engagement": 29.0,
-                "subscriberRatio": 79.2,
-                "freshness": 25.0
+                "velocity": 141.3,
+                "engagement": 21.6,
+                "subscriberRatio": 87.8,
+                "freshness": 16.3
             }
         },
         {
             "rank": 16,
+            "videoId": "M0IbCTKAiCk",
+            "title": "錦戸亮主演『映画 1リットルの涙』本予告【2027年2月26日公開】",
+            "channelId": "UCYFuqPMLxH6DenFAlLeY58A",
+            "channelName": "オリコン洋画館 ORICON NEWS",
+            "thumbnailUrl": "https://i.ytimg.com/vi/M0IbCTKAiCk/maxresdefault.jpg",
+            "publishedAt": "2026-12-15T01:12:10Z",
+            "viewCount": 180675,
+            "viewIncrease": 180675,
+            "likeCount": 457,
+            "likeIncrease": 457,
+            "commentCount": 54,
+            "commentIncrease": 54,
+            "subscriberCount": 87800,
+            "durationSeconds": 60,
+            "isShort": true,
+            "rawScore": 40.5,
+            "normalizedScore": 28.6,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 135.7,
+                "engagement": 14.6,
+                "subscriberRatio": 107.8,
+                "freshness": 18.5,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 17,
+            "videoId": "dt8iZyTVXFE",
+            "title": "【海外の反応】「スポーツなんて、どうでもいい。今観たものに比べたら」アニメを観ない米国の若者も…30年前の漫画『スラムダンク』の映画に、海外の大人が号泣した理由",
+            "channelId": "UC_9g8s1ue_ve6mQussSO_9A",
+            "channelName": "288-vf3",
+            "thumbnailUrl": "https://i.ytimg.com/vi/dt8iZyTVXFE/maxresdefault.jpg",
+            "publishedAt": "2026-12-16T00:41:16Z",
+            "viewCount": 19,
+            "viewIncrease": 19,
+            "likeCount": 71,
+            "likeIncrease": 71,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 4320,
+            "durationSeconds": 4338,
+            "rawScore": 36.3,
+            "normalizedScore": 23.8,
+            "genres": [
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 8.9,
+                "engagement": 37.5,
+                "subscriberRatio": 41.3,
+                "freshness": 41.3
+            }
+        },
+        {
+            "rank": 18,
             "videoId": "KSmiI76-mVM",
             "title": "野球ファンがこぞって絶賛した ７歳児の投球フォーム",
             "channelId": "UCzPJLIRDZCGAGyVDkCnlTcQ",
             "channelName": "一分オタク",
             "thumbnailUrl": "https://i.ytimg.com/vi/KSmiI76-mVM/maxresdefault.jpg",
             "publishedAt": "2026-12-14T09:00:08Z",
-            "viewCount": 1962551,
-            "viewIncrease": 1962551,
-            "likeCount": 17412,
-            "likeIncrease": 17412,
-            "commentCount": 360,
-            "commentIncrease": 360,
+            "viewCount": 2463503,
+            "viewIncrease": 500952,
+            "likeCount": 21616,
+            "likeIncrease": 4204,
+            "commentCount": 439,
+            "commentIncrease": 79,
             "subscriberCount": 412000,
             "durationSeconds": 16,
             "isShort": true,
-            "rawScore": 53.7,
-            "normalizedScore": 31.8,
+            "rawScore": 34.7,
+            "normalizedScore": 19.0,
             "genres": [
                 {
                     "slug": "sports",
@@ -602,70 +718,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 171.9,
-                "engagement": 21.3,
-                "subscriberRatio": 116.9,
-                "freshness": 20.4,
+                "velocity": 152.9,
+                "engagement": 20.5,
+                "subscriberRatio": 102.1,
+                "freshness": 14.8,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 17,
-            "videoId": "ACQN4-PJEaU",
-            "title": "気を抜いたら即ダウン スポーツ大失敗TOP5",
-            "channelId": "UCWDmjfu5pJ47uY-aY--8s2Q",
-            "channelName": "びっくりハンター映画部",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ACQN4-PJEaU/maxresdefault.jpg",
-            "publishedAt": "2026-12-15T03:00:10Z",
-            "viewCount": 1081,
-            "viewIncrease": 1081,
-            "likeCount": 3,
-            "likeIncrease": 3,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 21200,
-            "durationSeconds": 49,
-            "isShort": true,
-            "rawScore": 47.0,
-            "normalizedScore": 27.3,
-            "genres": [
-                {
-                    "slug": "sports",
-                    "name": "スポーツ",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 58.2,
-                "engagement": 10.4,
-                "subscriberRatio": 67.7,
-                "freshness": 40.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 18,
+            "rank": 19,
             "videoId": "3nzXRVHw-8U",
             "title": "デザインは盗めても才能は盗めない理由",
             "channelId": "UCyS8BSrty6IjUGcqeCifiRA",
             "channelName": "1分シネマ",
             "thumbnailUrl": "https://i.ytimg.com/vi/3nzXRVHw-8U/maxresdefault.jpg",
             "publishedAt": "2026-12-12T22:30:34Z",
-            "viewCount": 3628084,
-            "viewIncrease": 734173,
-            "likeCount": 39660,
-            "likeIncrease": 7300,
-            "commentCount": 163,
-            "commentIncrease": 35,
+            "viewCount": 4036848,
+            "viewIncrease": 408764,
+            "likeCount": 44516,
+            "likeIncrease": 4856,
+            "commentCount": 180,
+            "commentIncrease": 17,
             "subscriberCount": 146000,
             "durationSeconds": 113,
-            "rawScore": 38.7,
-            "normalizedScore": 22.7,
+            "rawScore": 31.5,
+            "normalizedScore": 14.3,
             "genres": [
                 {
                     "slug": "music",
@@ -684,57 +761,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 158.8,
-                "engagement": 19.8,
-                "subscriberRatio": 117.5,
-                "freshness": 13.1
-            }
-        },
-        {
-            "rank": 19,
-            "videoId": "nqu_-c9WubI",
-            "title": "【定点観測】ラブリーズン / #原因は自分にある 。",
-            "channelId": "UCz3x9qQNFcbc37R3ND0B8kw",
-            "channelName": "原因は自分にある。Official",
-            "thumbnailUrl": "https://i.ytimg.com/vi/nqu_-c9WubI/maxresdefault.jpg",
-            "publishedAt": "2026-12-13T12:00:30Z",
-            "viewCount": 482383,
-            "viewIncrease": 153143,
-            "likeCount": 27644,
-            "likeIncrease": 3421,
-            "commentCount": 2037,
-            "commentIncrease": 105,
-            "subscriberCount": 344000,
-            "durationSeconds": 218,
-            "rawScore": 38.5,
-            "normalizedScore": 18.2,
-            "genres": [
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 134.9,
-                "engagement": 32.4,
-                "subscriberRatio": 91.2,
-                "freshness": 14.9
+                "velocity": 149.8,
+                "engagement": 21.0,
+                "subscriberRatio": 111.2,
+                "freshness": 11.2
             }
         },
         {
@@ -745,16 +775,16 @@
             "channelName": "しいちゃんねる",
             "thumbnailUrl": "https://i.ytimg.com/vi/yG8yzDhRhWQ/maxresdefault.jpg",
             "publishedAt": "2026-12-10T07:00:06Z",
-            "viewCount": 2525057,
-            "viewIncrease": 2525057,
-            "likeCount": 27710,
-            "likeIncrease": 27710,
-            "commentCount": 292,
-            "commentIncrease": 292,
+            "viewCount": 2605118,
+            "viewIncrease": 80061,
+            "likeCount": 28311,
+            "likeIncrease": 601,
+            "commentCount": 296,
+            "commentIncrease": 4,
             "subscriberCount": 1050000,
             "durationSeconds": 71,
-            "rawScore": 27.8,
-            "normalizedScore": 13.6,
+            "rawScore": 17.9,
+            "normalizedScore": 9.5,
             "genres": [
                 {
                     "slug": "music",
@@ -773,71 +803,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 175.8,
-                "engagement": 21.8,
-                "subscriberRatio": 109.5,
-                "freshness": 9.1
+                "velocity": 125.0,
+                "engagement": 17.9,
+                "subscriberRatio": 72.1,
+                "freshness": 8.3
             }
         },
         {
             "rank": 21,
-            "videoId": "Q7jKn_WKzRs",
-            "title": "【クレヨンしんちゃん】ものまね大会に、まさかのしんちゃん本人",
-            "channelId": "UC5FaQ6MTY1Uc3W6Bq2K-pBw",
-            "channelName": "やあ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Q7jKn_WKzRs/maxresdefault.jpg",
-            "publishedAt": "2026-12-08T05:38:38Z",
-            "viewCount": 8763574,
-            "viewIncrease": 376380,
-            "likeCount": 123261,
-            "likeIncrease": 5665,
-            "commentCount": 680,
-            "commentIncrease": 13,
-            "subscriberCount": 113000,
-            "durationSeconds": 28,
-            "isShort": true,
-            "rawScore": 18.5,
-            "normalizedScore": 9.1,
-            "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "anime",
-                    "name": "アニメ",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 148.6,
-                "engagement": 22.5,
-                "subscriberRatio": 113.1,
-                "freshness": 7.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 22,
             "videoId": "I8SePzwzxIo",
             "title": "ゲームボーイのロゴが上から降りてくる本当の理由  #ゲーム雑学  #任天堂",
             "channelId": "UCnQ5AV_pKSN1zGzB4iG2ryQ",
             "channelName": "いく【ゲーム・アニメの雑学小ネタ紹介チャンネル】",
             "thumbnailUrl": "https://i.ytimg.com/vi/I8SePzwzxIo/maxresdefault.jpg",
             "publishedAt": "2026-11-30T09:30:24Z",
-            "viewCount": 1671127,
-            "viewIncrease": 32999,
-            "sevenDayViewIncrease": 507006,
-            "likeCount": 12755,
-            "likeIncrease": 260,
-            "commentCount": 214,
-            "commentIncrease": 2,
+            "viewCount": 1696096,
+            "viewIncrease": 24969,
+            "sevenDayViewIncrease": 467274,
+            "likeCount": 12993,
+            "likeIncrease": 238,
+            "commentCount": 220,
+            "commentIncrease": 6,
             "subscriberCount": 204000,
             "durationSeconds": 41,
             "isShort": true,
-            "rawScore": 17.9,
-            "normalizedScore": 4.5,
+            "rawScore": 17.5,
+            "normalizedScore": 4.8,
             "genres": [
                 {
                     "slug": "gaming",
@@ -851,32 +842,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 111.6,
-                "engagement": 18.5,
-                "subscriberRatio": 80.2,
-                "freshness": 5.3,
+                "velocity": 107.3,
+                "engagement": 22.5,
+                "subscriberRatio": 77.2,
+                "freshness": 5.1,
                 "sevenDayVelocity": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 23,
+            "rank": 22,
             "videoId": "1goVW2VyxZQ",
             "title": "娘のためにステフィン・カリーが見せた粋なシュート",
             "channelId": "UCzPJLIRDZCGAGyVDkCnlTcQ",
             "channelName": "一分オタク",
             "thumbnailUrl": "https://i.ytimg.com/vi/1goVW2VyxZQ/maxresdefault.jpg",
             "publishedAt": "2026-12-07T09:00:34Z",
-            "viewCount": 5447048,
-            "viewIncrease": 162527,
-            "likeCount": 46105,
-            "likeIncrease": 1344,
-            "commentCount": 177,
-            "commentIncrease": 4,
+            "viewCount": 5617470,
+            "viewIncrease": 170422,
+            "likeCount": 47369,
+            "likeIncrease": 1264,
+            "commentCount": 184,
+            "commentIncrease": 7,
             "subscriberCount": 412000,
             "durationSeconds": 18,
             "isShort": true,
-            "rawScore": 15.0,
+            "rawScore": 14.2,
             "normalizedScore": 0.0,
             "genres": [
                 {
@@ -886,10 +877,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 135.8,
-                "engagement": 18.0,
-                "subscriberRatio": 89.9,
-                "freshness": 7.2,
+                "velocity": 136.5,
+                "engagement": 17.6,
+                "subscriberRatio": 90.4,
+                "freshness": 6.8,
                 "formatAdjustment": 85.0
             }
         }
