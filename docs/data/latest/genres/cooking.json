@@ -1,33 +1,219 @@
 {
-    "generatedAt": "2026-12-23T20:54:26.085514145Z",
+    "generatedAt": "2026-12-24T01:55:37.376324339Z",
     "period": "24h",
     "genre": {
         "slug": "cooking",
         "name": "料理",
-        "confidence": 0.2
+        "confidence": 0.3
     },
-    "status": "official",
-    "totalVideos": 21,
-    "totalChannels": 21,
+    "status": "reference",
+    "totalVideos": 14,
+    "totalChannels": 14,
     "ranking": [
         {
             "rank": 1,
+            "videoId": "l_c1jDCLeRM",
+            "title": "電子レンジだけでパパっと豚丼 #料理 #一人暮らし #普通の男",
+            "channelId": "UCiKfbmICzoAdbQ8Nvm1lTWw",
+            "channelName": "野原",
+            "thumbnailUrl": "https://i.ytimg.com/vi/l_c1jDCLeRM/maxresdefault.jpg",
+            "publishedAt": "2026-12-24T01:00:18Z",
+            "viewCount": 847,
+            "viewIncrease": 847,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 138,
+            "durationSeconds": 81,
+            "rawScore": 96.4,
+            "normalizedScore": 100.0,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 54.6,
+                "engagement": 11.8,
+                "subscriberRatio": 98.2,
+                "freshness": 58.6
+            }
+        },
+        {
+            "rank": 2,
+            "videoId": "omqsZXWuWVU",
+            "title": "【料理】初デザート、雪見大福を自作するオレ【実況】",
+            "channelId": "UCz0aC9z3kXruRHULDqFRuVA",
+            "channelName": "あっさりしょこ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/omqsZXWuWVU/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T23:10:14Z",
+            "viewCount": 10700,
+            "viewIncrease": 10700,
+            "likeCount": 645,
+            "likeIncrease": 645,
+            "commentCount": 162,
+            "commentIncrease": 162,
+            "subscriberCount": 436000,
+            "durationSeconds": 1317,
+            "rawScore": 95.1,
+            "normalizedScore": 92.3,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 92.8,
+                "engagement": 54.8,
+                "subscriberRatio": 59.8,
+                "freshness": 45.9
+            }
+        },
+        {
+            "rank": 3,
+            "previousRank": 28,
+            "rankChange": 25,
+            "videoId": "s1ZLfiH6rmM",
+            "title": "My simple breakfast is ready #breakfastrecipe #料理  #cooking",
+            "channelId": "UChzFZBO3zz2PeWONuHdP8fQ",
+            "channelName": "Cooking with cindy ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/s1ZLfiH6rmM/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T16:31:09Z",
+            "viewCount": 18369,
+            "viewIncrease": 11503,
+            "likeCount": 1429,
+            "likeIncrease": 802,
+            "commentCount": 16,
+            "commentIncrease": 7,
+            "subscriberCount": 164000,
+            "durationSeconds": 152,
+            "rawScore": 67.9,
+            "normalizedScore": 84.6,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 117.6,
+                "engagement": 40.6,
+                "subscriberRatio": 71.2,
+                "freshness": 29.6
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "1ME9td-IAwY",
+            "title": "91歳ばあちゃんが作る　野菜たっぷりの春巻　 #料理 #健康 #春巻き",
+            "channelId": "UCALWG6XkJp4XSN34wrhA8VQ",
+            "channelName": "はなちゃんの元気生活",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1ME9td-IAwY/maxresdefault.jpg",
+            "publishedAt": "2026-12-24T00:57:38Z",
+            "viewCount": 569,
+            "viewIncrease": 569,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 8970,
+            "durationSeconds": 60,
+            "isShort": true,
+            "rawScore": 65.9,
+            "normalizedScore": 76.9,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 48.7,
+                "engagement": 14.4,
+                "subscriberRatio": 70.1,
+                "freshness": 58.2,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 5,
+            "videoId": "kRVZWIRxi08",
+            "title": "AIに料理相談したら上から目線が酷かった #さかな #料理 #shorts",
+            "channelId": "UCSvmPpoz-6sH4mNTRCAtYsQ",
+            "channelName": "ながたさん家のさかなつり",
+            "thumbnailUrl": "https://i.ytimg.com/vi/kRVZWIRxi08/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T23:15:25Z",
+            "viewCount": 513,
+            "viewIncrease": 513,
+            "likeCount": 3,
+            "likeIncrease": 3,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 6250,
+            "durationSeconds": 65,
+            "rawScore": 62.6,
+            "normalizedScore": 69.2,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 47.2,
+                "engagement": 15.0,
+                "subscriberRatio": 72.9,
+                "freshness": 46.3
+            }
+        },
+        {
+            "rank": 6,
+            "previousRank": 5,
+            "rankChange": -1,
             "videoId": "Jq9InjInsjQ",
             "title": "〖 VCR STORY 〗 #7🎄うみんぐタクシー出勤ちゅう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
             "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
             "channelName": "夜乃くろむ / Yano Kuromu",
             "thumbnailUrl": "https://i.ytimg.com/vi/Jq9InjInsjQ/maxresdefault.jpg",
             "publishedAt": "2026-12-23T18:19:10Z",
-            "viewCount": 289549,
-            "viewIncrease": 289549,
-            "likeCount": 3377,
-            "likeIncrease": 3377,
-            "commentCount": 14,
-            "commentIncrease": 14,
+            "viewCount": 296649,
+            "viewIncrease": 7100,
+            "likeCount": 3479,
+            "likeIncrease": 102,
+            "commentCount": 20,
+            "commentIncrease": 6,
             "subscriberCount": 646000,
             "durationSeconds": 24468,
-            "rawScore": 119.2,
-            "normalizedScore": 100.0,
+            "rawScore": 61.8,
+            "normalizedScore": 61.5,
             "genres": [
                 {
                     "slug": "beauty",
@@ -56,214 +242,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 142.9,
-                "engagement": 21.0,
-                "subscriberRatio": 91.3,
-                "freshness": 46.7
+                "velocity": 110.3,
+                "engagement": 30.0,
+                "subscriberRatio": 51.1,
+                "freshness": 32.3
             }
         },
         {
-            "rank": 2,
-            "videoId": "s1ZLfiH6rmM",
-            "title": "My simple breakfast is ready #breakfastrecipe #料理  #cooking",
-            "channelId": "UChzFZBO3zz2PeWONuHdP8fQ",
-            "channelName": "Cooking with cindy ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/s1ZLfiH6rmM/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T16:31:09Z",
-            "viewCount": 6866,
-            "viewIncrease": 6866,
-            "likeCount": 627,
-            "likeIncrease": 627,
-            "commentCount": 9,
-            "commentIncrease": 9,
-            "subscriberCount": 164000,
-            "durationSeconds": 152,
-            "rawScore": 78.2,
-            "normalizedScore": 95.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 86.0,
-                "engagement": 45.9,
-                "subscriberRatio": 65.6,
-                "freshness": 39.6
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "ih6opfXyWGw",
-            "title": "ようかん×ホットケーキミックスの黄金比がウマすぎる！ #料理 #簡単レシピ #おやつレシピ  #美味しい #ホットケーキミックス  #羊羹 #おやつ",
-            "channelId": "UCYY6lEiRw-lZCwr4ndu2_9w",
-            "channelName": "今日のプチ雑学",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ih6opfXyWGw/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T18:36:09Z",
-            "viewCount": 827,
-            "viewIncrease": 827,
-            "likeCount": 14,
-            "likeIncrease": 14,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 849,
-            "durationSeconds": 42,
-            "isShort": true,
-            "rawScore": 77.9,
-            "normalizedScore": 90.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 54.2,
-                "engagement": 37.9,
-                "subscriberRatio": 97.9,
-                "freshness": 48.2,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "xClvr87kRtg",
-            "title": "スキンケアオタクが保湿をするだけの動画",
-            "channelId": "UCyM3l0XFiiasigWCwE0Ulyg",
-            "channelName": "リョウタの美容ライフTV",
-            "thumbnailUrl": "https://i.ytimg.com/vi/xClvr87kRtg/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T12:00:06Z",
-            "viewCount": 5379,
-            "viewIncrease": 5379,
-            "likeCount": 108,
-            "likeIncrease": 108,
+            "rank": 7,
+            "videoId": "EW2pyNepvls",
+            "title": "2026/12/24 #おはようございます #まいにちごはん #goodmorning #料理 #ごはん",
+            "channelId": "UCD9w_v-EU8UfG0rCt4fMNew",
+            "channelName": "中野和明",
+            "thumbnailUrl": "https://i.ytimg.com/vi/EW2pyNepvls/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T21:29:41Z",
+            "viewCount": 865,
+            "viewIncrease": 865,
+            "likeCount": 5,
+            "likeIncrease": 5,
             "commentCount": 2,
             "commentIncrease": 2,
-            "subscriberCount": 8570,
-            "durationSeconds": 146,
-            "rawScore": 62.6,
-            "normalizedScore": 85.0,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 82.3,
-                "engagement": 29.3,
-                "subscriberRatio": 94.9,
-                "freshness": 30.3
-            }
-        },
-        {
-            "rank": 5,
-            "videoId": "Lrp4mperue4",
-            "title": "ブブ二郎 #料理 #二郎",
-            "channelId": "UCQTELg1P3S6DbMPonm7zgng",
-            "channelName": "全ツッパ・限界男飯",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Lrp4mperue4/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T17:04:42Z",
-            "viewCount": 929,
-            "viewIncrease": 929,
-            "likeCount": 11,
-            "likeIncrease": 11,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 22,
-            "durationSeconds": 43,
+            "subscriberCount": 1030,
+            "durationSeconds": 36,
             "isShort": true,
-            "rawScore": 61.7,
-            "normalizedScore": 80.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 56.0,
-                "engagement": 20.0,
-                "subscriberRatio": 99.2,
-                "freshness": 41.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 6,
-            "videoId": "8tDZqgmqIis",
-            "title": "【今月のお気に入り】2026年ラスト♡! 美容アイテム爆買い購入品まとめ🛒✨ 最高すぎる商品をガチ厳選しました…☺︎！",
-            "channelId": "UCWsQgHwnTXEzHRlPsQcvaYg",
-            "channelName": "ももち Momochi / 牛江桃子",
-            "thumbnailUrl": "https://i.ytimg.com/vi/8tDZqgmqIis/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T13:00:23Z",
-            "viewCount": 22189,
-            "viewIncrease": 22189,
-            "likeCount": 188,
-            "likeIncrease": 188,
-            "commentCount": 4,
-            "commentIncrease": 4,
-            "subscriberCount": 522000,
-            "durationSeconds": 1599,
-            "rawScore": 60.5,
-            "normalizedScore": 75.0,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 103.8,
-                "engagement": 20.9,
-                "subscriberRatio": 65.7,
-                "freshness": 31.8
-            }
-        },
-        {
-            "rank": 7,
-            "videoId": "o4dHGiaDNpU",
-            "title": "#唐揚げ#料理#たれ#ブラックペッパー#ミル",
-            "channelId": "UC0chOzyPz-wxZl2A6nqaiIg",
-            "channelName": "俺の休日",
-            "thumbnailUrl": "https://i.ytimg.com/vi/o4dHGiaDNpU/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T14:22:01Z",
-            "viewCount": 1178,
-            "viewIncrease": 1178,
-            "likeCount": 2,
-            "likeIncrease": 2,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 20,
-            "durationSeconds": 65,
-            "rawScore": 57.9,
-            "normalizedScore": 70.0,
+            "rawScore": 60.8,
+            "normalizedScore": 53.8,
             "genres": [
                 {
                     "slug": "cooking",
@@ -272,434 +275,31 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 59.5,
-                "engagement": 7.8,
-                "subscriberRatio": 101.8,
-                "freshness": 34.2
-            }
-        },
-        {
-            "rank": 7,
-            "videoId": "FaX5SDUoiFE",
-            "title": "難しい工程まし！自宅で作れる本格煮干ラーメン #料理 #ラーメン #簡単レシピ #煮干しラーメン",
-            "channelId": "UCIfO0z0OJGBQZtjd89zSfUw",
-            "channelName": "ラーメンレシピルーム",
-            "thumbnailUrl": "https://i.ytimg.com/vi/FaX5SDUoiFE/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T13:23:07Z",
-            "viewCount": 1118,
-            "viewIncrease": 1118,
-            "likeCount": 24,
-            "likeIncrease": 24,
-            "commentCount": 3,
-            "commentIncrease": 3,
-            "subscriberCount": 6030,
-            "durationSeconds": 95,
-            "rawScore": 57.9,
-            "normalizedScore": 70.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 58.7,
-                "engagement": 38.2,
-                "subscriberRatio": 81.7,
-                "freshness": 32.4
-            }
-        },
-        {
-            "rank": 9,
-            "videoId": "zC4-i1LVzN8",
-            "title": "This Gadget Was SO Impressive",
-            "channelId": "UC0rDDvHM7u_7aWgAojSXl1Q",
-            "channelName": "DaveHax",
-            "thumbnailUrl": "https://i.ytimg.com/vi/zC4-i1LVzN8/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T17:08:49Z",
-            "viewCount": 8409,
-            "viewIncrease": 8409,
-            "likeCount": 437,
-            "likeIncrease": 437,
-            "commentCount": 16,
-            "commentIncrease": 16,
-            "subscriberCount": 8610000,
-            "durationSeconds": 33,
-            "isShort": true,
-            "rawScore": 56.1,
-            "normalizedScore": 60.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 89.1,
-                "engagement": 43.3,
-                "subscriberRatio": 25.8,
-                "freshness": 41.7,
+                "velocity": 54.9,
+                "engagement": 28.2,
+                "subscriberRatio": 98.1,
+                "freshness": 39.5,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 10,
-            "videoId": "PK6Wi8Caq2k",
-            "title": "筋肉料理男子🍳#辻希美#モーニング娘#ハロプロ#ハロヲタ#杉浦太陽#夫婦#仲良し#料理#筋肉#面白い#かわいい#切り抜き#切り抜き動画#short#shorts",
-            "channelId": "UCCxYZT18CGsXH69K33f556g",
-            "channelName": "むぎと家族日記",
-            "thumbnailUrl": "https://i.ytimg.com/vi/PK6Wi8Caq2k/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T12:59:11Z",
-            "viewCount": 18485,
-            "viewIncrease": 18485,
-            "likeCount": 148,
-            "likeIncrease": 148,
-            "commentCount": 4,
-            "commentIncrease": 4,
-            "subscriberCount": 100000,
-            "durationSeconds": 45,
-            "isShort": true,
-            "rawScore": 55.0,
-            "normalizedScore": 55.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 101.1,
-                "engagement": 21.0,
-                "subscriberRatio": 81.7,
-                "freshness": 31.8,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 11,
-            "videoId": "vuqNNGNyWWA",
-            "title": "ごちそうリースサラダ #料理 #今日の晩ごはん #自炊 #vlog #まいにちごはん #cooking #簡単レシピ",
-            "channelId": "UC-EzC1y4FW6YvZJ_br4U6HQ",
-            "channelName": "ももこ〻美味しく痩せるﾍﾙｼｰごはん",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vuqNNGNyWWA/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T15:24:07Z",
-            "viewCount": 953,
-            "viewIncrease": 953,
-            "likeCount": 4,
-            "likeIncrease": 4,
+            "rank": 8,
+            "videoId": "mDy3oleIOfg",
+            "title": "#料理 #健康 #おすすめ #shorts#健康 #食品 #高齢者の健康 #予防 #生活の知恵 #ĐMQ",
+            "channelId": "UCJqppuDEMLnKShjwnSCQN0g",
+            "channelName": "ĐMQ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/mDy3oleIOfg/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T23:14:23Z",
+            "viewCount": 945,
+            "viewIncrease": 945,
+            "likeCount": 5,
+            "likeIncrease": 5,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 1750,
-            "durationSeconds": 23,
-            "isShort": true,
-            "rawScore": 50.5,
-            "normalizedScore": 50.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 56.3,
-                "engagement": 12.9,
-                "subscriberRatio": 93.4,
-                "freshness": 36.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 12,
-            "videoId": "XmUPZZyKFCk",
-            "title": "クリスマスのスポンジケーキを作る🍰#料理#簡単#作り方#レシピ#スイーツ",
-            "channelId": "UCzdNP8UooG82h3soqd76XQg",
-            "channelName": "Kids Park Channel",
-            "thumbnailUrl": "https://i.ytimg.com/vi/XmUPZZyKFCk/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T13:04:22Z",
-            "viewCount": 1812,
-            "viewIncrease": 1812,
-            "likeCount": 19,
-            "likeIncrease": 19,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1900,
-            "durationSeconds": 59,
-            "isShort": true,
-            "rawScore": 50.0,
-            "normalizedScore": 45.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.8
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 65.9,
-                "engagement": 19.1,
-                "subscriberRatio": 99.5,
-                "freshness": 31.9,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "Q9PlYhY9d28",
-            "title": "ある日の旦那弁当✌️ #料理 #煮る #cooking #まいにちごはん #自炊 #今日の晩ごはん #簡単レシピ #パスタ #ひとりぼっちの晩餐会",
-            "channelId": "UCY0Son4AVlrVgW-vJvTCD-A",
-            "channelName": "旦那弁当　わたしちゃん",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Q9PlYhY9d28/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T13:00:13Z",
-            "viewCount": 1341,
-            "viewIncrease": 1341,
-            "likeCount": 9,
-            "likeIncrease": 9,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 22900,
-            "durationSeconds": 69,
-            "rawScore": 49.2,
-            "normalizedScore": 40.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 61.4,
-                "engagement": 24.1,
-                "subscriberRatio": 69.2,
-                "freshness": 31.8
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "Zs-XsT3zJ4U",
-            "title": "ブロッコリーのお豆腐みそグラタンの作り方 #shorts #豆腐 #ブロッコリー",
-            "channelId": "UCGiEIACoA-INiZuSFhoksYA",
-            "channelName": "榎本美沙の季節料理",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Zs-XsT3zJ4U/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T12:03:30Z",
-            "viewCount": 3693,
-            "viewIncrease": 3693,
-            "likeCount": 130,
-            "likeIncrease": 130,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 420000,
-            "durationSeconds": 76,
-            "rawScore": 48.0,
-            "normalizedScore": 35.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 76.6,
-                "engagement": 32.5,
-                "subscriberRatio": 48.7,
-                "freshness": 30.4
-            }
-        },
-        {
-            "rank": 15,
-            "videoId": "d1LjeJ5_H-g",
-            "title": "子どももだまされた！絶品ダイコン餃子♧ #美容  #40代 #50代 #60歳",
-            "channelId": "UCVMp3WWuEJG58_ntHBmS3Iw",
-            "channelName": "こやぎ・40代からの美習慣",
-            "thumbnailUrl": "https://i.ytimg.com/vi/d1LjeJ5_H-g/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T12:55:28Z",
-            "viewCount": 1063,
-            "viewIncrease": 1063,
-            "likeCount": 1,
-            "likeIncrease": 1,
-            "commentCount": 1,
-            "commentIncrease": 1,
-            "subscriberCount": 42,
-            "durationSeconds": 43,
-            "isShort": true,
-            "rawScore": 46.5,
-            "normalizedScore": 30.0,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.7
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.5
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 58.0,
-                "engagement": 14.3,
-                "subscriberRatio": 100.7,
-                "freshness": 31.7,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 16,
-            "videoId": "vr0-_aY78qA",
-            "title": "#ニュース解説 #心の健康 #発見 #日本料理",
-            "channelId": "UCJ3LLTluu5c9WGwM88m7JMw",
-            "channelName": "Kenza Roode",
-            "thumbnailUrl": "https://i.ytimg.com/vi/vr0-_aY78qA/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T13:43:25Z",
-            "viewCount": 412,
-            "viewIncrease": 412,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1,
-            "durationSeconds": 65,
-            "rawScore": 44.4,
-            "normalizedScore": 25.0,
-            "genres": [
-                {
-                    "slug": "learning",
-                    "name": "学習・情報",
-                    "confidence": 0.6
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.4
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 44.1,
-                "engagement": 0.0,
-                "subscriberRatio": 90.4,
-                "freshness": 33.0
-            }
-        },
-        {
-            "rank": 17,
-            "videoId": "qAogv7lrQHM",
-            "title": "小籠包の世界で旅行のはなし💖新しい発見があるかも✨ 国内旅行•海外旅行、水道橋のお店、50歳まで、大学生割引あり⤴︎",
-            "channelId": "UCBOK9XulEG_zGFwvW36uTLQ",
-            "channelName": "いぬまんまサークル(社会人同士、元教育関係者がつくるインカレサークルconnect、2つを繋げる)",
-            "thumbnailUrl": "https://i.ytimg.com/vi/qAogv7lrQHM/maxresdefault.jpg",
-            "publishedAt": "2026-12-23T16:20:58Z",
-            "viewCount": 114,
-            "viewIncrease": 114,
-            "likeCount": 1,
-            "likeIncrease": 1,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 0,
-            "durationSeconds": 9,
-            "isShort": true,
-            "rawScore": 40.1,
-            "normalizedScore": 20.0,
-            "genres": [
-                {
-                    "slug": "travel",
-                    "name": "旅行",
-                    "confidence": 0.8
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 26.6,
-                "engagement": 17.8,
-                "subscriberRatio": 76.4,
-                "freshness": 39.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 18,
-            "videoId": "mDFmnbcV7u8",
-            "title": "料理が苦手なパパを持つ息子の日常",
-            "channelId": "UCda5Yg1PFryBps36XHOPXAw",
-            "channelName": "KAIRI-沖縄ch-",
-            "thumbnailUrl": "https://i.ytimg.com/vi/mDFmnbcV7u8/maxresdefault.jpg",
-            "publishedAt": "2026-12-10T08:20:39Z",
-            "viewCount": 10271315,
-            "viewIncrease": 75941,
-            "sevenDayViewIncrease": 2851233,
-            "likeCount": 102136,
-            "likeIncrease": 454,
-            "commentCount": 462,
-            "commentIncrease": 6,
-            "subscriberCount": 79400,
-            "durationSeconds": 26,
-            "isShort": true,
-            "rawScore": 20.4,
-            "normalizedScore": 15.0,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "travel",
-                    "name": "旅行",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 135.9,
-                "engagement": 16.9,
-                "subscriberRatio": 99.5,
-                "freshness": 5.5,
-                "sevenDayVelocity": 10.0,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 19,
-            "videoId": "61gxXeMN9UQ",
-            "title": "海外で話題沸騰の料理下手 専用アイテム",
-            "channelId": "UCzPJLIRDZCGAGyVDkCnlTcQ",
-            "channelName": "一分オタク",
-            "thumbnailUrl": "https://i.ytimg.com/vi/61gxXeMN9UQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-18T05:00:16Z",
-            "viewCount": 3804321,
-            "viewIncrease": 180239,
-            "likeCount": 65735,
-            "likeIncrease": 2338,
-            "commentCount": 802,
-            "commentIncrease": 24,
-            "subscriberCount": 416000,
-            "durationSeconds": 48,
-            "isShort": true,
-            "rawScore": 19.1,
-            "normalizedScore": 10.0,
+            "subscriberCount": 120000,
+            "durationSeconds": 130,
+            "rawScore": 54.6,
+            "normalizedScore": 46.2,
             "genres": [
                 {
                     "slug": "cooking",
@@ -713,31 +313,185 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 149.0,
-                "engagement": 23.3,
-                "subscriberRatio": 90.9,
-                "freshness": 8.5,
+                "velocity": 56.2,
+                "engagement": 14.4,
+                "subscriberRatio": 47.5,
+                "freshness": 46.2
+            }
+        },
+        {
+            "rank": 9,
+            "previousRank": 71,
+            "rankChange": 62,
+            "videoId": "Lrp4mperue4",
+            "title": "ブブ二郎 #料理 #二郎",
+            "channelId": "UCQTELg1P3S6DbMPonm7zgng",
+            "channelName": "全ツッパ・限界男飯",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Lrp4mperue4/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T17:04:42Z",
+            "viewCount": 1240,
+            "viewIncrease": 311,
+            "likeCount": 11,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 22,
+            "durationSeconds": 43,
+            "isShort": true,
+            "rawScore": 38.8,
+            "normalizedScore": 38.5,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 63.0,
+                "engagement": 0.0,
+                "subscriberRatio": 87.3,
+                "freshness": 30.4,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 20,
+            "rank": 10,
+            "videoId": "vuqNNGNyWWA",
+            "title": "ごちそうリースサラダ #料理 #今日の晩ごはん #自炊 #vlog #まいにちごはん #cooking #簡単レシピ",
+            "channelId": "UC-EzC1y4FW6YvZJ_br4U6HQ",
+            "channelName": "ももこ〻美味しく痩せるﾍﾙｼｰごはん",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vuqNNGNyWWA/maxresdefault.jpg",
+            "publishedAt": "2026-12-23T15:24:07Z",
+            "viewCount": 1036,
+            "viewIncrease": 83,
+            "likeCount": 5,
+            "likeIncrease": 1,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 1750,
+            "durationSeconds": 23,
+            "isShort": true,
+            "rawScore": 31.4,
+            "normalizedScore": 30.8,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.99
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 43.5,
+                "engagement": 20.1,
+                "subscriberRatio": 66.9,
+                "freshness": 28.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 11,
+            "videoId": "mDFmnbcV7u8",
+            "title": "料理が苦手なパパを持つ息子の日常",
+            "channelId": "UCda5Yg1PFryBps36XHOPXAw",
+            "channelName": "KAIRI-沖縄ch-",
+            "thumbnailUrl": "https://i.ytimg.com/vi/mDFmnbcV7u8/maxresdefault.jpg",
+            "publishedAt": "2026-12-10T08:20:39Z",
+            "viewCount": 10283694,
+            "viewIncrease": 12379,
+            "sevenDayViewIncrease": 2863612,
+            "likeCount": 102321,
+            "likeIncrease": 185,
+            "commentCount": 463,
+            "commentIncrease": 1,
+            "subscriberCount": 79500,
+            "durationSeconds": 26,
+            "isShort": true,
+            "rawScore": 18.9,
+            "normalizedScore": 23.1,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "travel",
+                    "name": "旅行",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 118.7,
+                "engagement": 23.4,
+                "subscriberRatio": 79.8,
+                "freshness": 5.5,
+                "sevenDayVelocity": 10.0,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 12,
+            "videoId": "61gxXeMN9UQ",
+            "title": "海外で話題沸騰の料理下手 専用アイテム",
+            "channelId": "UCzPJLIRDZCGAGyVDkCnlTcQ",
+            "channelName": "一分オタク",
+            "thumbnailUrl": "https://i.ytimg.com/vi/61gxXeMN9UQ/maxresdefault.jpg",
+            "publishedAt": "2026-12-18T05:00:16Z",
+            "viewCount": 3840163,
+            "viewIncrease": 35842,
+            "likeCount": 66514,
+            "likeIncrease": 779,
+            "commentCount": 818,
+            "commentIncrease": 16,
+            "subscriberCount": 416000,
+            "durationSeconds": 48,
+            "isShort": true,
+            "rawScore": 17.0,
+            "normalizedScore": 15.4,
+            "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "anime",
+                    "name": "アニメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 134.9,
+                "engagement": 30.5,
+                "subscriberRatio": 73.4,
+                "freshness": 8.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 13,
             "videoId": "jM9Nq1FYr0A",
             "title": "背面バキバキのiPhoneXsMaxを完全分解修理",
             "channelId": "UCsOQ8NbS2hCLNb2j6YYJRwA",
             "channelName": "熊五郎お兄さんのDIY",
             "thumbnailUrl": "https://i.ytimg.com/vi/jM9Nq1FYr0A/maxresdefault.jpg",
             "publishedAt": "2026-12-20T00:45:27Z",
-            "viewCount": 251462,
-            "viewIncrease": 4908,
-            "likeCount": 4263,
-            "likeIncrease": 34,
+            "viewCount": 252377,
+            "viewIncrease": 915,
+            "likeCount": 4271,
+            "likeIncrease": 8,
             "commentCount": 115,
-            "commentIncrease": 1,
+            "commentIncrease": 0,
             "subscriberCount": 446000,
             "durationSeconds": 1944,
-            "rawScore": 17.0,
-            "normalizedScore": 5.0,
+            "rawScore": 13.1,
+            "normalizedScore": 7.7,
             "genres": [
                 {
                     "slug": "cooking",
@@ -751,29 +505,29 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 94.3,
-                "engagement": 19.8,
-                "subscriberRatio": 51.1,
-                "freshness": 10.3
+                "velocity": 79.2,
+                "engagement": 17.8,
+                "subscriberRatio": 33.3,
+                "freshness": 10.0
             }
         },
         {
-            "rank": 21,
+            "rank": 14,
             "videoId": "yZorgvP4wik",
             "title": "【徹底比較】『イカスミ』はよく料理に使うのになぜ『タコスミ』は使わないのか？高級寿司屋の大将にどちらも捌いてもらいパスタにして比べてみた！#shorts",
             "channelId": "UCg5ZU7dFNu2pmCIBAoaIjAQ",
             "channelName": "とみビデオ",
             "thumbnailUrl": "https://i.ytimg.com/vi/yZorgvP4wik/maxresdefault.jpg",
             "publishedAt": "2026-12-15T09:52:55Z",
-            "viewCount": 3132506,
-            "viewIncrease": 16687,
-            "likeCount": 58612,
-            "likeIncrease": 227,
-            "commentCount": 926,
+            "viewCount": 3135078,
+            "viewIncrease": 2572,
+            "likeCount": 58658,
+            "likeIncrease": 46,
+            "commentCount": 927,
             "commentIncrease": 1,
             "subscriberCount": 1800000,
             "durationSeconds": 179,
-            "rawScore": 12.9,
+            "rawScore": 10.6,
             "normalizedScore": 0.0,
             "genres": [
                 {
@@ -793,10 +547,10 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 112.8,
-                "engagement": 22.3,
-                "subscriberRatio": 49.3,
-                "freshness": 7.0
+                "velocity": 94.9,
+                "engagement": 28.6,
+                "subscriberRatio": 29.6,
+                "freshness": 6.9
             }
         }
     ]
