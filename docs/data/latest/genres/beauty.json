@@ -1,185 +1,77 @@
 {
-    "generatedAt": "2026-12-30T11:16:45.966309588Z",
+    "generatedAt": "2026-12-30T21:40:44.683532852Z",
     "period": "24h",
     "genre": {
         "slug": "beauty",
         "name": "美容",
-        "confidence": 0.2
+        "confidence": 0.3
     },
     "status": "reference",
-    "totalVideos": 15,
-    "totalChannels": 15,
+    "totalVideos": 12,
+    "totalChannels": 12,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "KNDx78Y19k8",
-            "title": "【赤字確定】料理が全部245円!? ギャルが接客してくれる朝まで営業の激安居酒屋が楽しすぎた【大阪 天満】",
-            "channelId": "UCd9a8IyBHIrY2rFunsX4I-w",
-            "channelName": "れいランラン",
-            "thumbnailUrl": "https://i.ytimg.com/vi/KNDx78Y19k8/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:00:21Z",
-            "viewCount": 3045,
-            "viewIncrease": 3045,
-            "likeCount": 209,
-            "likeIncrease": 209,
-            "commentCount": 36,
-            "commentIncrease": 36,
-            "subscriberCount": 267000,
-            "durationSeconds": 913,
-            "rawScore": 99.5,
+            "videoId": "hXXbNkexAbo",
+            "title": "45歳からの足のリセット運動　 #45歳 #美容  #足のエクササイズ",
+            "channelId": "UCPkWokpziGZ9aSSGLbfxisA",
+            "channelName": "あきやま先生 外反母趾・足の痛みのセルフケアと歩行再構築 旧バイタルあきやま",
+            "thumbnailUrl": "https://i.ytimg.com/vi/hXXbNkexAbo/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T21:00:16Z",
+            "viewCount": 339,
+            "viewIncrease": 339,
+            "likeCount": 6,
+            "likeIncrease": 6,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 14100,
+            "durationSeconds": 138,
+            "rawScore": 75.8,
             "normalizedScore": 100.0,
             "genres": [
                 {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.9
-                },
-                {
                     "slug": "beauty",
                     "name": "美容",
+                    "confidence": 0.7
+                },
+                {
+                    "slug": "cooking",
+                    "name": "料理",
                     "confidence": 0.3
                 },
                 {
                     "slug": "vtuber",
                     "name": "VTuber",
                     "confidence": 0.1
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.1
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 73.7,
-                "engagement": 54.5,
-                "subscriberRatio": 51.5,
-                "freshness": 55.3
+                "velocity": 41.3,
+                "engagement": 22.9,
+                "subscriberRatio": 59.6,
+                "freshness": 61.2
             }
         },
         {
             "rank": 2,
-            "videoId": "QSqVU20VvEw",
-            "title": "痛くない歯医者⁉️ #pr #美容 #歯磨き #歯医者 #バズれ",
-            "channelId": "UCZW0ZsZLfOBFfuGEwGeK9EA",
-            "channelName": "美容チャンネル",
-            "thumbnailUrl": "https://i.ytimg.com/vi/QSqVU20VvEw/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:16:47Z",
-            "viewCount": 471,
-            "viewIncrease": 471,
-            "likeCount": 5,
-            "likeIncrease": 5,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 39,
-            "durationSeconds": 78,
-            "rawScore": 90.9,
-            "normalizedScore": 92.9,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 46.0,
-                "engagement": 19.2,
-                "subscriberRatio": 91.8,
-                "freshness": 57.9
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "bDLjvb3n4SE",
-            "title": "お豆腐でつくる 濃厚クリーミーサラダ #簡単レシピ #料理 #レシピ # #detox #cooking",
-            "channelId": "UC9NDyAs52njBeDFCihvQxbg",
-            "channelName": "あい 50代からの食べて整うデトックスレシピ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/bDLjvb3n4SE/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:30:19Z",
-            "viewCount": 421,
-            "viewIncrease": 421,
-            "likeCount": 6,
-            "likeIncrease": 6,
-            "commentCount": 2,
-            "commentIncrease": 2,
-            "subscriberCount": 68,
-            "durationSeconds": 26,
-            "isShort": true,
-            "rawScore": 88.4,
-            "normalizedScore": 85.7,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 44.4,
-                "engagement": 38.0,
-                "subscriberRatio": 90.6,
-                "freshness": 60.1,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "u4OkzXDq6VE",
-            "title": "【Vlog】おばあちゃん家に行く日の午前中Vlog🚅💫 #vlog #冬休み #準備 #grwm #美容 #ご飯 #ばずれ #おすすめにのりたい",
-            "channelId": "UCmKcLkXW0nIG-BTG7RtKbaA",
-            "channelName": "れなの部屋🎧‎𖤐⋆",
-            "thumbnailUrl": "https://i.ytimg.com/vi/u4OkzXDq6VE/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:15:33Z",
-            "viewCount": 745,
-            "viewIncrease": 745,
-            "likeCount": 25,
-            "likeIncrease": 25,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 998,
-            "durationSeconds": 40,
-            "isShort": true,
-            "rawScore": 86.7,
-            "normalizedScore": 78.6,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 52.7,
-                "engagement": 27.7,
-                "subscriberRatio": 96.8,
-                "freshness": 57.6,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 5,
+            "previousRank": 45,
+            "rankChange": 43,
             "videoId": "cMeDsmTCJM0",
             "title": "【2026年ベスコス】今年も美容に300万円以上使った美容オタクの2026年ベスコスTOP10👑みんなのベスコスも教えてね👍 #美容 #コスメ #スキンケア #ベスコス #ベストコスメ",
             "channelId": "UCFlGFBxOCrBbqI0_nCjZLCQ",
             "channelName": "美容オタクのダン",
             "thumbnailUrl": "https://i.ytimg.com/vi/cMeDsmTCJM0/maxresdefault.jpg",
             "publishedAt": "2026-12-30T10:13:54Z",
-            "viewCount": 1615,
-            "viewIncrease": 1615,
-            "likeCount": 71,
-            "likeIncrease": 71,
-            "commentCount": 0,
-            "commentIncrease": 0,
+            "viewCount": 35665,
+            "viewIncrease": 34050,
+            "likeCount": 455,
+            "likeIncrease": 384,
+            "commentCount": 5,
+            "commentIncrease": 5,
             "subscriberCount": 93300,
             "durationSeconds": 109,
-            "rawScore": 86.1,
-            "normalizedScore": 71.4,
+            "rawScore": 64.0,
+            "normalizedScore": 90.9,
             "genres": [
                 {
                     "slug": "beauty",
@@ -193,30 +85,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 64.2,
-                "engagement": 29.8,
-                "subscriberRatio": 56.0,
-                "freshness": 57.4
+                "velocity": 123.1,
+                "engagement": 22.5,
+                "subscriberRatio": 89.1,
+                "freshness": 27.3
             }
         },
         {
-            "rank": 6,
+            "rank": 3,
+            "previousRank": 58,
+            "rankChange": 55,
             "videoId": "P8QXAkcSNXI",
             "title": "【2026年ベスコス】美容液編🎉 3位〜1位を紹介したよ👍 どの美容液もレベル高すぎます👏 #美容液 #おすすめ美容液 #プチプラ美容液 #スキンケア #美容 #ベスコス",
             "channelId": "UCp4ymBfvewsE0I5iP6dMiow",
             "channelName": "美容オタクのタカ",
             "thumbnailUrl": "https://i.ytimg.com/vi/P8QXAkcSNXI/maxresdefault.jpg",
             "publishedAt": "2026-12-30T10:45:26Z",
-            "viewCount": 373,
-            "viewIncrease": 373,
-            "likeCount": 6,
-            "likeIncrease": 6,
+            "viewCount": 7448,
+            "viewIncrease": 7075,
+            "likeCount": 85,
+            "likeIncrease": 79,
             "commentCount": 0,
             "commentIncrease": 0,
             "subscriberCount": 11500,
             "durationSeconds": 66,
-            "rawScore": 80.5,
-            "normalizedScore": 64.3,
+            "rawScore": 59.4,
+            "normalizedScore": 81.8,
             "genres": [
                 {
                     "slug": "beauty",
@@ -225,70 +119,184 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 42.7,
-                "engagement": 22.2,
-                "subscriberRatio": 62.8,
-                "freshness": 63.0
+                "velocity": 99.2,
+                "engagement": 19.5,
+                "subscriberRatio": 94.7,
+                "freshness": 27.8
+            }
+        },
+        {
+            "rank": 4,
+            "videoId": "HfnCXZqD_mM",
+            "title": "できるだけダメージをしない選択肢キラ#渋谷美容室 #美容師 #美容室 #美容 #ブリーチ #ブリーチカラー #カラー #ヘアカラー #ケアブリーチ #bleach #染髮 #漂染髮 #漂髮 #髮型",
+            "channelId": "UCmvECAok7e92u6pDD7o0-Aw",
+            "channelName": "前澤啓太朗 渋谷美容室 ハイトーン ブリーチカラー エフェクトブリーチアンバサダー",
+            "thumbnailUrl": "https://i.ytimg.com/vi/HfnCXZqD_mM/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T11:46:03Z",
+            "viewCount": 1920,
+            "viewIncrease": 1920,
+            "likeCount": 8,
+            "likeIncrease": 8,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 2190,
+            "durationSeconds": 62,
+            "rawScore": 51.7,
+            "normalizedScore": 72.7,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 66.8,
+                "engagement": 12.8,
+                "subscriberRatio": 98.6,
+                "freshness": 29.0
+            }
+        },
+        {
+            "rank": 5,
+            "previousRank": 30,
+            "rankChange": 25,
+            "videoId": "QSqVU20VvEw",
+            "title": "痛くない歯医者⁉️ #pr #美容 #歯磨き #歯医者 #バズれ",
+            "channelId": "UCZW0ZsZLfOBFfuGEwGeK9EA",
+            "channelName": "美容チャンネル",
+            "thumbnailUrl": "https://i.ytimg.com/vi/QSqVU20VvEw/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T10:16:47Z",
+            "viewCount": 1191,
+            "viewIncrease": 720,
+            "likeCount": 17,
+            "likeIncrease": 12,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 41,
+            "durationSeconds": 78,
+            "rawScore": 50.2,
+            "normalizedScore": 63.6,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 64.7,
+                "engagement": 22.4,
+                "subscriberRatio": 96.4,
+                "freshness": 27.3
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "vV8jBpOiy30",
+            "title": "【カット解説】美容師なら一度は悩む、こだわりの強いオーダーを似合わせるカットの考え方",
+            "channelId": "UCf1IcyqMpDSB6SdTijKd2zQ",
+            "channelName": "BELO CHANNEL",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vV8jBpOiy30/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T11:00:04Z",
+            "viewCount": 3874,
+            "viewIncrease": 3874,
+            "likeCount": 15,
+            "likeIncrease": 15,
+            "commentCount": 2,
+            "commentIncrease": 2,
+            "subscriberCount": 77200,
+            "durationSeconds": 1761,
+            "rawScore": 46.1,
+            "normalizedScore": 54.5,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.6
+                },
+                {
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.5
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.4
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 77.4,
+                "engagement": 19.0,
+                "subscriberRatio": 67.5,
+                "freshness": 28.1
             }
         },
         {
             "rank": 7,
-            "videoId": "Hanj2vdKhkM",
-            "title": "今年イチ可愛いを更新した美容day vlog 🪞🍑✨ #美容vlog #社会人の日常 #自分磨き#美容day",
-            "channelId": "UC_adkngN_kUwYMadIZiEYrw",
-            "channelName": "𝐌ちゃん🫧",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Hanj2vdKhkM/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T09:21:01Z",
-            "viewCount": 1253,
-            "viewIncrease": 1253,
-            "likeCount": 113,
-            "likeIncrease": 113,
-            "commentCount": 2,
-            "commentIncrease": 2,
-            "subscriberCount": 13000,
-            "durationSeconds": 39,
+            "videoId": "6VWPJWpMnZk",
+            "title": "748円のブルベ透明感ハイライト‼️ #美容 #コスメ #コスメレビュー #コスメレポ #新作コスメ #セザンヌ #ハイライト #ブルベ #shorts",
+            "channelId": "UCqKxCTSCBhOl8FvkAvua6Qw",
+            "channelName": "めるも【ステマしません⚠️】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/6VWPJWpMnZk/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T12:27:16Z",
+            "viewCount": 6613,
+            "viewIncrease": 6613,
+            "likeCount": 71,
+            "likeIncrease": 71,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 59400,
+            "durationSeconds": 22,
             "isShort": true,
-            "rawScore": 78.1,
-            "normalizedScore": 57.1,
+            "rawScore": 45.9,
+            "normalizedScore": 45.5,
             "genres": [
                 {
                     "slug": "beauty",
                     "name": "美容",
-                    "confidence": 0.6
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 60.4,
-                "engagement": 46.7,
-                "subscriberRatio": 74.6,
-                "freshness": 50.5,
+                "velocity": 85.5,
+                "engagement": 19.3,
+                "subscriberRatio": 76.2,
+                "freshness": 29.9,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 8,
-            "videoId": "6zZC1ivKCyo",
-            "title": "【韓国旅行】明洞で開店した24時間営業のカムジャタン＆チョッパル夜市✨初めての韓国グルメを食べながら2026年のおすすめと視聴者のいってよかった場所を振り返ってみた✌",
-            "channelId": "UCBK3Wn24nSdS8w5hUEuwTzg",
-            "channelName": "はぎたす【韓国ひとり旅】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/6zZC1ivKCyo/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:00:09Z",
-            "viewCount": 476,
-            "viewIncrease": 476,
-            "likeCount": 32,
-            "likeIncrease": 32,
+            "videoId": "22ByhT9hqQA",
+            "title": "垢抜けに白湯がいいっていうけどほんと？ #美容 #垢抜け #白湯",
+            "channelId": "UCvNvK1w-Wbg2uPkV9fXHzig",
+            "channelName": "チャットレディ普及向上委員会(仮)",
+            "thumbnailUrl": "https://i.ytimg.com/vi/22ByhT9hqQA/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T13:00:27Z",
+            "viewCount": 923,
+            "viewIncrease": 923,
+            "likeCount": 5,
+            "likeIncrease": 5,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 24900,
-            "durationSeconds": 1272,
-            "rawScore": 75.4,
-            "normalizedScore": 50.0,
+            "subscriberCount": 856,
+            "durationSeconds": 33,
+            "isShort": true,
+            "rawScore": 44.1,
+            "normalizedScore": 36.4,
             "genres": [
-                {
-                    "slug": "travel",
-                    "name": "旅行",
-                    "confidence": 0.9
-                },
                 {
                     "slug": "beauty",
                     "name": "美容",
@@ -296,292 +304,164 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 46.2,
-                "engagement": 33.0,
-                "subscriberRatio": 57.1,
-                "freshness": 55.3
+                "velocity": 55.9,
+                "engagement": 14.5,
+                "subscriberRatio": 99.1,
+                "freshness": 30.6,
+                "formatAdjustment": 85.0
             }
         },
         {
             "rank": 9,
-            "videoId": "mgEXXK4VFR0",
-            "title": "普段は見られない美容師の世界",
-            "channelId": "UCcryMCRInAcNB4w4FitJVGQ",
-            "channelName": "たかいし商店",
-            "thumbnailUrl": "https://i.ytimg.com/vi/mgEXXK4VFR0/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T09:44:03Z",
-            "viewCount": 597,
-            "viewIncrease": 597,
-            "likeCount": 4,
-            "likeIncrease": 4,
+            "videoId": "qkoV9fqcnG0",
+            "title": "勉強時間を減らして 効率を2倍にする方法",
+            "channelId": "UCdgvsIB78HEcsO55TbVWXgA",
+            "channelName": "40才からの女性向け副業・複業TV",
+            "thumbnailUrl": "https://i.ytimg.com/vi/qkoV9fqcnG0/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T13:00:15Z",
+            "viewCount": 891,
+            "viewIncrease": 891,
+            "likeCount": 2,
+            "likeIncrease": 2,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 1050,
-            "durationSeconds": 59,
+            "subscriberCount": 137,
+            "durationSeconds": 39,
             "isShort": true,
-            "rawScore": 72.0,
-            "normalizedScore": 42.9,
+            "rawScore": 42.5,
+            "normalizedScore": 27.3,
             "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.9
-                },
                 {
                     "slug": "cooking",
                     "name": "料理",
                     "confidence": 0.3
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 49.5,
-                "engagement": 16.0,
-                "subscriberRatio": 93.9,
-                "freshness": 53.2,
+                "velocity": 55.3,
+                "engagement": 9.2,
+                "subscriberRatio": 98.7,
+                "freshness": 30.6,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 10,
-            "videoId": "GmP79Xmbws0",
-            "title": "現役エンジニアが1年使ってマジで残ったガジェットBEST6【2026年ベストバイ】#shorts",
-            "channelId": "UCInOnD5JQX9wno4Z7-wig-w",
-            "channelName": "adachin dev / ガジェット系エンジニア",
-            "thumbnailUrl": "https://i.ytimg.com/vi/GmP79Xmbws0/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:00:04Z",
-            "viewCount": 201,
-            "viewIncrease": 201,
-            "likeCount": 2,
-            "likeIncrease": 2,
+            "videoId": "hrBxY94vxkw",
+            "title": "おすすめの化粧水を教えてください #美容 #anua",
+            "channelId": "UCoiC8Vv7osLMf5gUjxa8BIQ",
+            "channelName": "つちやの日常",
+            "thumbnailUrl": "https://i.ytimg.com/vi/hrBxY94vxkw/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T11:00:20Z",
+            "viewCount": 854,
+            "viewIncrease": 854,
+            "likeCount": 3,
+            "likeIncrease": 3,
             "commentCount": 1,
             "commentIncrease": 1,
-            "subscriberCount": 1520,
-            "durationSeconds": 41,
+            "subscriberCount": 54,
+            "durationSeconds": 24,
             "isShort": true,
-            "rawScore": 69.5,
-            "normalizedScore": 35.7,
+            "rawScore": 41.8,
+            "normalizedScore": 18.2,
             "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
                 {
                     "slug": "beauty",
                     "name": "美容",
-                    "confidence": 0.3
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 34.0,
-                "engagement": 35.7,
-                "subscriberRatio": 78.0,
-                "freshness": 55.3,
+                "velocity": 54.7,
+                "engagement": 21.8,
+                "subscriberRatio": 98.3,
+                "freshness": 28.1,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 11,
-            "videoId": "JLiDBg4KWmY",
-            "title": "【ポーチの中身】美容クリニックスタッフのポーチの中身は？💖#whatsinmypouch",
-            "channelId": "UCLOMP78vG9oA0v87BOg8Tbw",
-            "channelName": "【公式】品川美容外科 / 品川スキンクリニック",
-            "thumbnailUrl": "https://i.ytimg.com/vi/JLiDBg4KWmY/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T09:30:27Z",
-            "viewCount": 848,
-            "viewIncrease": 848,
-            "likeCount": 4,
-            "likeIncrease": 4,
+            "videoId": "ntq1zxOjWu0",
+            "title": "【新発売】1日中うるツヤ🍮プリンクリーム #美容 #shorts",
+            "channelId": "UCUQEhBGHqM6MtRrj0iYojBA",
+            "channelName": "えりいめいくERIImakeup",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ntq1zxOjWu0/maxresdefault.jpg",
+            "publishedAt": "2026-12-30T10:03:28Z",
+            "viewCount": 1091,
+            "viewIncrease": 1091,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 5270,
-            "durationSeconds": 25,
+            "subscriberCount": 250,
+            "durationSeconds": 44,
             "isShort": true,
-            "rawScore": 65.0,
-            "normalizedScore": 28.6,
+            "rawScore": 36.7,
+            "normalizedScore": 9.1,
             "genres": [
                 {
                     "slug": "beauty",
                     "name": "美容",
-                    "confidence": 0.99
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
+                    "confidence": 0.4
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 54.6,
-                "engagement": 13.6,
-                "subscriberRatio": 80.2,
-                "freshness": 51.5,
+                "velocity": 58.3,
+                "engagement": 0.0,
+                "subscriberRatio": 100.9,
+                "freshness": 27.1,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 12,
-            "videoId": "Q7yTmmixLWQ",
-            "title": "【大人ショートボブ】 #40代ショート #50代ショートヘア #美容師 #銀座美容室",
-            "channelId": "UCX1ZYJVgjWx1LzEGZp6yfxQ",
-            "channelName": "にっしー　ショート銀座美容師",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Q7yTmmixLWQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T09:54:26Z",
-            "viewCount": 927,
-            "viewIncrease": 927,
-            "likeCount": 7,
-            "likeIncrease": 7,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 23900,
-            "durationSeconds": 39,
+            "videoId": "aDLrWWiWKZI",
+            "title": "侍への転職クエスト 畳斬り試験が難しすぎた #shorts",
+            "channelId": "UCN3E1qdm7F2wpwyeDV6wd4Q",
+            "channelName": "ホワイトエンジニア",
+            "thumbnailUrl": "https://i.ytimg.com/vi/aDLrWWiWKZI/maxresdefault.jpg",
+            "publishedAt": "2026-12-26T09:00:10Z",
+            "viewCount": 4905408,
+            "viewIncrease": 4905408,
+            "likeCount": 52713,
+            "likeIncrease": 52713,
+            "commentCount": 524,
+            "commentIncrease": 524,
+            "subscriberCount": 12200,
+            "durationSeconds": 33,
             "isShort": true,
-            "rawScore": 63.7,
-            "normalizedScore": 21.4,
+            "rawScore": 30.1,
+            "normalizedScore": 0.0,
             "genres": [
+                {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.3
+                },
                 {
                     "slug": "beauty",
                     "name": "美容",
-                    "confidence": 0.6
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 55.9,
-                "engagement": 16.8,
-                "subscriberRatio": 64.7,
-                "freshness": 54.5,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "oaOjzpRXwbg",
-            "title": "ワインディング🌀 #winding #wd #美容学生 #perm #fyp",
-            "channelId": "UCVrjY8b4YK2RC6d9iruKh6A",
-            "channelName": "はやと【美容学生】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/oaOjzpRXwbg/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T11:00:16Z",
-            "viewCount": 171,
-            "viewIncrease": 171,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 438,
-            "durationSeconds": 21,
-            "isShort": true,
-            "rawScore": 63.6,
-            "normalizedScore": 14.3,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.6
+                    "confidence": 0.3
                 },
                 {
                     "slug": "gaming",
                     "name": "ゲーム",
-                    "confidence": 0.3
+                    "confidence": 0.2
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 31.8,
-                "engagement": 0.0,
-                "subscriberRatio": 80.8,
-                "freshness": 66.4,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 14,
-            "videoId": "1EK-iYssY2k",
-            "title": "スポーツドリンクは飲まないのが正解な理由",
-            "channelId": "UCdzXXjd28tQJ2cwnJKquiqg",
-            "channelName": "北條元治 | 形成外科医・肌の再生医療の専門家",
-            "thumbnailUrl": "https://i.ytimg.com/vi/1EK-iYssY2k/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:00:32Z",
-            "viewCount": 1381,
-            "viewIncrease": 1381,
-            "likeCount": 36,
-            "likeIncrease": 36,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 394000,
-            "durationSeconds": 56,
-            "isShort": true,
-            "rawScore": 59.5,
-            "normalizedScore": 7.1,
-            "genres": [
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 61.9,
-                "engagement": 25.8,
-                "subscriberRatio": 38.9,
-                "freshness": 55.3,
-                "formatAdjustment": 85.0
-            }
-        },
-        {
-            "rank": 15,
-            "videoId": "sqDgrZPUr8I",
-            "title": "美容外科医が、自分のたるみにやる治療／やらない治療 #shorts",
-            "channelId": "UCmXExRXKu0ysEzq_TgcXh4w",
-            "channelName": "【整形】美人製造機 Dr.あきよし / PIONE BEAUTY CLINIC",
-            "thumbnailUrl": "https://i.ytimg.com/vi/sqDgrZPUr8I/maxresdefault.jpg",
-            "publishedAt": "2026-12-30T10:00:18Z",
-            "viewCount": 281,
-            "viewIncrease": 281,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 40800,
-            "durationSeconds": 45,
-            "isShort": true,
-            "rawScore": 39.9,
-            "normalizedScore": 0.0,
-            "genres": [
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.9
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "vtuber",
-                    "name": "VTuber",
-                    "confidence": 0.1
-                },
-                {
-                    "slug": "entertainment",
-                    "name": "エンタメ",
-                    "confidence": 0.1
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 38.6,
-                "engagement": 0.0,
-                "subscriberRatio": 46.1,
-                "freshness": 55.3,
+                "velocity": 185.9,
+                "engagement": 21.5,
+                "subscriberRatio": 165.1,
+                "freshness": 9.5,
                 "formatAdjustment": 85.0
             }
         }
