@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2027-01-01T11:51:46.898957703Z",
+    "generatedAt": "2027-01-01T21:50:14.151470476Z",
     "period": "24h",
     "genre": {
         "slug": "gadgets",
@@ -7,61 +7,152 @@
         "confidence": 0.3
     },
     "status": "reference",
-    "totalVideos": 13,
-    "totalChannels": 13,
+    "totalVideos": 18,
+    "totalChannels": 18,
     "ranking": [
         {
             "rank": 1,
-            "videoId": "ijdQo8SLqQs",
-            "title": "買ったのに紹介できてないガジェットが30個以上あった…",
-            "channelId": "UCNWkegV-SghRbD5qGbYBvkQ",
-            "channelName": "なちブTV",
-            "thumbnailUrl": "https://i.ytimg.com/vi/ijdQo8SLqQs/maxresdefault.jpg",
-            "publishedAt": "2027-01-01T10:00:01Z",
-            "viewCount": 4920,
-            "viewIncrease": 4920,
-            "likeCount": 166,
-            "likeIncrease": 166,
-            "commentCount": 32,
-            "commentIncrease": 32,
-            "subscriberCount": 40300,
-            "durationSeconds": 26,
+            "videoId": "oTCcASAQL5w",
+            "title": "#考古学#スピリチュアル#伝説 #料理 #スマホ",
+            "channelId": "UCjs82NzArwwpqZUUsDQ47-A",
+            "channelName": "ひも",
+            "thumbnailUrl": "https://i.ytimg.com/vi/oTCcASAQL5w/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T20:37:32Z",
+            "viewCount": 663,
+            "viewIncrease": 663,
+            "likeCount": 4,
+            "likeIncrease": 4,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 25,
+            "durationSeconds": 57,
             "isShort": true,
-            "rawScore": 88.5,
+            "rawScore": 76.9,
             "normalizedScore": 100.0,
             "genres": [
                 {
+                    "slug": "cooking",
+                    "name": "料理",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                },
+                {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.7
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 81.0,
-                "engagement": 46.0,
-                "subscriberRatio": 77.2,
-                "freshness": 51.0,
+                "velocity": 51.0,
+                "engagement": 15.2,
+                "subscriberRatio": 95.5,
+                "freshness": 55.9,
                 "formatAdjustment": 85.0
             }
         },
         {
             "rank": 2,
+            "videoId": "4QxzJvZGwk4",
+            "title": "ボールスポーツクイズ: スポーツで使うボール、名前を全部言えますか??",
+            "channelId": "UC74CclrFyssTa3ubFsTgAWQ",
+            "channelName": "コージートリビア研究所",
+            "thumbnailUrl": "https://i.ytimg.com/vi/4QxzJvZGwk4/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T21:06:54Z",
+            "viewCount": 23,
+            "viewIncrease": 23,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 27,
+            "durationSeconds": 89,
+            "rawScore": 57.9,
+            "normalizedScore": 94.1,
+            "genres": [
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 10.2,
+                "engagement": 26.1,
+                "subscriberRatio": 59.1,
+                "freshness": 60.7
+            }
+        },
+        {
+            "rank": 3,
+            "videoId": "c_41n-E-s-s",
+            "title": "高校生が買える2万円以下のガジェット5選！",
+            "channelId": "UCk0kVxH1A6dw4S888K43xhA",
+            "channelName": "シンきちのガジェット紹介",
+            "thumbnailUrl": "https://i.ytimg.com/vi/c_41n-E-s-s/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T13:52:38Z",
+            "viewCount": 3866,
+            "viewIncrease": 3866,
+            "likeCount": 77,
+            "likeIncrease": 77,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 52600,
+            "durationSeconds": 66,
+            "rawScore": 54.8,
+            "normalizedScore": 88.2,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.9
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 77.3,
+                "engagement": 23.8,
+                "subscriberRatio": 71.7,
+                "freshness": 31.7
+            }
+        },
+        {
+            "rank": 4,
+            "previousRank": 29,
+            "rankChange": 25,
             "videoId": "04z1RRZ_rDM",
             "title": "BEST BUY ガジェット【5〜1位】",
             "channelId": "UCVvqoI4PBL2Yk2HmnGcrsvw",
             "channelName": "佐藤 篤 / 爆買いデザイナー",
             "thumbnailUrl": "https://i.ytimg.com/vi/04z1RRZ_rDM/maxresdefault.jpg",
             "publishedAt": "2027-01-01T10:59:29Z",
-            "viewCount": 430,
-            "viewIncrease": 430,
-            "likeCount": 2,
-            "likeIncrease": 2,
+            "viewCount": 1373,
+            "viewIncrease": 943,
+            "likeCount": 6,
+            "likeIncrease": 4,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 217,
+            "subscriberCount": 219,
             "durationSeconds": 67,
-            "rawScore": 88.0,
-            "normalizedScore": 91.7,
+            "rawScore": 50.7,
+            "normalizedScore": 82.4,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -75,112 +166,190 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 44.7,
-                "engagement": 13.5,
-                "subscriberRatio": 90.8,
-                "freshness": 59.1
-            }
-        },
-        {
-            "rank": 3,
-            "videoId": "3jGtCyVi3D4",
-            "title": "人生を変えたベストバイ💸 #ガジェット #買ってよかったもの",
-            "channelId": "UCoPVK_6JUE_5Jacxnz1fKgw",
-            "channelName": "すなお / ガジェットってなんなん",
-            "thumbnailUrl": "https://i.ytimg.com/vi/3jGtCyVi3D4/maxresdefault.jpg",
-            "publishedAt": "2027-01-01T09:28:10Z",
-            "viewCount": 744,
-            "viewIncrease": 744,
-            "likeCount": 8,
-            "likeIncrease": 8,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 1380,
-            "durationSeconds": 104,
-            "rawScore": 78.9,
-            "normalizedScore": 83.3,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.99
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 52.7,
-                "engagement": 19.3,
-                "subscriberRatio": 93.3,
-                "freshness": 47.8
-            }
-        },
-        {
-            "rank": 4,
-            "videoId": "IaLQ1T0xgTU",
-            "title": "【有益】正月休みで元を取れたAmazon純正ガジェットあげてけｗ #shorts",
-            "channelId": "UC7j3tjAJ0lPpHADZUnXDD_Q",
-            "channelName": "ガチ買いスレ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/IaLQ1T0xgTU/maxresdefault.jpg",
-            "publishedAt": "2027-01-01T09:00:24Z",
-            "viewCount": 837,
-            "viewIncrease": 837,
-            "likeCount": 6,
-            "likeIncrease": 6,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 47,
-            "durationSeconds": 32,
-            "isShort": true,
-            "rawScore": 65.2,
-            "normalizedScore": 75.0,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.5
-                },
-                {
-                    "slug": "cooking",
-                    "name": "料理",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "beauty",
-                    "name": "美容",
-                    "confidence": 0.3
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 54.4,
-                "engagement": 16.4,
-                "subscriberRatio": 98.1,
-                "freshness": 45.4,
-                "formatAdjustment": 85.0
+                "velocity": 69.3,
+                "engagement": 13.0,
+                "subscriberRatio": 99.4,
+                "freshness": 27.9
             }
         },
         {
             "rank": 5,
+            "videoId": "vaopV8PNf5E",
+            "title": "写真太り #口腔内写真 #美容 #歯科医師 #インプラント",
+            "channelId": "UCI84QtMxip_0h9yTVDAuXxw",
+            "channelName": "Dr.Tsunoda",
+            "thumbnailUrl": "https://i.ytimg.com/vi/vaopV8PNf5E/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T15:35:19Z",
+            "viewCount": 1247,
+            "viewIncrease": 1247,
+            "likeCount": 1,
+            "likeIncrease": 1,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 935,
+            "durationSeconds": 31,
+            "isShort": true,
+            "rawScore": 49.6,
+            "normalizedScore": 76.5,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 60.3,
+                "engagement": 4.6,
+                "subscriberRatio": 102.4,
+                "freshness": 34.9,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 6,
+            "videoId": "k9s2bSO-hAA",
+            "title": "ドンキ行ったら990円のパウダー買ってきて‼️ #美容 #コスメ #コスメレビュー #メイク #コスメレポ #ドンキ購入品 #スクールメイク #プチプラコスメ #shorts",
+            "channelId": "UCqKxCTSCBhOl8FvkAvua6Qw",
+            "channelName": "めるも【ステマしません⚠️】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/k9s2bSO-hAA/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T12:00:31Z",
+            "viewCount": 12111,
+            "viewIncrease": 12111,
+            "likeCount": 149,
+            "likeIncrease": 149,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 59500,
+            "durationSeconds": 22,
+            "isShort": true,
+            "rawScore": 48.9,
+            "normalizedScore": 70.6,
+            "genres": [
+                {
+                    "slug": "beauty",
+                    "name": "美容",
+                    "confidence": 0.99
+                },
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 94.6,
+                "engagement": 20.2,
+                "subscriberRatio": 82.7,
+                "freshness": 29.1,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 7,
+            "videoId": "wPb1Aii9vwI",
+            "title": "2026年祭後のお買い物#ワイヤレスイヤホン #ハードオフ #ガジェット",
+            "channelId": "UC60Gj9DwM7dKo9TBifEOb3A",
+            "channelName": "tikiラーメン",
+            "thumbnailUrl": "https://i.ytimg.com/vi/wPb1Aii9vwI/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T13:41:42Z",
+            "viewCount": 1081,
+            "viewIncrease": 1081,
+            "likeCount": 8,
+            "likeIncrease": 8,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 73,
+            "durationSeconds": 31,
+            "isShort": true,
+            "rawScore": 46.9,
+            "normalizedScore": 64.7,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "vtuber",
+                    "name": "VTuber",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "entertainment",
+                    "name": "エンタメ",
+                    "confidence": 0.3
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 58.2,
+                "engagement": 16.6,
+                "subscriberRatio": 100.8,
+                "freshness": 31.4,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 8,
+            "videoId": "gt1ZJvC4SCM",
+            "title": "Amazonで見つけたドイツ製EDCガジェット15選！この価格とは思えない驚きのアイテム【2027年版】",
+            "channelId": "UCfvJkOmVM1OKDN0aR8E-jHw",
+            "channelName": "Covert Survival JA",
+            "thumbnailUrl": "https://i.ytimg.com/vi/gt1ZJvC4SCM/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T11:00:15Z",
+            "viewCount": 1372,
+            "viewIncrease": 1372,
+            "likeCount": 7,
+            "likeIncrease": 7,
+            "commentCount": 1,
+            "commentIncrease": 1,
+            "subscriberCount": 10600,
+            "durationSeconds": 872,
+            "rawScore": 45.2,
+            "normalizedScore": 58.8,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.8
+                },
+                {
+                    "slug": "sports",
+                    "name": "スポーツ",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 61.8,
+                "engagement": 22.1,
+                "subscriberRatio": 77.8,
+                "freshness": 27.9
+            }
+        },
+        {
+            "rank": 9,
             "videoId": "1RTsnnjufXc",
             "title": "【デスク周りガジェット】結局使ってるじゃん！ロジクール3選",
             "channelId": "UCArUs4OojbGjqXprBBaHHxw",
             "channelName": "GoodsPress公式チャンネル",
             "thumbnailUrl": "https://i.ytimg.com/vi/1RTsnnjufXc/maxresdefault.jpg",
             "publishedAt": "2027-01-01T11:00:11Z",
-            "viewCount": 429,
-            "viewIncrease": 429,
-            "likeCount": 1,
-            "likeIncrease": 1,
+            "viewCount": 3046,
+            "viewIncrease": 2617,
+            "likeCount": 8,
+            "likeIncrease": 7,
             "commentCount": 0,
             "commentIncrease": 0,
             "subscriberCount": 13900,
             "durationSeconds": 48,
             "isShort": true,
-            "rawScore": 58.6,
-            "normalizedScore": 66.7,
+            "rawScore": 41.9,
+            "normalizedScore": 52.9,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -189,71 +358,66 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 44.7,
-                "engagement": 9.4,
-                "subscriberRatio": 62.3,
-                "freshness": 59.2,
+                "velocity": 84.7,
+                "engagement": 10.2,
+                "subscriberRatio": 81.9,
+                "freshness": 27.9,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 6,
-            "videoId": "2Z8E-CLgE54",
-            "title": "【2027年初売り】1月2日から狙えるガジェット福袋3選！開店前の整理券に注意 #Shorts",
-            "channelId": "UCRXd222Ph1cHE8Mj5Va-UPw",
-            "channelName": "俺の本気ガジェット【俺ガジェ】",
-            "thumbnailUrl": "https://i.ytimg.com/vi/2Z8E-CLgE54/maxresdefault.jpg",
-            "publishedAt": "2027-01-01T11:00:16Z",
-            "viewCount": 151,
-            "viewIncrease": 151,
-            "likeCount": 0,
-            "likeIncrease": 0,
+            "rank": 10,
+            "videoId": "PAp3QshX2po",
+            "title": "芝刈りロボがその場で回る Airseekers ARANIX #ガジェット",
+            "channelId": "UCoim1_DZpE-s_O_uwFj4OuA",
+            "channelName": "Gadget Terminal",
+            "thumbnailUrl": "https://i.ytimg.com/vi/PAp3QshX2po/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T12:00:32Z",
+            "viewCount": 921,
+            "viewIncrease": 921,
+            "likeCount": 1,
+            "likeIncrease": 1,
             "commentCount": 0,
             "commentIncrease": 0,
-            "subscriberCount": 7,
-            "durationSeconds": 31,
+            "subscriberCount": 106,
+            "durationSeconds": 13,
             "isShort": true,
-            "rawScore": 55.2,
-            "normalizedScore": 58.3,
+            "rawScore": 39.7,
+            "normalizedScore": 47.1,
             "genres": [
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.9
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
+                    "confidence": 0.99
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 30.2,
-                "engagement": 0.0,
-                "subscriberRatio": 79.5,
-                "freshness": 59.2,
+                "velocity": 55.8,
+                "engagement": 5.7,
+                "subscriberRatio": 99.1,
+                "freshness": 29.1,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 7,
+            "rank": 11,
             "videoId": "rxjtrDC5rfw",
             "title": "心臓に悪い!!スマホキャッチで予想外の爆笑ハプニング🤣",
             "channelId": "UCpINXzgnom9unyFKq2u7aQg",
             "channelName": "にちじょう通信",
             "thumbnailUrl": "https://i.ytimg.com/vi/rxjtrDC5rfw/maxresdefault.jpg",
             "publishedAt": "2026-12-31T08:33:48Z",
-            "viewCount": 2940911,
-            "viewIncrease": 2940911,
-            "likeCount": 18440,
-            "likeIncrease": 18440,
-            "commentCount": 186,
-            "commentIncrease": 186,
-            "subscriberCount": 395000,
+            "viewCount": 3364802,
+            "viewIncrease": 423891,
+            "likeCount": 20220,
+            "likeIncrease": 1780,
+            "commentCount": 199,
+            "commentIncrease": 13,
+            "subscriberCount": 396000,
             "durationSeconds": 24,
             "isShort": true,
-            "rawScore": 49.8,
-            "normalizedScore": 50.0,
+            "rawScore": 37.5,
+            "normalizedScore": 41.2,
             "genres": [
                 {
                     "slug": "sports",
@@ -277,40 +441,55 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 178.1,
-                "engagement": 16.9,
-                "subscriberRatio": 121.8,
-                "freshness": 18.5,
+                "velocity": 162.0,
+                "engagement": 13.6,
+                "subscriberRatio": 100.7,
+                "freshness": 16.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 8,
-            "videoId": "RTECaObptYQ",
-            "title": "モンストカウントダウン 2026⇒2027 -ENCORE-【モンスト公式】",
-            "channelId": "UCd9BXPj-KcMTh0HiB-Vlb8A",
-            "channelName": "モンスト（モンスターストライク）公式",
-            "thumbnailUrl": "https://i.ytimg.com/vi/RTECaObptYQ/maxresdefault.jpg",
-            "publishedAt": "2026-12-31T15:25:11Z",
-            "viewCount": 599689,
-            "viewIncrease": 13877,
-            "likeCount": 2793,
-            "likeIncrease": 59,
-            "commentCount": 20,
-            "commentIncrease": 6,
-            "subscriberCount": 1590000,
-            "durationSeconds": 7458,
-            "rawScore": 37.6,
-            "normalizedScore": 41.7,
+            "rank": 12,
+            "videoId": "3XSMIuhhPSY",
+            "title": "ちるるのAI | AIニュース解説 | 2027.01.01",
+            "channelId": "UCCrIRPEPbTti4qe2OsGg07g",
+            "channelName": "chiruruAI ちるるAI",
+            "thumbnailUrl": "https://i.ytimg.com/vi/3XSMIuhhPSY/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T15:27:15Z",
+            "viewCount": 105,
+            "viewIncrease": 105,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 156,
+            "durationSeconds": 11715,
+            "rawScore": 35.0,
+            "normalizedScore": 35.3,
             "genres": [
                 {
-                    "slug": "gaming",
-                    "name": "ゲーム",
-                    "confidence": 0.3
+                    "slug": "learning",
+                    "name": "学習・情報",
+                    "confidence": 0.8
                 },
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
+                    "confidence": 0.3
+                },
+                {
+                    "slug": "gaming",
+                    "name": "ゲーム",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                },
+                {
+                    "slug": "beauty",
+                    "name": "美容",
                     "confidence": 0.2
                 },
                 {
@@ -320,31 +499,104 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 110.5,
-                "engagement": 19.0,
-                "subscriberRatio": 48.6,
-                "freshness": 21.1
+                "velocity": 25.6,
+                "engagement": 0.0,
+                "subscriberRatio": 75.5,
+                "freshness": 34.6
             }
         },
         {
-            "rank": 9,
+            "rank": 13,
+            "videoId": "UTGYlZdzFow",
+            "title": "【新春セール】厳選ガジェット・家電3選！ #Shorts #ガジェット #楽天市場 #お得情報",
+            "channelId": "UCLN9NDzbfapSUwOAmizOtJg",
+            "channelName": "ガジェット・家電お得速報ラボ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/UTGYlZdzFow/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T12:10:17Z",
+            "viewCount": 438,
+            "viewIncrease": 438,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 0,
+            "durationSeconds": 35,
+            "isShort": true,
+            "rawScore": 33.9,
+            "normalizedScore": 29.4,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.6
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 45.0,
+                "engagement": 0.0,
+                "subscriberRatio": 91.0,
+                "freshness": 29.3,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 14,
+            "videoId": "2Z8E-CLgE54",
+            "title": "【2027年初売り】1月2日から狙えるガジェット福袋3選！開店前の整理券に注意 #Shorts",
+            "channelId": "UCRXd222Ph1cHE8Mj5Va-UPw",
+            "channelName": "俺の本気ガジェット【俺ガジェ】",
+            "thumbnailUrl": "https://i.ytimg.com/vi/2Z8E-CLgE54/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T11:00:16Z",
+            "viewCount": 269,
+            "viewIncrease": 118,
+            "likeCount": 0,
+            "likeIncrease": 0,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 7,
+            "durationSeconds": 31,
+            "isShort": true,
+            "rawScore": 27.4,
+            "normalizedScore": 23.5,
+            "genres": [
+                {
+                    "slug": "gadgets",
+                    "name": "ガジェット",
+                    "confidence": 0.9
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.2
+                }
+            ],
+            "scoreBreakdown": {
+                "velocity": 38.8,
+                "engagement": 0.0,
+                "subscriberRatio": 76.8,
+                "freshness": 27.9,
+                "formatAdjustment": 85.0
+            }
+        },
+        {
+            "rank": 15,
             "videoId": "70S437hwkVs",
             "title": "Behen के सामने खुल गई पोल! 😱 Worst Gadget Purchase Ever 🤦‍♂️#shorts",
             "channelId": "UCglXlpWjIi95auM3umWWLdw",
             "channelName": "Tech Master",
             "thumbnailUrl": "https://i.ytimg.com/vi/70S437hwkVs/maxresdefault.jpg",
             "publishedAt": "2026-12-29T14:04:27Z",
-            "viewCount": 12864468,
-            "viewIncrease": 747873,
-            "likeCount": 148718,
-            "likeIncrease": 7667,
-            "commentCount": 389,
-            "commentIncrease": 6,
+            "viewCount": 13613006,
+            "viewIncrease": 748538,
+            "likeCount": 155865,
+            "likeIncrease": 7147,
+            "commentCount": 399,
+            "commentIncrease": 10,
             "subscriberCount": 37700000,
             "durationSeconds": 56,
             "isShort": true,
-            "rawScore": 24.8,
-            "normalizedScore": 33.3,
+            "rawScore": 23.2,
+            "normalizedScore": 17.6,
             "genres": [
                 {
                     "slug": "gadgets",
@@ -353,72 +605,72 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 171.1,
-                "engagement": 19.1,
+                "velocity": 170.6,
+                "engagement": 18.8,
                 "subscriberRatio": 57.5,
-                "freshness": 11.8,
+                "freshness": 11.1,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 10,
-            "videoId": "y7UwhcCwc78",
-            "title": "妖精を撮るため本気すぎる両親",
-            "channelId": "UCFCR_ig310HyNvEQE46PBbw",
-            "channelName": "隠れ家クリップ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/y7UwhcCwc78/maxresdefault.jpg",
-            "publishedAt": "2026-12-26T13:12:04Z",
-            "viewCount": 3873463,
-            "viewIncrease": 128527,
-            "likeCount": 74346,
-            "likeIncrease": 2497,
-            "commentCount": 152,
-            "commentIncrease": 2,
-            "subscriberCount": 14600,
-            "durationSeconds": 31,
+            "rank": 16,
+            "videoId": "Qll0Efe8Dj8",
+            "title": "ワイヤレスイヤホンあるある #あるある #日常 #通勤 #登校 #ガジェット",
+            "channelId": "UCYVJj_gh1wpBGSrPKEB3gHQ",
+            "channelName": "みふゆん平田深冬",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Qll0Efe8Dj8/maxresdefault.jpg",
+            "publishedAt": "2027-01-01T11:00:35Z",
+            "viewCount": 64,
+            "viewIncrease": 53,
+            "likeCount": 2,
+            "likeIncrease": 2,
+            "commentCount": 0,
+            "commentIncrease": 0,
+            "subscriberCount": 18900,
+            "durationSeconds": 18,
             "isShort": true,
-            "rawScore": 20.6,
-            "normalizedScore": 25.0,
+            "rawScore": 22.1,
+            "normalizedScore": 11.8,
             "genres": [
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.2
-                },
                 {
                     "slug": "gadgets",
                     "name": "ガジェット",
-                    "confidence": 0.2
+                    "confidence": 0.4
+                },
+                {
+                    "slug": "music",
+                    "name": "音楽",
+                    "confidence": 0.3
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 144.3,
-                "engagement": 24.0,
-                "subscriberRatio": 123.6,
-                "freshness": 8.3,
+                "velocity": 28.0,
+                "engagement": 28.6,
+                "subscriberRatio": 36.6,
+                "freshness": 27.9,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 11,
+            "rank": 17,
             "videoId": "odTBzm6GEhc",
             "title": "【悲報】iPhone Duo、1ヶ月で折り目がとんでもない事に… #shorts",
             "channelId": "UChycbecV_RjNwEmNbGyxKVw",
             "channelName": "ぶんそあ",
             "thumbnailUrl": "https://i.ytimg.com/vi/odTBzm6GEhc/maxresdefault.jpg",
             "publishedAt": "2026-12-24T09:55:04Z",
-            "viewCount": 667393,
-            "viewIncrease": 4280,
-            "sevenDayViewIncrease": 491328,
-            "likeCount": 6725,
-            "likeIncrease": 34,
-            "commentCount": 379,
-            "commentIncrease": 0,
+            "viewCount": 670869,
+            "viewIncrease": 3476,
+            "sevenDayViewIncrease": 300828,
+            "likeCount": 6742,
+            "likeIncrease": 17,
+            "commentCount": 380,
+            "commentIncrease": 1,
             "subscriberCount": 54600,
             "durationSeconds": 32,
             "isShort": true,
-            "rawScore": 19.6,
-            "normalizedScore": 16.7,
+            "rawScore": 19.0,
+            "normalizedScore": 5.9,
             "genres": [
                 {
                     "slug": "learning",
@@ -432,32 +684,32 @@
                 }
             ],
             "scoreBreakdown": {
-                "velocity": 92.6,
-                "engagement": 17.1,
-                "subscriberRatio": 72.4,
-                "freshness": 7.1,
+                "velocity": 89.0,
+                "engagement": 18.5,
+                "subscriberRatio": 70.1,
+                "freshness": 7.0,
                 "sevenDayVelocity": 10.0,
                 "formatAdjustment": 85.0
             }
         },
         {
-            "rank": 12,
+            "rank": 18,
             "videoId": "6HK3ZYF6pVU",
             "title": "無断転載されているので通報したら問題なしとのことでした😭",
             "channelId": "UCiBXkgUQ5rWeNehXsMimYRg",
             "channelName": "和田【Retro Games】",
             "thumbnailUrl": "https://i.ytimg.com/vi/6HK3ZYF6pVU/maxresdefault.jpg",
             "publishedAt": "2026-12-27T09:00:11Z",
-            "viewCount": 311906,
-            "viewIncrease": 4112,
-            "likeCount": 7840,
-            "likeIncrease": 101,
-            "commentCount": 404,
-            "commentIncrease": 6,
+            "viewCount": 316122,
+            "viewIncrease": 4216,
+            "likeCount": 7921,
+            "likeIncrease": 81,
+            "commentCount": 407,
+            "commentIncrease": 3,
             "subscriberCount": 294000,
             "durationSeconds": 112,
-            "rawScore": 16.3,
-            "normalizedScore": 8.3,
+            "rawScore": 15.3,
+            "normalizedScore": 0.0,
             "genres": [
                 {
                     "slug": "gaming",
@@ -472,48 +724,9 @@
             ],
             "scoreBreakdown": {
                 "velocity": 92.0,
-                "engagement": 36.4,
-                "subscriberRatio": 53.7,
-                "freshness": 8.9
-            }
-        },
-        {
-            "rank": 13,
-            "videoId": "Qll0Efe8Dj8",
-            "title": "ワイヤレスイヤホンあるある #あるある #日常 #通勤 #登校 #ガジェット",
-            "channelId": "UCYVJj_gh1wpBGSrPKEB3gHQ",
-            "channelName": "みふゆん平田深冬",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Qll0Efe8Dj8/maxresdefault.jpg",
-            "publishedAt": "2027-01-01T11:00:35Z",
-            "viewCount": 11,
-            "viewIncrease": 11,
-            "likeCount": 0,
-            "likeIncrease": 0,
-            "commentCount": 0,
-            "commentIncrease": 0,
-            "subscriberCount": 18900,
-            "durationSeconds": 18,
-            "isShort": true,
-            "rawScore": 13.4,
-            "normalizedScore": 0.0,
-            "genres": [
-                {
-                    "slug": "gadgets",
-                    "name": "ガジェット",
-                    "confidence": 0.4
-                },
-                {
-                    "slug": "music",
-                    "name": "音楽",
-                    "confidence": 0.3
-                }
-            ],
-            "scoreBreakdown": {
-                "velocity": 5.7,
-                "engagement": 0.0,
-                "subscriberRatio": 20.8,
-                "freshness": 59.2,
-                "formatAdjustment": 85.0
+                "engagement": 31.4,
+                "subscriberRatio": 54.0,
+                "freshness": 8.6
             }
         }
     ]
